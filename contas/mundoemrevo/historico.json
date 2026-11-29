@@ -985,7 +985,18 @@
       "cves": [],
       "texto": "Yuri Grekhov, coronel-general e vice-comandante das Forças Aeroespaciais da Rússia, responsável por compras de aviões, mísseis e defesa antiaérea, foi preso sob acusação de suborno. O ISW vê possível bode expiatório pelas falhas da defesa aérea. Corrupção no topo.",
       "status": "rascunho"
+    },
+    {
+      "id": "ecb6be2466529d9d",
+      "data": "2026-11-29T16:26:32+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "samara-nurlino-transneft-urals-28nov26",
+      "titulo": "Ukraine strikes three oil facilities across Russia, including key export hub — General Staff",
+      "fonte_url": "https://english.nv.ua/russian-war/ukraine-hits-russian-oil-facilities-in-three-regions-50663434.html",
+      "cves": [],
+      "texto": "Segundo o Estado-Maior ucraniano, drones atingiram a estação de Samara, nó da Transneft onde se forma o petróleo Urals, e a de Nurlino, a mais de 1.200 km da fronteira. O petróleo financia a guerra de Putin: cada elo da cadeia de exportação virou alvo legítimo.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-11-28T23:50:57+00:00"
+  "ultima_execucao": "2026-11-29T16:26:32+00:00"
 }
