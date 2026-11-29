@@ -750,7 +750,20 @@
       "ano_evento": 1930,
       "charge": "contas/palacioassombra/charges/864980cb0a1c6dd5.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "51d007282a5fec32",
+      "data": "2026-11-29T16:26:32+00:00",
+      "categoria": "regime-militar",
+      "tema_chave": "novembrada-placa-floriano-1979",
+      "titulo": "Novembrada: o dia em que Florianópolis enfrentou a ditadura",
+      "fonte_url": "https://www.politize.com.br/novembrada/",
+      "cves": [],
+      "texto": "30/11/1979, Florianópolis: Figueiredo vai inaugurar uma placa em homenagem a Floriano Peixoto. O povo arrancou a placa, levou até o Palácio e devolveu na porta. Primeiro caso de logística reversa com entrega no mesmo dia.",
+      "ano_evento": 1979,
+      "charge": "contas/palacioassombra/charges/51d007282a5fec32.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-11-28T23:50:50+00:00"
+  "ultima_execucao": "2026-11-29T16:26:32+00:00"
 }
