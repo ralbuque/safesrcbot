@@ -1000,7 +1000,18 @@
       "status": "publicado",
       "post_id": "2127093343901331912",
       "issue": 269
+    },
+    {
+      "id": "f4fd020412df0e81",
+      "data": "2026-11-29T22:49:35+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "zelensky-cessar-fogo-linha-contato-aljazeera-29nov26",
+      "titulo": "Ukraine Ready for Ceasefire Along Line of Contact, Zelensky Says",
+      "fonte_url": "https://www.kyivpost.com/post/91521",
+      "cves": [],
+      "texto": "Zelensky disse à Al Jazeera que a Ucrânia aceita cessar-fogo na linha de contato atual para abrir negociações, sem reconhecer a anexação russa. É um \"grande compromisso\". Na última semana, segundo ele, a Rússia lançou mais de 1.960 drones. Quem prolonga a guerra é o Kremlin.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-11-29T16:26:32+00:00"
+  "ultima_execucao": "2026-11-29T22:49:35+00:00"
 }
