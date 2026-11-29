@@ -1133,7 +1133,19 @@
       "texto": "CISA incluiu no KEV três falhas exploradas: GeoServer CVE-2026-120705 (XML injection) e CVE-2026-129243 (autorização incorreta), e Drupal Core CVE-2026-136716. Quem mantém esses serviços deve aplicar as versões corrigidas e checar exposição à internet.\n\nhttps://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "status": "publicado",
       "post_id": "2126743091982008610"
+    },
+    {
+      "id": "f83da7c4622ea279",
+      "data": "2026-11-29T16:26:32+00:00",
+      "categoria": "supply-chain",
+      "tema_chave": "pnpm-otp-npm-token-leak-12-23-11-29",
+      "titulo": "This Week in Package Management: 28 November 2026",
+      "fonte_url": "https://nesbitt.io/2026/11/28/this-week-in-package-management.html",
+      "cves": [],
+      "texto": "pnpm 12.23.0 a 12.24.0 e 11.29.0 fecham um vazamento de segredo: um repo podia declarar otp: ${NPM_TOKEN} no config e o pnpm publish enviava o token ao registry do mesmo arquivo. Agora otp não é lido de config. Atualize o pnpm no CI.\n\nhttps://nesbitt.io/2026/11/28/this-week-in-package-management.html",
+      "status": "publicado",
+      "post_id": "2127077326806483325"
     }
   ],
-  "ultima_execucao": "2026-11-28T23:50:57+00:00"
+  "ultima_execucao": "2026-11-29T16:26:32+00:00"
 }
