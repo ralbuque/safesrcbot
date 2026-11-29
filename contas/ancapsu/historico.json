@@ -1043,14 +1043,16 @@
     },
     {
       "id": "dd2da34c52c5abb0",
-      "data": "2026-11-28T23:50:58+00:00",
+      "data": "2026-11-29T17:34:34+00:00",
       "categoria": "governo-federal",
       "tema_chave": "milei-desconvidado-posse-lula-5-janeiro",
       "titulo": "Milei diz não ter interesse em ser convidado para a posse de Lula",
       "fonte_url": "https://www.bemparana.com.br/noticias/mundo/milei-diz-nao-ter-interesse-em-ser-convidado-para-a-posse-de-lula/",
       "cves": [],
       "texto": "Segundo a Folha, o governo Lula não deve convidar Milei para a posse de 5 de janeiro, embora em 2022 o Itamaraty tenha chamado todos os países com relações diplomáticas. Diálogo com todo mundo, desde que ninguém critique o chefe. Milei diz que nem quer ir.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2127093877064827141",
+      "issue": 264
     },
     {
       "id": "1acdb2b9494f9d16",
