@@ -977,14 +977,16 @@
     },
     {
       "id": "ce2af8981e7e9754",
-      "data": "2026-11-28T23:50:57+00:00",
+      "data": "2026-11-29T17:34:12+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "grekhov-vks-preso-suborno-purga-nov26",
       "titulo": "Russia charges air force deputy chief with taking large bribe",
       "fonte_url": "https://www.euronews.com/2026/11/28/russia-charges-air-force-deputy-chief-with-taking-large-bribe",
       "cves": [],
       "texto": "Yuri Grekhov, coronel-general e vice-comandante das Forças Aeroespaciais da Rússia, responsável por compras de aviões, mísseis e defesa antiaérea, foi preso sob acusação de suborno. O ISW vê possível bode expiatório pelas falhas da defesa aérea. Corrupção no topo.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2127093785158938674",
+      "issue": 265
     },
     {
       "id": "ecb6be2466529d9d",
