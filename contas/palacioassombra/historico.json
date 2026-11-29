@@ -740,7 +740,7 @@
     },
     {
       "id": "864980cb0a1c6dd5",
-      "data": "2026-11-28T23:50:50+00:00",
+      "data": "2026-11-29T17:33:52+00:00",
       "categoria": "republica-velha",
       "tema_chave": "deposicao-washington-luis-1930",
       "titulo": "LUÍS, Washington (Dicionário Histórico-Biográfico, CPDOC/FGV)",
@@ -749,7 +749,9 @@
       "texto": "Washington Luís, lema de governo: \"Governar é abrir estradas.\"\n\n1930: deposto a menos de um mês do fim do mandato.\n\nMil quilômetros de rodovia só em São Paulo, e o caminho do exílio foi de navio.",
       "ano_evento": 1930,
       "charge": "contas/palacioassombra/charges/864980cb0a1c6dd5.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2127093700602020308",
+      "issue": 266
     },
     {
       "id": "51d007282a5fec32",
