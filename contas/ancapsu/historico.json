@@ -1082,14 +1082,16 @@
     },
     {
       "id": "f29a07a70cc2726f",
-      "data": "2026-11-30T15:56:30+00:00",
+      "data": "2026-11-30T20:20:15+00:00",
       "categoria": "stf-judiciario",
       "tema_chave": "stf-projeto-reajuste-salario-ministros-teto-fachin",
       "titulo": "STF estuda novo reajuste de salário para ministros e esbarra no Planalto",
       "fonte_url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/11/30/stf-estuda-novo-reajuste-salario-ministros-planalto",
       "cves": [],
       "texto": "O STF avalia mandar ao Congresso projeto para reajustar o salário dos ministros, hoje R$ 46.366,19, o que elevaria o teto de todo o funcionalismo. Em pleno ajuste fiscal, até o Planalto resiste. Fachin ainda não decidiu. Quando o governo Lula vira fiscal do gasto, é sério.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2127497959541788928",
+      "issue": 273
     }
   ],
   "ultima_execucao": "2026-11-30T15:56:30+00:00"
