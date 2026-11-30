@@ -1016,14 +1016,16 @@
     },
     {
       "id": "4acaa19b35e7bcf5",
-      "data": "2026-11-30T15:56:31+00:00",
+      "data": "2026-11-30T20:20:00+00:00",
       "categoria": "ira",
       "tema_chave": "trump-israel-aguardar-governo-ira-hormuz-minas-30nov26",
       "titulo": "Israel must hold off on Iran strikes until a new government is formed, Trump says",
       "fonte_url": "https://www.jpost.com/middle-east/iran-news/article-916589",
       "cves": [],
       "texto": "Trump disse que é preciso saber quem é o governo antes de atacar o Irã de novo e que não autorizou novos ataques. O CENTCOM diz ter destruído um drone naval da Guarda Revolucionária que tentava minar Hormuz. O regime segue pressionando a rota; a dissuasão tem de continuar.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2127497898547990902",
+      "issue": 274
     }
   ],
   "ultima_execucao": "2026-11-30T15:56:31+00:00"
