@@ -785,7 +785,7 @@
     },
     {
       "id": "f3091614fa6bcb26",
-      "data": "2026-11-30T15:56:21+00:00",
+      "data": "2026-11-30T20:19:47+00:00",
       "categoria": "era-vargas",
       "tema_chave": "decreto-37-dissolve-partidos-integralistas-1937",
       "titulo": "Ação Integralista Brasileira (FGV, material didático de História)",
@@ -794,7 +794,9 @@
       "texto": "1937: integralistas apoiam o golpe e ainda fornecem o pretexto, o Plano Cohen. Em 2 de dezembro, Vargas paga com o Decreto-Lei 37: ficam dissolvidos todos os partidos. Inclusive o deles. Moral: freela de golpe sem contrato é calote garantido.",
       "ano_evento": 1937,
       "charge": "contas/palacioassombra/charges/f3091614fa6bcb26.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2127497840423293388",
+      "issue": 275
     }
   ],
   "ultima_execucao": "2026-11-30T15:56:21+00:00"
