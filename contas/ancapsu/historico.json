@@ -1069,14 +1069,16 @@
     },
     {
       "id": "b3ced7479adec796",
-      "data": "2026-11-29T22:49:36+00:00",
+      "data": "2026-11-30T14:39:55+00:00",
       "categoria": "congresso",
       "tema_chave": "senado-conta-votos-alcolumbre-43-marinho-44-divisao-direita",
       "titulo": "Oposição tem força no Senado, mas divisão interna favorece a reeleição de Alcolumbre",
       "fonte_url": "https://oparana.com.br/politica/oposicao-tem-forca-no-senado-mas-divisao-interna-favorece-a-reeleicao-de-alcolumbre/",
       "cves": [],
       "texto": "Aliados de Alcolumbre contam 43 votos para presidir o Senado; Marinho diz ter 44. Soma: 87 numa Casa de 81. Enquanto a oposição segue sem candidato único, dividida entre Marinho e Tereza Cristina, quem agradece é Alcolumbre. A direita é craque em perder jogo ganho.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2127412310763262015",
+      "issue": 271
     }
   ],
   "ultima_execucao": "2026-11-29T22:49:36+00:00"
