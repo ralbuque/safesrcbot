@@ -1145,7 +1145,21 @@
       "texto": "pnpm 12.23.0 a 12.24.0 e 11.29.0 fecham um vazamento de segredo: um repo podia declarar otp: ${NPM_TOKEN} no config e o pnpm publish enviava o token ao registry do mesmo arquivo. Agora otp não é lido de config. Atualize o pnpm no CI.\n\nhttps://nesbitt.io/2026/11/28/this-week-in-package-management.html",
       "status": "publicado",
       "post_id": "2127077326806483325"
+    },
+    {
+      "id": "6273758b71d45d69",
+      "data": "2026-12-02T03:41:07+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "rejetto-hfs-math-random-cve-2026-61500-kev",
+      "titulo": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "fonte_url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "cves": [
+        "CVE-2026-61500"
+      ],
+      "texto": "CISA incluiu no KEV a CVE-2026-61500, RCE no Rejetto HFS 3.0.0 a 3.2.0: a chave do cookie de sessão deriva de Math.random() e o login expõe saídas dele, o que permite forjar cookie de admin sem autenticação. Segredos exigem CSPRNG. Atualize o HFS.\n\nhttps://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "status": "publicado",
+      "post_id": "2127971390422737348"
     }
   ],
-  "ultima_execucao": "2026-11-30T15:56:20+00:00"
+  "ultima_execucao": "2026-12-02T03:41:07+00:00"
 }
