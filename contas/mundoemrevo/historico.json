@@ -1026,7 +1026,18 @@
       "status": "publicado",
       "post_id": "2127497898547990902",
       "issue": 274
+    },
+    {
+      "id": "ee94bee1120de5b5",
+      "data": "2026-12-03T15:41:24+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "rodoviaria-kharkiv-ataque-russo-2dez26",
+      "titulo": "Brazen daytime missile and drone strikes across Ukraine leave 21 dead, damage German Embassy and opera house",
+      "fonte_url": "https://www.cbc.ca/news/world/russia-attack-kharkiv-bus-station-9.7444459",
+      "cves": [],
+      "texto": "Ataque russo atinge rodoviária de Kharkiv: ao menos 6 mortos, segundo autoridades locais. A lista de alvos divulgada pelo Ministério da Defesa russo cita combustível, transporte e logística, mas não menciona a região de Kharkiv. Sem alvo militar apresentado, é terror contra civis",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-11-30T15:56:31+00:00"
+  "ultima_execucao": "2026-12-03T15:41:24+00:00"
 }
