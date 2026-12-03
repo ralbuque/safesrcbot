@@ -797,7 +797,20 @@
       "status": "publicado",
       "post_id": "2127497840423293388",
       "issue": 275
+    },
+    {
+      "id": "d10a122149a42451",
+      "data": "2026-12-03T15:41:32+00:00",
+      "categoria": "imperio",
+      "tema_chave": "manifesto-republicano-1870",
+      "titulo": "CLUBE REPUBLICANO: Grupo criado no Rio de Janeiro logo após a Guerra do Paraguai (CPDOC/FGV)",
+      "fonte_url": "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/CLUBE%20REPUBLICANO.pdf",
+      "cves": [],
+      "texto": "3 de dezembro de 1870, Manifesto Republicano: \"Somos da América e queremos ser americanos.\" Queriam o modelo dos EUA, mas o texto nem tocou na escravidão. Importaram a república; a 13ª Emenda ficou retida na alfândega.",
+      "ano_evento": 1870,
+      "charge": "contas/palacioassombra/charges/d10a122149a42451.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-11-30T15:56:21+00:00"
+  "ultima_execucao": "2026-12-03T15:41:32+00:00"
 }
