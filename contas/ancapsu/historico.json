@@ -1092,7 +1092,18 @@
       "status": "publicado",
       "post_id": "2127497959541788928",
       "issue": 273
+    },
+    {
+      "id": "bd45221f476f8762",
+      "data": "2026-12-03T15:41:31+00:00",
+      "categoria": "eleicoes-partidos",
+      "tema_chave": "valdemar-elogia-messias-pacheco-salomao-stf-bandnews",
+      "titulo": "PL apoiará indicações de Lula ao STF, diz Valdemar Costa Neto",
+      "fonte_url": "https://www.em.com.br/politica/2026/12/7548454-pl-apoiara-indicacoes-de-lula-ao-stf-diz-valdemar-costa-neto.html",
+      "cves": [],
+      "texto": "Valdemar Costa Neto disse à BandNews, na quarta (2), que \"os três nomes são bons\": Messias, Pacheco e Salomão, cotados por Lula para o STF. O PL se diz oposição, mas aplaude o cardápio do governo para a Corte antes mesmo da escolha. Oposição que elogia não incomoda ninguém.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-11-30T15:56:30+00:00"
+  "ultima_execucao": "2026-12-03T15:41:31+00:00"
 }
