@@ -1039,7 +1039,18 @@
       "status": "publicado",
       "post_id": "2128516818738540617",
       "issue": 277
+    },
+    {
+      "id": "8d4ed1bb44982829",
+      "data": "2026-12-04T00:33:08+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "zelensky-interceptadores-patriot-aval-pentagono-3dez26",
+      "titulo": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+      "fonte_url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify",
+      "cves": [],
+      "texto": "Zelensky diz que a Ucrânia ainda espera o aval do Pentágono para interceptadores antibalísticos do Patriot. Em Kyiv, ataques russos mataram ao menos 4 nesta quinta, após dezenas de mortes na semana. Rubio chamou a preocupação de válida. Falta transformar palavra em entrega.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-03T15:41:24+00:00"
+  "ultima_execucao": "2026-12-04T00:33:08+00:00"
 }
