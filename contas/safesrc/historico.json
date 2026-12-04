@@ -1159,7 +1159,21 @@
       "texto": "CISA incluiu no KEV a CVE-2026-61500, RCE no Rejetto HFS 3.0.0 a 3.2.0: a chave do cookie de sessão deriva de Math.random() e o login expõe saídas dele, o que permite forjar cookie de admin sem autenticação. Segredos exigem CSPRNG. Atualize o HFS.\n\nhttps://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
       "status": "publicado",
       "post_id": "2127971390422737348"
+    },
+    {
+      "id": "f0057f771ad11167",
+      "data": "2026-12-04T00:33:02+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "teamcity-agent-registration-cve-2026-136858",
+      "titulo": "JetBrains patches critical TeamCity agent impersonation flaw",
+      "fonte_url": "https://zerohour.day/story/1390fd428f673acaecb291f2abc023a3fc7994fa",
+      "cves": [
+        "CVE-2026-136858"
+      ],
+      "texto": "JetBrains corrigiu a CVE-2026-136858 (CVSS 9.1) no TeamCity On-Premises: sem login, é possível se passar por build agent e acessar segredos dos builds. Atualize para 2026.1.7, 2026.2.3 ou 2026.3 (ou use o patch plugin).\n\nhttps://zerohour.day/story/1390fd428f673acaecb291f2abc023a3fc7994fa",
+      "status": "publicado",
+      "post_id": "2128648927486595260"
     }
   ],
-  "ultima_execucao": "2026-12-03T15:41:20+00:00"
+  "ultima_execucao": "2026-12-04T00:33:02+00:00"
 }
