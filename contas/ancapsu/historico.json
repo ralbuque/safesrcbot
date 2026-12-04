@@ -1118,7 +1118,18 @@
       "status": "publicado",
       "post_id": "2128652826935255481",
       "issue": 279
+    },
+    {
+      "id": "e5fbb4b3aed7e7a7",
+      "data": "2026-12-04T13:58:09+00:00",
+      "categoria": "stf-judiciario",
+      "tema_chave": "stf-inicia-julgamento-lei-dosimetria-plenario-virtual-15-dez",
+      "titulo": "STF começa a julgar Lei da Dosimetria que pode reduzir penas de Bolsonaro e condenados pelo 8 de Janeiro",
+      "fonte_url": "https://www.jornalopcao.com.br/justica/stf-comeca-a-julgar-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro-902301/",
+      "cves": [],
+      "texto": "O STF começou a julgar a Lei da Dosimetria, que o Congresso aprovou derrubando o veto de Lula. Suspensa desde maio por decisão de Moraes, o relator, só foi à pauta após pedido de Alcolumbre e Motta. Lei do Parlamento esperando meses o aval do Supremo: harmonia entre Poderes.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-04T00:33:03+00:00"
+  "ultima_execucao": "2026-12-04T13:58:09+00:00"
 }
