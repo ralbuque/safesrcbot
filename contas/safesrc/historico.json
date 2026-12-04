@@ -1173,7 +1173,21 @@
       "texto": "JetBrains corrigiu a CVE-2026-136858 (CVSS 9.1) no TeamCity On-Premises: sem login, é possível se passar por build agent e acessar segredos dos builds. Atualize para 2026.1.7, 2026.2.3 ou 2026.3 (ou use o patch plugin).\n\nhttps://zerohour.day/story/1390fd428f673acaecb291f2abc023a3fc7994fa",
       "status": "publicado",
       "post_id": "2128648927486595260"
+    },
+    {
+      "id": "c75b8ab9c7df89bd",
+      "data": "2026-12-04T13:58:11+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "django4shell-geodjango-rasterfield-cve-2026-124827",
+      "titulo": "Django Patches 'Django4Shell' Flaw Leading to RCE",
+      "fonte_url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "cves": [
+        "CVE-2026-124827"
+      ],
+      "texto": "Django 6.1.4, 6.0.11 e 5.2.20 corrigem 7 falhas, incluindo CVE-2026-124827 (Django4Shell, CVSS 8.8): no RasterField do GeoDjango, usuário autenticado pode gravar arquivos arbitrários e chegar a RCE. Há PoC público. Atualize se usa GeoDjango.\n\nhttps://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "status": "publicado",
+      "post_id": "2128851498142421014"
     }
   ],
-  "ultima_execucao": "2026-12-04T00:33:02+00:00"
+  "ultima_execucao": "2026-12-04T13:58:11+00:00"
 }
