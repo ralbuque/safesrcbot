@@ -1108,14 +1108,16 @@
     },
     {
       "id": "d58719ccd081146e",
-      "data": "2026-12-04T00:33:03+00:00",
+      "data": "2026-12-04T00:49:17+00:00",
       "categoria": "liberdades",
       "tema_chave": "camara-aprova-pl-big-techs-cade-311-160-senado",
       "titulo": "Entenda o projeto aprovado pela Câmara que cria regras para big techs",
       "fonte_url": "https://www.cnnbrasil.com.br/politica/entenda-o-projeto-aprovado-pela-camara-que-cria-regras-para-big-techs/",
       "cves": [],
-      "texto": "A Câmara aprovou por 311 a 160 o PL das Big Techs de Lula, que dá ao Cade poder para impor regras às grandes plataformas. O texto afirma não tratar de moderação de conteúdo, mas mais poder do Estado sobre a internet exige vigilância. Agora é com o Senado.",
-      "status": "rascunho"
+      "texto": "A Câmara aprovou por 311 a 160 o PL das Big Techs de Lula, que dá ao Cade poder para impor regras às grandes plataformas. O texto afirma não tratar de moderação de conteúdo, mas é o que quer um monte de deputado que tem medo de perder a vaga para influenciadores.",
+      "status": "publicado",
+      "post_id": "2128652826935255481",
+      "issue": 279
     }
   ],
   "ultima_execucao": "2026-12-04T00:33:03+00:00"
