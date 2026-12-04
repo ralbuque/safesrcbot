@@ -812,7 +812,20 @@
       "status": "publicado",
       "post_id": "2128516708545569215",
       "issue": 278
+    },
+    {
+      "id": "51439e258539dff9",
+      "data": "2026-12-04T00:32:59+00:00",
+      "categoria": "era-vargas",
+      "tema_chave": "ele-disse-vargas-dutra-1945",
+      "titulo": "Contra brigadeiro, PSD lança general",
+      "fonte_url": "https://memorialdademocracia.com.br/card/um-general-contra-um-brigadeiro",
+      "cves": [],
+      "texto": "Dezembro de 1945: Dutra, candidato que ninguém empolgava, vence a eleição com o slogan \"Ele disse: vote em Dutra\". O \"Ele\" era Getúlio, deposto cinco semanas antes. Primeiro influenciador derrubado do palácio que ainda entregou conversão de publi.",
+      "ano_evento": 1945,
+      "charge": "contas/palacioassombra/charges/51439e258539dff9.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-03T15:41:32+00:00"
+  "ultima_execucao": "2026-12-04T00:32:59+00:00"
 }
