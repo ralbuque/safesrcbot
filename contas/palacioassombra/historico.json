@@ -827,7 +827,20 @@
       "status": "publicado",
       "post_id": "2128652345815031839",
       "issue": 281
+    },
+    {
+      "id": "6887faf1d2dc063a",
+      "data": "2026-12-04T13:58:04+00:00",
+      "categoria": "economia-historica",
+      "tema_chave": "plano-trienal-celso-furtado-1962",
+      "titulo": "Pacote econômico de Jango não decola",
+      "fonte_url": "https://memorialdademocracia.com.br/card/um-projeto-destinado-ao-fracasso",
+      "cves": [],
+      "texto": "Plano Trienal, 1962: inflação de 25% em 1963 e 10% em 1965. Por volta de junho de 1963, o governo já tinha abandonado o plano. A inflação, mais perseverante, ficou o ano inteiro e fechou em 78,4%.",
+      "ano_evento": 1962,
+      "charge": "contas/palacioassombra/charges/6887faf1d2dc063a.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-04T00:32:59+00:00"
+  "ultima_execucao": "2026-12-04T13:58:04+00:00"
 }
