@@ -1142,7 +1142,18 @@
       "cves": [],
       "texto": "Governo Lula e Congresso entregaram ao STF, a pedido de Dino, plano de código único para rastrear emendas. Só estaria pronto em junho de 2028. Ou seja, mais um ano e meio de rastreio incompleto, num cronograma definido por quem executa e por quem recebe as emendas.",
       "status": "rascunho"
+    },
+    {
+      "id": "6f8611d554100e5b",
+      "data": "2026-12-05T12:40:20+00:00",
+      "categoria": "eleicoes-partidos",
+      "tema_chave": "flavio-desautoriza-valdemar-pl-oposicao-live-stf",
+      "titulo": "Após 40 dias da eleição, PL vive racha entre Nikolas, Valdemar e Bolsonaros",
+      "fonte_url": "https://www.metropoles.com/brasil/pl-nikolas-valdemar-bolsonaros",
+      "cves": [],
+      "texto": "Valdemar disse que o PL poderia apoiar indicados de Lula ao STF. Flávio Bolsonaro respondeu na live de quinta que não foi consultado e que o PL é oposição. Quem vota sabatina é senador, não presidente de partido. Oposição que namora o Planalto antes de assumir não é oposição.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-04T21:57:44+00:00"
+  "ultima_execucao": "2026-12-05T12:40:20+00:00"
 }
