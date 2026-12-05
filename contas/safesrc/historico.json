@@ -1213,7 +1213,21 @@
       "texto": "DevGating: 8 pacotes maliciosos no PyPI (ex.: mailreader, confext) só liberam o payload se certas dependências, como a do requests, já estiverem carregadas. O código é dividido em 2 pacotes de contas distintas e cria um .pth. Procure .pth suspeitos.\n\nhttps://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
       "status": "publicado",
       "post_id": "2129194252005441796"
+    },
+    {
+      "id": "56f63d45e10ca98b",
+      "data": "2026-12-05T20:56:55+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "vbulletin2shell-cve-2026-137330-poc",
+      "titulo": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "fonte_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "cves": [
+        "CVE-2026-137330"
+      ],
+      "texto": "Saiu PoC público para o CVE-2026-137330 (vBulletin2Shell): RCE sem autenticação em fóruns vBulletin self-hosted. A correção veio em 19/11, via Patch Level 1. Sem ataques confirmados até agora, mas com PoC a janela encurta. Aplique o patch da sua branch.\n\nhttps://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "status": "publicado",
+      "post_id": "2129319281401946200"
     }
   ],
-  "ultima_execucao": "2026-12-05T12:40:16+00:00"
+  "ultima_execucao": "2026-12-05T20:56:55+00:00"
 }
