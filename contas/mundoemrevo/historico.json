@@ -1074,7 +1074,18 @@
       "cves": [],
       "texto": "A Alemanha vai acelerar o envio de mísseis IRIS-T à Ucrânia, tirando dos próprios estoques, após drones russos danificarem sua embaixada em Kiev, disse o ministro Pistorius. Atacar embaixadas europeias não intimida: empurra a Europa a armar Kiev mais rápido.",
       "status": "rascunho"
+    },
+    {
+      "id": "15fb6a83f38f0b82",
+      "data": "2026-12-05T12:40:29+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "sarov-centro-nuclear-federal-explosao-municoes-4dez26",
+      "titulo": "Munitions blast kills five at Russian nuclear research centre",
+      "fonte_url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+      "cves": [],
+      "texto": "Cinco funcionários morreram em explosão num setor de munições do Centro Nuclear Federal russo, em Sarov. O centro diz que uma carga de pólvora detonou espontaneamente; é a versão oficial. Um centro nuclear produzindo munição convencional mostra o peso da economia de guerra russa.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-04T21:57:45+00:00"
+  "ultima_execucao": "2026-12-05T12:40:29+00:00"
 }
