@@ -1085,7 +1085,18 @@
       "cves": [],
       "texto": "Cinco funcionários morreram em explosão num setor de munições do Centro Nuclear Federal russo, em Sarov. O centro diz que uma carga de pólvora detonou espontaneamente; é a versão oficial. Um centro nuclear produzindo munição convencional mostra o peso da economia de guerra russa.",
       "status": "rascunho"
+    },
+    {
+      "id": "bb36996821fba69f",
+      "data": "2026-12-05T20:56:45+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "operacao-whale-oleksandrivka-balanco-4dez26",
+      "titulo": "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says",
+      "fonte_url": "https://kyivindependent.com/ukraine-war-latest-operation-whale-eliminates-16-000-russian-troops-ukraine-says/",
+      "cves": [],
+      "texto": "Ucrânia detalha a Operação Whale: segundo autoridades ucranianas, 37 localidades e mais de 800 km² libertados na direção de Oleksandrivka em 10 meses de 2026. As Forças de Assalto Aéreo dizem ter eliminado 16 mil russos (número não verificado). Kiev também avança no terreno.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-05T12:40:29+00:00"
+  "ultima_execucao": "2026-12-05T20:56:45+00:00"
 }
