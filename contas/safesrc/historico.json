@@ -1187,7 +1187,21 @@
       "texto": "Django 6.1.4, 6.0.11 e 5.2.20 corrigem 7 falhas, incluindo CVE-2026-124827 (Django4Shell, CVSS 8.8): no RasterField do GeoDjango, usuário autenticado pode gravar arquivos arbitrários e chegar a RCE. Há PoC público. Atualize se usa GeoDjango.\n\nhttps://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
       "status": "publicado",
       "post_id": "2128851498142421014"
+    },
+    {
+      "id": "dcfb10888b4cb3bf",
+      "data": "2026-12-05T03:35:49+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "linux-netfilter-ipv6-conntrack-cve-2026-139281",
+      "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "fonte_url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "cves": [
+        "CVE-2026-139281"
+      ],
+      "texto": "Linux Netfilter: CVE-2026-139281 (9.1 pela Red Hat) permite furar firewall stateful com fragmentos IPv6 forjados. Bug no conntrack desde 2006; sem ataques confirmados. Atualize o kernel; se não usa IPv6, desabilite. Não confie só em iptables/nftables.\n\nhttps://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "status": "publicado",
+      "post_id": "2129057258092810745"
     }
   ],
-  "ultima_execucao": "2026-12-04T21:57:32+00:00"
+  "ultima_execucao": "2026-12-05T03:35:49+00:00"
 }
