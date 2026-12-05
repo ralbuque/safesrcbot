@@ -1201,7 +1201,19 @@
       "texto": "Linux Netfilter: CVE-2026-139281 (9.1 pela Red Hat) permite furar firewall stateful com fragmentos IPv6 forjados. Bug no conntrack desde 2006; sem ataques confirmados. Atualize o kernel; se não usa IPv6, desabilite. Não confie só em iptables/nftables.\n\nhttps://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
       "status": "publicado",
       "post_id": "2129057258092810745"
+    },
+    {
+      "id": "1d02f67ec82dda9c",
+      "data": "2026-12-05T12:40:16+00:00",
+      "categoria": "supply-chain",
+      "tema_chave": "devgating-pypi-8-pacotes-pth",
+      "titulo": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "fonte_url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "cves": [],
+      "texto": "DevGating: 8 pacotes maliciosos no PyPI (ex.: mailreader, confext) só liberam o payload se certas dependências, como a do requests, já estiverem carregadas. O código é dividido em 2 pacotes de contas distintas e cria um .pth. Procure .pth suspeitos.\n\nhttps://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "status": "publicado",
+      "post_id": "2129194252005441796"
     }
   ],
-  "ultima_execucao": "2026-12-05T03:35:49+00:00"
+  "ultima_execucao": "2026-12-05T12:40:16+00:00"
 }
