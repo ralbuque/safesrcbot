@@ -1107,7 +1107,18 @@
       "cves": [],
       "texto": "Segundo o Estado-Maior ucraniano, ataques de 4 de dezembro danificaram oficinas da fábrica Sverdlov, em Dzerzhinsk, e do arsenal 53 do GRAU, na região de Níjni Novgorod. Atingir a produção de munição reduz a capacidade de Moscou de seguir bombardeando cidades ucranianas.",
       "status": "rascunho"
+    },
+    {
+      "id": "08e7e56e49bc4fd6",
+      "data": "2026-12-06T18:54:23+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "zelensky-g20-miami-convite-putin-newsmax-6dez26",
+      "titulo": "Zelensky says he was ready to meet Putin at Miami G20 summit",
+      "fonte_url": "https://www.yahoo.com/news/politics/articles/zelensky-says-ready-meet-putin-121840050.html",
+      "cves": [],
+      "texto": "Zelensky disse à Newsmax que Trump convidou Putin para o G20 de Miami (14-15/12) e não a ele. Putin recusou e manda Lavrov. A Ucrânia não é membro do G20, mas a pergunta de Kiev é válida: quem dita o ritmo? Zelensky diz que se reuniria com Putin lá. Moscou é quem foge.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-06T10:40:34+00:00"
+  "ultima_execucao": "2026-12-06T18:54:23+00:00"
 }
