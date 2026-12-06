@@ -1175,7 +1175,18 @@
       "cves": [],
       "texto": "O STF já tem 5 votos para validar a Lei da Dosimetria. Mas o voto do relator, Moraes, mantém a soma das penas quando houver mais de uma ação, brecha que pode preservar a pena de Bolsonaro, segundo a CNN. O Congresso legisla, o relator calibra. Separação de Poderes, versão 2026.",
       "status": "rascunho"
+    },
+    {
+      "id": "68e0124cad77bccc",
+      "data": "2026-12-06T10:40:24+00:00",
+      "categoria": "seguranca-publica",
+      "tema_chave": "pf-guedes-onilx-criptomoedas-operacao-iznop",
+      "titulo": "PF faz operação sobre suspeitas de fraudes em criptomoedas, e Paulo Guedes é investigado",
+      "fonte_url": "https://tribunaonline.com.br/politica/fraudes-em-criptomoedas-pf/",
+      "cves": [],
+      "texto": "PF investiga Paulo Guedes na apuração de fraude com criptomoedas da OnilX; a consultoria dele tem contrato de R$ 10,8 milhões com a empresa. A defesa diz que tudo foi legal. Investigado não é culpado, mas quem cobra rigor no caso Master não pode pedir blindagem para aliado.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-06T02:16:26+00:00"
+  "ultima_execucao": "2026-12-06T10:40:24+00:00"
 }
