@@ -1096,7 +1096,18 @@
       "cves": [],
       "texto": "Ucrânia detalha a Operação Whale: segundo autoridades ucranianas, 37 localidades e mais de 800 km² libertados na direção de Oleksandrivka em 10 meses de 2026. As Forças de Assalto Aéreo dizem ter eliminado 16 mil russos (número não verificado). Kiev também avança no terreno.",
       "status": "rascunho"
+    },
+    {
+      "id": "7506c7b0a894903b",
+      "data": "2026-12-06T10:40:34+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "sverdlov-dzerzhinsk-arsenal-grau-53-4dez26",
+      "titulo": "General Staff Confirms Damage to Workshops After Defence Forces Strike on Sverdlov Plant and 53rd GRAU Arsenal",
+      "fonte_url": "https://en.lb.ua/news/2026/12/05/52980_general_staff_confirms_damage.html",
+      "cves": [],
+      "texto": "Segundo o Estado-Maior ucraniano, ataques de 4 de dezembro danificaram oficinas da fábrica Sverdlov, em Dzerzhinsk, e do arsenal 53 do GRAU, na região de Níjni Novgorod. Atingir a produção de munição reduz a capacidade de Moscou de seguir bombardeando cidades ucranianas.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-05T20:56:45+00:00"
+  "ultima_execucao": "2026-12-06T10:40:34+00:00"
 }
