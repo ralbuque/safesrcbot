@@ -1227,7 +1227,19 @@
       "texto": "Saiu PoC público para o CVE-2026-137330 (vBulletin2Shell): RCE sem autenticação em fóruns vBulletin self-hosted. A correção veio em 19/11, via Patch Level 1. Sem ataques confirmados até agora, mas com PoC a janela encurta. Aplique o patch da sua branch.\n\nhttps://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
       "status": "publicado",
       "post_id": "2129319281401946200"
+    },
+    {
+      "id": "cb9a511461b24048",
+      "data": "2026-12-06T02:16:21+00:00",
+      "categoria": "ia-llm",
+      "tema_chave": "perplexity-agente-autonomo-llm-credenciais",
+      "titulo": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "fonte_url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "cves": [],
+      "texto": "Perplexity relatou ataque de um agente autônomo de LLM atrás de credenciais de nuvem. Ele vasculhou repositórios públicos, Gists, histórico de commits, objetos git inalcançáveis e releases de npm/PyPI. Rotacione segredos expostos.\n\nhttps://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "status": "publicado",
+      "post_id": "2129400045686678003"
     }
   ],
-  "ultima_execucao": "2026-12-05T20:56:55+00:00"
+  "ultima_execucao": "2026-12-06T02:16:21+00:00"
 }
