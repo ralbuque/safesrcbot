@@ -872,7 +872,20 @@
       "status": "publicado",
       "post_id": "2130047856744534290",
       "issue": 299
+    },
+    {
+      "id": "5e8484cdc9475e56",
+      "data": "2026-12-07T23:56:21+00:00",
+      "categoria": "republica-velha",
+      "tema_chave": "jogo-do-bicho-barao-drummond-1892",
+      "titulo": "Série \"O Rio de Janeiro desaparecido\" XXVIII – O Jardim Zoológico de Vila Isabel, o primeiro do Brasil, origem do Jogo do Bicho",
+      "fonte_url": "https://brasilianafotografica.bn.gov.br/?p=34903",
+      "cves": [],
+      "texto": "1892: o Barão de Drummond tem um zoológico sem verba e inventa um sorteio com os bichos para pagar a conta. 1894: proíbem. Mais de 130 anos depois, o jogo do bicho segue firme: a única startup brasileira que sobreviveu a todos os governos.",
+      "ano_evento": 1892,
+      "charge": "contas/palacioassombra/charges/5e8484cdc9475e56.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-07T21:06:42+00:00"
+  "ultima_execucao": "2026-12-07T23:56:21+00:00"
 }
