@@ -1253,7 +1253,19 @@
       "texto": "CISA incluiu no KEV a CVE-2026-139934, falha no Azure API Management explorada em ataques, inclusive contra empresas de energia na Noruega. Só afeta o tier classic; a Microsoft já corrigiu na plataforma (19/11). Revise logs do APIM.\n\nhttps://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
       "status": "publicado",
       "post_id": "2129745027517534568"
+    },
+    {
+      "id": "baccc2f4605515b3",
+      "data": "2026-12-07T21:06:39+00:00",
+      "categoria": "supply-chain",
+      "tema_chave": "hashicorp-github-bot-ci-secrets-release-keys",
+      "titulo": "HashiCorp GitHub breach exposes keys used to publish software",
+      "fonte_url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "cves": [],
+      "texto": "Aikido: duas contas bot da HashiCorp rodaram workflows que roubam segredos de CI em 12 repos (Vault, Packer, providers Terraform), incluindo credenciais de release. Recomendação: fixar versões, manter o lock file e pausar upgrades até a rotação.\n\nhttps://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "status": "publicado",
+      "post_id": "2130046478504632547"
     }
   ],
-  "ultima_execucao": "2026-12-07T01:08:40+00:00"
+  "ultima_execucao": "2026-12-07T21:06:39+00:00"
 }
