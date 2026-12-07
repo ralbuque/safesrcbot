@@ -845,16 +845,18 @@
     },
     {
       "id": "0b9ce6397de1bb00",
-      "data": "2026-12-07T01:08:45+00:00",
+      "data": "2026-12-07T01:54:23+00:00",
       "categoria": "imperio",
       "tema_chave": "luzia-saquarema-holanda-cavalcanti-1844",
       "titulo": "Saquarema ou Luzia (UFRGS)",
       "fonte_url": "https://www.ufrgs.br/fce/saquarema-ou-luzia/",
       "cves": [],
-      "texto": "1842: liberais pegam em armas contra os conservadores. 1844: o imperador chama os liberais pra governar. Frase atribuída ao senador Holanda Cavalcanti: nada se parece mais com um saquarema do que um luzia no poder.",
+      "texto": "1842: liberais (luzias) pegam em armas contra os conservadores (saquaremas). 1844: o imperador chama os liberais pra governar. Frase atribuída ao senador Holanda Cavalcanti: nada se parece mais com um saquarema do que um luzia no poder.",
       "ano_evento": 1844,
       "charge": "contas/palacioassombra/charges/0b9ce6397de1bb00.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2129756372250042749",
+      "issue": 296
     }
   ],
   "ultima_execucao": "2026-12-07T01:08:45+00:00"
