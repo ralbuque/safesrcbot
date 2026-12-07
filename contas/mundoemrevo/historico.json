@@ -1137,7 +1137,18 @@
       "status": "publicado",
       "post_id": "2130043152463524244",
       "issue": 297
+    },
+    {
+      "id": "b7dcab43b0c0f073",
+      "data": "2026-12-07T21:06:37+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "zelensky-globo-encontro-putin-mediado-lula-6dez26",
+      "titulo": "Zelensky afirma que aceitaria encontro com Putin mediado por Lula",
+      "fonte_url": "https://www.cnnbrasil.com.br/internacional/zelensky-afirma-que-aceitaria-encontro-com-putin-mediado-por-lula/",
+      "cves": [],
+      "texto": "Em entrevista à TV Globo, Zelensky disse que iria a um encontro com Putin se Lula o organizasse. Kiev mostra disposição de negociar; a dúvida é se Moscou, que segue atacando cidades ucranianas, aceita sentar à mesa. A bola está com o Kremlin.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-07T10:09:23+00:00"
+  "ultima_execucao": "2026-12-07T21:06:37+00:00"
 }
