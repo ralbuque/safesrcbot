@@ -1193,14 +1193,16 @@
     },
     {
       "id": "fc688a9127b2efde",
-      "data": "2026-12-07T01:08:45+00:00",
+      "data": "2026-12-07T01:54:52+00:00",
       "categoria": "governo-federal",
       "tema_chave": "lula-live-janones-montar-governo-2-de-40-ministerios",
       "titulo": "Lula vai anunciar novos ministros do 4º mandato na próxima semana",
       "fonte_url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/06/lula-vai-anunciar-novos-ministros-4-mandato-proxima-semana",
       "cves": [],
       "texto": "Lula disse em live com Janones que só na semana que vem começa a \"montar o governo de verdade\". Segundo o TV Sim, só Trabuco e Alckmin estão definidos entre 40 ministérios previstos. Quarenta pastas, e o critério ainda é o balcão do centrão.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2129756494904295577",
+      "issue": 295
     }
   ],
   "ultima_execucao": "2026-12-07T01:08:45+00:00"
