@@ -860,7 +860,7 @@
     },
     {
       "id": "02147d9182b49301",
-      "data": "2026-12-07T21:06:42+00:00",
+      "data": "2026-12-07T21:12:38+00:00",
       "categoria": "nova-republica",
       "tema_chave": "stf-absolve-collor-1994",
       "titulo": "Conheça alguns julgamentos históricos que marcaram os últimos 50 anos do STF",
@@ -869,7 +869,9 @@
       "texto": "Dezembro de 1992: Collor renuncia antes do fim do julgamento e o Senado condena assim mesmo, com 8 anos sem direitos políticos. Dezembro de 1994: o STF o absolve por falta de provas. Mesmo réu, mesmos fatos. Uma estrela no Senado, cinco no STF, e valeu a primeira avaliação.",
       "ano_evento": 1994,
       "charge": "contas/palacioassombra/charges/02147d9182b49301.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2130047856744534290",
+      "issue": 299
     }
   ],
   "ultima_execucao": "2026-12-07T21:06:42+00:00"
