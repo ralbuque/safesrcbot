@@ -1124,7 +1124,18 @@
       "status": "publicado",
       "post_id": "2129713310719451184",
       "issue": 294
+    },
+    {
+      "id": "516fdb4bd884ed2c",
+      "data": "2026-12-07T10:09:23+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "bnd-alemanha-dados-alvos-ucrania-tagesschau-7dez26",
+      "titulo": "German intelligence to help Ukraine target sites in Russia, public broadcaster says",
+      "fonte_url": "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/",
+      "cves": [],
+      "texto": "Segundo a ARD, o serviço de inteligência alemão (BND) prepara-se para fornecer à Ucrânia dados de alvos na Rússia e enviar equipe ao país, após reforma aprovada pelo Parlamento. Um passo relevante: a Europa trata a defesa ucraniana como segurança própria.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-06T18:54:23+00:00"
+  "ultima_execucao": "2026-12-07T10:09:23+00:00"
 }
