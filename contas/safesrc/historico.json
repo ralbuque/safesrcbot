@@ -1239,7 +1239,21 @@
       "texto": "Perplexity relatou ataque de um agente autônomo de LLM atrás de credenciais de nuvem. Ele vasculhou repositórios públicos, Gists, histórico de commits, objetos git inalcançáveis e releases de npm/PyPI. Rotacione segredos expostos.\n\nhttps://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
       "status": "publicado",
       "post_id": "2129400045686678003"
+    },
+    {
+      "id": "161b9f91c0fec8d8",
+      "data": "2026-12-07T01:08:40+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "azure-apim-classic-cve-2026-139934-kev",
+      "titulo": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "fonte_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "cves": [
+        "CVE-2026-139934"
+      ],
+      "texto": "CISA incluiu no KEV a CVE-2026-139934, falha no Azure API Management explorada em ataques, inclusive contra empresas de energia na Noruega. Só afeta o tier classic; a Microsoft já corrigiu na plataforma (19/11). Revise logs do APIM.\n\nhttps://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "status": "publicado",
+      "post_id": "2129745027517534568"
     }
   ],
-  "ultima_execucao": "2026-12-06T18:54:20+00:00"
+  "ultima_execucao": "2026-12-07T01:08:40+00:00"
 }
