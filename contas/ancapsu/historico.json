@@ -1206,14 +1206,16 @@
     },
     {
       "id": "13115d56cbccd4ad",
-      "data": "2026-12-07T21:06:45+00:00",
+      "data": "2026-12-07T21:12:17+00:00",
       "categoria": "economia",
       "tema_chave": "novo-pacote-fiscal-plano-desenvolvimento-trabuco-divida-837",
       "titulo": "Governo Lula apresenta hoje novo pacote fiscal para cortar gastos e aumentar a arrecadação",
       "fonte_url": "https://gazetabrasil.com.br/economia/2026/12/07/governo-lula-apresenta-hoje-novo-pacote-fiscal-para-cortar-gastos-e-aumentar-a-arrecadacao/",
       "cves": [],
-      "texto": "Governo Lula lançou nesta segunda o segundo pacote fiscal em duas semanas. Segundo o jornal O Tempo, o rótulo seria \"plano de desenvolvimento\", pra fugir de \"ajuste\". Dívida bruta: 83,7% do PIB. Quando a conta não fecha, o PT troca o nome, não o hábito de gastar.",
-      "status": "rascunho"
+      "texto": "Governo Lula lançou nesta segunda o segundo pacote fiscal em duas semanas. Mais do mesmo: um monte de cortes que não são cortes reais. Aumento de impostos brutal. Trabuco teria participado do planejamento desse pacote, mas a autoria é claramente do lula.",
+      "status": "publicado",
+      "post_id": "2130047769607819455",
+      "issue": 300
     }
   ],
   "ultima_execucao": "2026-12-07T21:06:45+00:00"
