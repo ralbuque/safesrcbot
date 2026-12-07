@@ -1216,7 +1216,18 @@
       "status": "publicado",
       "post_id": "2130047769607819455",
       "issue": 300
+    },
+    {
+      "id": "22daa7b02a215a64",
+      "data": "2026-12-07T23:56:29+00:00",
+      "categoria": "congresso",
+      "tema_chave": "pec-ajuste-fiscal-1-8-bpc-emendas-fundo-eleitoral-senado",
+      "titulo": "Governo apresenta 2ª etapa de ajuste fiscal com impacto de até R$ 100 bi em 2027",
+      "fonte_url": "https://www.folhavitoria.com.br/economia/governo-apresenta-2a-etapa-de-ajuste-fiscal-com-impacto-de-ate-r-100-bi-em-2027/",
+      "cves": [],
+      "texto": "Governo Lula anunciou PEC que limita o avanço real do gasto a 1,8% se a dívida subir, com revisão de BPC e Previdência e corte de 30% em emendas e fundo eleitoral. Revisar benefício agora é 'ajuste'. Quando era outro governo, a esquerda tinha outro nome para isso.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-07T21:06:45+00:00"
+  "ultima_execucao": "2026-12-07T23:56:29+00:00"
 }
