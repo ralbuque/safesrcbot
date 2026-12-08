@@ -885,7 +885,20 @@
       "ano_evento": 1892,
       "charge": "contas/palacioassombra/charges/5e8484cdc9475e56.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "fca57bbcd7ce7469",
+      "data": "2026-12-08T22:20:01+00:00",
+      "categoria": "populismo-1946-1964",
+      "tema_chave": "aragarcas-veloso-reincidente-anistia-1959",
+      "titulo": "Revolta militar na Amazônia tentou derrubar JK no 1º mês de governo",
+      "fonte_url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/revolta-militar-na-amazonia-tentou-derrubar-jk-no-1o-mes-de-governo",
+      "cves": [],
+      "texto": "1956: JK anistia os golpistas de Jacareacanga para pacificar o país.\n1959: o major Haroldo Veloso, um dos anistiados, tenta derrubá-lo de novo. Dura menos de 36 horas.\n\nJK chamou de pacificação. O major entendeu como ensaio geral.",
+      "ano_evento": 1959,
+      "charge": "contas/palacioassombra/charges/fca57bbcd7ce7469.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-07T23:56:21+00:00"
+  "ultima_execucao": "2026-12-08T22:20:01+00:00"
 }
