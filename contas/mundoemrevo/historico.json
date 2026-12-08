@@ -1150,7 +1150,18 @@
       "status": "publicado",
       "post_id": "2130048545939996674",
       "issue": 298
+    },
+    {
+      "id": "66701c9936744240",
+      "data": "2026-12-08T22:19:58+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "zelensky-parceiros-interceptar-misseis-oeste-ucrania-8dez26",
+      "titulo": "Ukraine war latest: Ukraine says AI-guided interceptor drone downed Russian jet-powered Geran-5 in head-on strike",
+      "fonte_url": "https://kyivindependent.com/ukraine-war-latest-ukraine-says-ai-guided-interceptor-drone-downed-russian-jet-powered-geran-5-in-head-on-strike/",
+      "cves": [],
+      "texto": "Zelensky pediu que os parceiros usem suas aeronaves para interceptar mísseis russos sobre o oeste da Ucrânia e disse que seria ação puramente defensiva. Derrubar míssil que vai cair sobre cidades ucranianas não é atacar ninguém. A agressão é de Moscou.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-07T21:06:37+00:00"
+  "ultima_execucao": "2026-12-08T22:19:58+00:00"
 }
