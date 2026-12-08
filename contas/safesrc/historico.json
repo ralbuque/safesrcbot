@@ -1265,7 +1265,21 @@
       "texto": "Aikido: duas contas bot da HashiCorp rodaram workflows que roubam segredos de CI em 12 repos (Vault, Packer, providers Terraform), incluindo credenciais de release. Recomendação: fixar versões, manter o lock file e pausar upgrades até a rotação.\n\nhttps://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
       "status": "publicado",
       "post_id": "2130046478504632547"
+    },
+    {
+      "id": "cf53d17826a992b5",
+      "data": "2026-12-08T22:19:59+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "sap-cloud-sdk-openapi-generator-cve-2026-120166",
+      "titulo": "Code Injection in SAP Cloud SDK for JavaScript OpenAPI Generator (CVE-2026-120166)",
+      "fonte_url": "https://app.opencve.io/cve/CVE-2026-120166",
+      "cves": [
+        "CVE-2026-120166"
+      ],
+      "texto": "SAP corrigiu code injection (CVE-2026-120166) no OpenAPI Generator do SAP Cloud SDK for JavaScript: uma spec OpenAPI manipulada injeta código. Afeta 1.41.0 até antes da 4.9.2. Atualize e gere clientes só de specs confiáveis.\n\nhttps://app.opencve.io/cve/CVE-2026-120166",
+      "status": "publicado",
+      "post_id": "2130428097388490879"
     }
   ],
-  "ultima_execucao": "2026-12-07T21:06:39+00:00"
+  "ultima_execucao": "2026-12-08T22:19:59+00:00"
 }
