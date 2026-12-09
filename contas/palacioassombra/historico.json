@@ -898,7 +898,20 @@
       "ano_evento": 1959,
       "charge": "contas/palacioassombra/charges/fca57bbcd7ce7469.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "b5db1b7e9102fb8d",
+      "data": "2026-12-09T22:20:28+00:00",
+      "categoria": "imperio",
+      "tema_chave": "guerra-cisplatina-uruguai-1825",
+      "titulo": "Guerra da Cisplatina",
+      "fonte_url": "https://pt.wikipedia.org/wiki/Guerra_da_Cisplatina",
+      "cves": [],
+      "texto": "Dez/1825: Dom Pedro I declara guerra para não perder a Cisplatina. 1828: assina a paz, e a Cisplatina vira Uruguai. Perdeu a guerra, a província e ainda criou, sem querer, o time que em 1950 estragaria a festa no Maracanã.",
+      "ano_evento": 1825,
+      "charge": "contas/palacioassombra/charges/b5db1b7e9102fb8d.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-08T22:20:01+00:00"
+  "ultima_execucao": "2026-12-09T22:20:28+00:00"
 }
