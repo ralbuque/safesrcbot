@@ -1279,7 +1279,21 @@
       "texto": "SAP corrigiu code injection (CVE-2026-120166) no OpenAPI Generator do SAP Cloud SDK for JavaScript: uma spec OpenAPI manipulada injeta código. Afeta 1.41.0 até antes da 4.9.2. Atualize e gere clientes só de specs confiáveis.\n\nhttps://app.opencve.io/cve/CVE-2026-120166",
       "status": "publicado",
       "post_id": "2130428097388490879"
+    },
+    {
+      "id": "48110b9ee87ce125",
+      "data": "2026-12-09T22:20:17+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "nemesiis-iis-aspnet-cve-2026-142748",
+      "titulo": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "fonte_url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "texto": "NemesIIS (CVE-2026-142748): RCE pré-autenticação no ASP.NET em .NET Framework sob IIS, via requisição HTTP manipulada. Correção saiu em 8/12 e a Huntress já vê exploração. Atualize o .NET Framework e priorize apps IIS expostas.\n\nhttps://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "status": "publicado",
+      "post_id": "2130789782246859198"
     }
   ],
-  "ultima_execucao": "2026-12-08T22:19:59+00:00"
+  "ultima_execucao": "2026-12-09T22:20:17+00:00"
 }
