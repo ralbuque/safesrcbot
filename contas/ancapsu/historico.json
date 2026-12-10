@@ -1260,7 +1260,18 @@
       "cves": [],
       "texto": "A PF enviou a Fachin relatórios que apontam indícios de possíveis crimes de Moraes, Toffoli e Kassio no caso Master. Indício não é condenação. Mas o tribunal que trata suspeita alheia com rigor agora decide se investiga os próprios ministros. Teste de corporativismo.",
       "status": "rascunho"
+    },
+    {
+      "id": "376cd6ba3461d48b",
+      "data": "2026-12-10T10:35:51+00:00",
+      "categoria": "eleicoes-partidos",
+      "tema_chave": "pec-ajuste-relator-camilo-doacao-empresarial-fundo-eleitoral",
+      "titulo": "PEC do ajuste: relator poupa fundo partidário e prevê doação PJ a campanhas",
+      "fonte_url": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-relator-poupa-fundo-partidario-e-preve-doacao-pj-a-campanhas/",
+      "cves": [],
+      "texto": "Camilo Santana (PT-CE), relator da PEC do ajuste, incluiu no parecer a volta das doações de empresas a campanhas, sugestão de Alcolumbre segundo ele. O corte de 30% no fundão só vale com o gatilho da dívida. Ajuste à brasileira: o dinheiro público fica e o privado ainda entra.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-09T22:20:22+00:00"
+  "ultima_execucao": "2026-12-10T10:35:51+00:00"
 }
