@@ -1172,7 +1172,18 @@
       "cves": [],
       "texto": "Rubio chamou de \"ingrata\" a fala de Zelensky ao Politico de que o governo Trump não quer a vitória ucraniana. Disse que os EUA deram mais ajuda que qualquer país. Kyiv reconhece a ajuda, mas o que pede são Patriots e pressão real sobre Putin, não a paz do agressor.",
       "status": "rascunho"
+    },
+    {
+      "id": "e0cb702ee1e3bf37",
+      "data": "2026-12-10T10:35:50+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "gerasimov-orikhiv-alegacao-isw-9dez26",
+      "titulo": "ISW Russian Offensive Campaign Assessment, December 9, 2026",
+      "fonte_url": "https://www.kyivpost.com/post/92548",
+      "cves": [],
+      "texto": "Gerasimov disse a Putin que a Rússia tomou Orikhiv e está a menos de 2 km de Zaporíjia. Segundo o ISW, isso contraria as evidências, e até blogueiros militares russos estranharam. O ISW avalia que Putin não deve negociar a sério antes da primavera de 2027.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-09T22:20:21+00:00"
+  "ultima_execucao": "2026-12-10T10:35:50+00:00"
 }
