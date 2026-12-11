@@ -1183,7 +1183,18 @@
       "cves": [],
       "texto": "Gerasimov disse a Putin que a Rússia tomou Orikhiv e está a menos de 2 km de Zaporíjia. Segundo o ISW, isso contraria as evidências, e até blogueiros militares russos estranharam. O ISW avalia que Putin não deve negociar a sério antes da primavera de 2027.",
       "status": "rascunho"
+    },
+    {
+      "id": "0d266c32c68c41e1",
+      "data": "2026-12-11T20:44:40+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "zaporizhzhia-onibus-25-mortos-tregua-natal-11dez26",
+      "titulo": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
+      "fonte_url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
+      "cves": [],
+      "texto": "Ataques russos a um ônibus urbano e a um micro-ônibus em Zaporizhzhia mataram 25 pessoas nesta sexta, segundo o premiê ucraniano. Zelensky diz que o ataque foi deliberado. No mesmo dia, Trump disse que Putin topou trégua de fim de ano. Pelo histórico, o Kremlin precisa provar.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-10T10:35:50+00:00"
+  "ultima_execucao": "2026-12-11T20:44:40+00:00"
 }
