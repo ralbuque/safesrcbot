@@ -1293,7 +1293,19 @@
       "texto": "NemesIIS (CVE-2026-142748): RCE pré-autenticação no ASP.NET em .NET Framework sob IIS, via requisição HTTP manipulada. Correção saiu em 8/12 e a Huntress já vê exploração. Atualize o .NET Framework e priorize apps IIS expostas.\n\nhttps://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
       "status": "publicado",
       "post_id": "2130789782246859198"
+    },
+    {
+      "id": "b9586032f91b190c",
+      "data": "2026-12-11T20:44:29+00:00",
+      "categoria": "incidente",
+      "tema_chave": "github-may-breach-4300-repos-ghes-signing-key",
+      "titulo": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "fonte_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "cves": [],
+      "texto": "GitHub atualizou o balanço do ataque de maio: ~4.300 repositórios internos roubados (~500 a mais) e dados de clientes enterprise expostos. Um repo tinha a chave de assinatura de updates do GHES. Lição: fixe Actions por commit SHA e rotacione segredos.\n\nhttps://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "status": "publicado",
+      "post_id": "2131490427769352392"
     }
   ],
-  "ultima_execucao": "2026-12-09T22:20:17+00:00"
+  "ultima_execucao": "2026-12-11T20:44:29+00:00"
 }
