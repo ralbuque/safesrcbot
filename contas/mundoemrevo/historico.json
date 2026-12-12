@@ -1194,7 +1194,18 @@
       "cves": [],
       "texto": "Ataques russos a um ônibus urbano e a um micro-ônibus em Zaporizhzhia mataram 25 pessoas nesta sexta, segundo o premiê ucraniano. Zelensky diz que o ataque foi deliberado. No mesmo dia, Trump disse que Putin topou trégua de fim de ano. Pelo histórico, o Kremlin precisa provar.",
       "status": "rascunho"
+    },
+    {
+      "id": "a0fb39001214db46",
+      "data": "2026-12-12T10:47:03+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "putin-coletiva-8100km-isw-83km-10dez26",
+      "titulo": "Putin inflated territorial gains in Ukraine in 2026 nearly 100-fold – ISW",
+      "fonte_url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067343/",
+      "cves": [],
+      "texto": "Putin disse na coletiva de fim de ano que a Rússia tomou 8.100 km² em 2026. O ISW estima o ganho líquido em 83,2 km², quase cem vezes menos. Enquanto o Kremlin vende a conquista de Donetsk como \"inevitável\", a ofensiva russa praticamente empacou neste ano.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-11T20:44:40+00:00"
+  "ultima_execucao": "2026-12-12T10:47:03+00:00"
 }
