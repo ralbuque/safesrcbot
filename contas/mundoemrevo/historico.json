@@ -1205,7 +1205,18 @@
       "cves": [],
       "texto": "Putin disse na coletiva de fim de ano que a Rússia tomou 8.100 km² em 2026. O ISW estima o ganho líquido em 83,2 km², quase cem vezes menos. Enquanto o Kremlin vende a conquista de Donetsk como \"inevitável\", a ofensiva russa praticamente empacou neste ano.",
       "status": "rascunho"
+    },
+    {
+      "id": "3db7d98c769aa801",
+      "data": "2026-12-13T16:28:58+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "g20-miami-putin-zoom-zelensky-fora-12dez26",
+      "titulo": "Trump's G20 to feature Putin on 'Zoom', dinner with Xi – and no Zelensky",
+      "fonte_url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
+      "cves": [],
+      "texto": "Trump confirmou que Putin participará do G20 em Miami por Zoom. Zelensky não foi convidado: segundo Trump, a Ucrânia não é membro do grupo. Resultado: o país invadido fica fora da mesa, e o invasor, que recusou ir pessoalmente, entra por vídeo.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-12T10:47:03+00:00"
+  "ultima_execucao": "2026-12-13T16:28:58+00:00"
 }
