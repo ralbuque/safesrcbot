@@ -1305,7 +1305,21 @@
       "texto": "GitHub atualizou o balanço do ataque de maio: ~4.300 repositórios internos roubados (~500 a mais) e dados de clientes enterprise expostos. Um repo tinha a chave de assinatura de updates do GHES. Lição: fixe Actions por commit SHA e rotacione segredos.\n\nhttps://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
       "status": "publicado",
       "post_id": "2131490427769352392"
+    },
+    {
+      "id": "ef243d870f3f30ff",
+      "data": "2026-12-13T02:25:09+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "iis-forms-auth-bypass-cve-2026-105519-oob",
+      "titulo": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+      "fonte_url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "texto": "Microsoft lançou patch emergencial para o CVE-2026-105519 no IIS, explorado como zero-day. O ataque exige app com ASP.NET Forms authentication e restrições de acesso por configuração. Aplique este patch além do de NemesIIS e faça os restarts necessários.\n\nhttps://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "status": "publicado",
+      "post_id": "2131938568218005549"
     }
   ],
-  "ultima_execucao": "2026-12-11T20:44:29+00:00"
+  "ultima_execucao": "2026-12-13T02:25:09+00:00"
 }
