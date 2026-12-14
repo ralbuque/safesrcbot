@@ -1186,14 +1186,16 @@
     },
     {
       "id": "0d266c32c68c41e1",
-      "data": "2026-12-11T20:44:40+00:00",
+      "data": "2026-12-14T03:51:34+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "zaporizhzhia-onibus-25-mortos-tregua-natal-11dez26",
       "titulo": "'Absolutely insane' — Russian strikes on Zaporizhzhia buses kill at least 25, injure 16",
       "fonte_url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/",
       "cves": [],
       "texto": "Ataques russos a um ônibus urbano e a um micro-ônibus em Zaporizhzhia mataram 25 pessoas nesta sexta, segundo o premiê ucraniano. Zelensky diz que o ataque foi deliberado. No mesmo dia, Trump disse que Putin topou trégua de fim de ano. Pelo histórico, o Kremlin precisa provar.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2132322577981034928",
+      "issue": 312
     },
     {
       "id": "a0fb39001214db46",
