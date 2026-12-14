@@ -914,7 +914,7 @@
     },
     {
       "id": "35f67d3204413bad",
-      "data": "2026-12-13T16:28:55+00:00",
+      "data": "2026-12-14T03:47:22+00:00",
       "categoria": "regime-militar",
       "tema_chave": "pedro-aleixo-voto-contra-ai5-junta-1969",
       "titulo": "ALEIXO, Pedro (Dicionário Histórico-Biográfico, CPDOC/FGV)",
@@ -923,7 +923,9 @@
       "texto": "Dez/1968: o vice Pedro Aleixo é o único a votar contra o AI-5. Ago/1969: Costa e Silva adoece e, pela Constituição, o vice assumiria. Uma junta militar assume no lugar.\n\nFeedback do RH: \"não alinhado com a cultura da empresa\".",
       "ano_evento": 1968,
       "charge": "contas/palacioassombra/charges/35f67d3204413bad.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2132321521188368719",
+      "issue": 319
     }
   ],
   "ultima_execucao": "2026-12-13T16:28:55+00:00"
