@@ -1324,14 +1324,16 @@
     },
     {
       "id": "de7e6cb77e2186fc",
-      "data": "2026-12-14T20:49:33+00:00",
+      "data": "2026-12-14T20:54:14+00:00",
       "categoria": "economia",
       "tema_chave": "congresso-derrubar-vetos-reajuste-servidores-judiciario-mpu-pos-ajuste",
       "titulo": "Congresso pode restabelecer reajustes a servidores do Judiciário e Legislativo",
       "fonte_url": "https://www.infomoney.com.br/mercados/congresso-pode-restabelecer-reajustes-a-servidores-do-judiciario-e-legislativo/",
       "cves": [],
       "texto": "Dias após aprovar um ajuste fiscal com freio em gasto de pessoal, o Congresso deve derrubar vetos de Lula a dois reajustes de 8% (2027 e 2028) a servidores do Judiciário e do MPU, diz O Globo. Para o contribuinte, ajuste. Para os Poderes, a conta fica para depois.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2132579941233365252",
+      "issue": 321
     }
   ],
   "ultima_execucao": "2026-12-14T20:49:33+00:00"
