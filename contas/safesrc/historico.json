@@ -1319,7 +1319,21 @@
       "texto": "Microsoft lançou patch emergencial para o CVE-2026-105519 no IIS, explorado como zero-day. O ataque exige app com ASP.NET Forms authentication e restrições de acesso por configuração. Aplique este patch além do de NemesIIS e faça os restarts necessários.\n\nhttps://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
       "status": "publicado",
       "post_id": "2131938568218005549"
+    },
+    {
+      "id": "7bb9572f2d6a1cc7",
+      "data": "2026-12-14T20:49:30+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "vite-dev-server-cve-2026-140097-ai-creds",
+      "titulo": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "fonte_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "texto": "CVE-2026-140097 (CVSS 9.1) no Vite está sendo explorada: o implante rouba logins do Claude Code, Codex e Gemini CLI. Afeta dev servers expostos na rede (--host). Atualize o Vite, não exponha o dev server e rotacione tokens se ele já esteve acessível.\n\nhttps://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "status": "publicado",
+      "post_id": "2132578857458844001"
     }
   ],
-  "ultima_execucao": "2026-12-13T02:25:09+00:00"
+  "ultima_execucao": "2026-12-14T20:49:30+00:00"
 }
