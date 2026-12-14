@@ -1227,14 +1227,16 @@
     },
     {
       "id": "a2d6f2de3a7584c8",
-      "data": "2026-12-14T20:49:30+00:00",
+      "data": "2026-12-14T20:54:58+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "russia-confirma-tres-tregua-feriados-14dez26",
       "titulo": "Russia's Defence Ministry confirms three ceasefires for Christmas and New Year",
       "fonte_url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067689/",
       "cves": [],
-      "texto": "Moscou confirmou três pausas nos ataques à Ucrânia: Natal, Ano-Novo e Natal ortodoxo, valendo só se Kiev fizer o mesmo. Kiev aceitou e quer que a guerra não recomece depois. Trégua de feriado não é paz: a guerra só acaba quando o Kremlin parar de atacar, em qualquer data.",
-      "status": "rascunho"
+      "texto": "Moscou confirmou três pausas nos ataques à Ucrânia: Natal, Ano-Novo e Natal ortodoxo, valendo só se Kyiv fizer o mesmo. Kyiv aceitou e quer que a guerra não recomece depois. Trégua de feriado não é paz: a guerra só acaba quando o Kremlin parar de atacar, em qualquer data.",
+      "status": "publicado",
+      "post_id": "2132580126487359755",
+      "issue": 320
     }
   ],
   "ultima_execucao": "2026-12-14T20:49:30+00:00"
