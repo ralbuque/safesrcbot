@@ -930,7 +930,20 @@
       "status": "publicado",
       "post_id": "2132321521188368719",
       "issue": 319
+    },
+    {
+      "id": "2bf4af49095ddd5b",
+      "data": "2026-12-14T20:49:34+00:00",
+      "categoria": "nova-republica",
+      "tema_chave": "dilma-saudacao-mandioca-2015",
+      "titulo": "Dilma saúda a mandioca e fala em 'mulheres sapiens' em jogos indígenas",
+      "fonte_url": "https://www.gazetadopovo.com.br/vida-publica/dilma-sauda-a-mandioca-e-fala-em-mulheres-sapiens-em-jogos-indigenas-1hhqerwmaoh6nnof10quuse3u/",
+      "cves": [],
+      "texto": "Junho de 2015: Dilma saúda a mandioca, \"uma das maiores conquistas do Brasil\". Planta rústica, aguenta seca e solo ruim. Agosto de 2016: o Senado tira Dilma do cargo. Das duas, só uma foi arrancada.",
+      "ano_evento": 2015,
+      "charge": "contas/palacioassombra/charges/2bf4af49095ddd5b.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-13T16:28:55+00:00"
+  "ultima_execucao": "2026-12-14T20:49:34+00:00"
 }
