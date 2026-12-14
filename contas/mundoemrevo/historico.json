@@ -1208,14 +1208,16 @@
     },
     {
       "id": "3db7d98c769aa801",
-      "data": "2026-12-13T16:28:58+00:00",
+      "data": "2026-12-14T03:47:27+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "g20-miami-putin-zoom-zelensky-fora-12dez26",
       "titulo": "Trump's G20 to feature Putin on 'Zoom', dinner with Xi – and no Zelensky",
       "fonte_url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
       "cves": [],
       "texto": "Trump confirmou que Putin participará do G20 em Miami por Zoom. Zelensky não foi convidado: segundo Trump, a Ucrânia não é membro do grupo. Resultado: o país invadido fica fora da mesa, e o invasor, que recusou ir pessoalmente, entra por vídeo.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2132321543577297205",
+      "issue": 318
     }
   ],
   "ultima_execucao": "2026-12-13T16:28:58+00:00"
