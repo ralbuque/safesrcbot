@@ -1333,7 +1333,19 @@
       "texto": "CVE-2026-140097 (CVSS 9.1) no Vite está sendo explorada: o implante rouba logins do Claude Code, Codex e Gemini CLI. Afeta dev servers expostos na rede (--host). Atualize o Vite, não exponha o dev server e rotacione tokens se ele já esteve acessível.\n\nhttps://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
       "status": "publicado",
       "post_id": "2132578857458844001"
+    },
+    {
+      "id": "4697d64897f313be",
+      "data": "2026-12-15T23:53:30+00:00",
+      "categoria": "supply-chain",
+      "tema_chave": "bex-co-github-actions-logs-secrets-exfil",
+      "titulo": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "fonte_url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "cves": [],
+      "texto": "Ataque ao repo bex-co/bex: commits maliciosos alteraram 4 scripts de CI e o redator de logs para despejar credenciais e Kubernetes Secrets nos logs públicos do Actions. Restrinja segredos de produção a environments protegidos.\n\nhttps://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "status": "publicado",
+      "post_id": "2132987537794928963"
     }
   ],
-  "ultima_execucao": "2026-12-15T02:07:14+00:00"
+  "ultima_execucao": "2026-12-15T23:53:30+00:00"
 }
