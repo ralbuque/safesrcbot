@@ -1337,14 +1337,16 @@
     },
     {
       "id": "6a3c9b62020fcc0f",
-      "data": "2026-12-15T02:07:14+00:00",
+      "data": "2026-12-15T02:24:45+00:00",
       "categoria": "liberdades",
       "tema_chave": "stf-retira-pauta-van-hattem-reu-calunia-delegado-pf",
       "titulo": "STF retira de pauta julgamento de ação contra Marcel van Hattem",
       "fonte_url": "https://www.cartacapital.com.br/politica/stf-retira-de-pauta-julgamento-de-acao-contra-marcel-van-hattem/",
       "cves": [],
       "texto": "A Primeira Turma do STF tirou de pauta o julgamento que poderia tornar Van Hattem réu por calúnia e injúria contra delegado da PF, após intervenção de Motta e Alcolumbre. Dino e Moraes já votaram por aceitar a denúncia. Fala na tribuna não deveria virar ação penal.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2132663118191022334",
+      "issue": 324
     }
   ],
   "ultima_execucao": "2026-12-15T02:07:14+00:00"
