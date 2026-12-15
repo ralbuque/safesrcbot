@@ -1240,14 +1240,16 @@
     },
     {
       "id": "03b95246cdf7ce3e",
-      "data": "2026-12-15T02:07:13+00:00",
+      "data": "2026-12-15T02:24:57+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "onu-baixas-civis-recorde-conselho-seguranca-14dez26",
       "titulo": "Ukraine war is spreading as civilian casualties reach four-year high, UN warns",
       "fonte_url": "https://www.thenationalnews.com/news/2026/12/14/ukraine-war-is-spreading-as-civilian-casualties-reach-four-year-high-un-warns/",
       "cves": [],
       "texto": "A ONU alertou o Conselho de Segurança que as baixas civis na Ucrânia em 2026 são as maiores desde a invasão de 2022, segundo Rosemary DiCarlo. Moscou anuncia pausas de feriado, mas a guerra segue sem desacelerar e a rede elétrica ucraniana sofre no inverno.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2132663169097125999",
+      "issue": 323
     }
   ],
   "ultima_execucao": "2026-12-15T02:07:13+00:00"
