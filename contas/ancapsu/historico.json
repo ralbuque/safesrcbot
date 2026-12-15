@@ -1347,7 +1347,18 @@
       "status": "publicado",
       "post_id": "2132663118191022334",
       "issue": 324
+    },
+    {
+      "id": "1f13e9e962d96d05",
+      "data": "2026-12-15T23:53:21+00:00",
+      "categoria": "stf-judiciario",
+      "tema_chave": "fux-retira-pauta-afastamento-andrei-pf-fachin-agu-2a-turma",
+      "titulo": "A pedido de Fachin, Fux retira de pauta afastamento de Andrei da PF",
+      "fonte_url": "https://www.metropoles.com/colunas/manoela-alcantara/a-pedido-de-fachin-fux-retira-de-pauta-afastamento-de-andrei-da-pf",
+      "cves": [],
+      "texto": "Um dia depois de a AGU pedir que o caso saísse da 2ª Turma, Fux retirou de pauta, a pedido de Fachin, o julgamento do afastamento do chefe da PF, Andrei Rodrigues, determinado por Mendonça no caso Master. O governo pede, o STF atende. Coincidência de calendário, claro.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-15T02:07:14+00:00"
+  "ultima_execucao": "2026-12-15T23:53:21+00:00"
 }
