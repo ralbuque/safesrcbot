@@ -946,7 +946,7 @@
     },
     {
       "id": "9d11cb7dba917950",
-      "data": "2026-12-15T02:07:06+00:00",
+      "data": "2026-12-15T02:24:18+00:00",
       "categoria": "regime-militar",
       "tema_chave": "figueiredo-cheiro-de-cavalo-1978",
       "titulo": "Prefiro cheiro de cavalo",
@@ -955,7 +955,9 @@
       "texto": "1978: o regime lança a campanha \"João do Povo\" para humanizar o general Figueiredo. Em agosto, perguntam se ele está gostando do cheiro do povo. Resposta: prefere o de cavalo. A campanha foi sabotada por um único funcionário: o próprio candidato.",
       "ano_evento": 1978,
       "charge": "contas/palacioassombra/charges/9d11cb7dba917950.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2132663007305953333",
+      "issue": 325
     }
   ],
   "ultima_execucao": "2026-12-15T02:07:06+00:00"
