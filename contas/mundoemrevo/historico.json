@@ -1264,14 +1264,16 @@
     },
     {
       "id": "b40b01e006e783ee",
-      "data": "2026-12-16T11:41:47+00:00",
+      "data": "2026-12-16T11:49:23+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "kyiv-misseis-balisticos-7-mortos-troca-prisioneiros-15dez26",
       "titulo": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
       "fonte_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
       "cves": [],
       "texto": "Horas depois da fase inicial de uma troca de prisioneiros que deve ser a maior da guerra, mísseis russos mataram ao menos 7 pessoas em Kyiv; 4 crianças estão entre os feridos, segundo autoridades. Negociar com uma mão e atacar civis com a outra é o método do Kremlin.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2133167603321537009",
+      "issue": 329
     }
   ],
   "ultima_execucao": "2026-12-16T11:41:47+00:00"
