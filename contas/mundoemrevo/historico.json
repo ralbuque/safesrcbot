@@ -1261,7 +1261,18 @@
       "cves": [],
       "texto": "Segundo Zelensky, 500 militares ucranianos voltaram do cativeiro russo no 1º dia de uma troca de dois dias. É a 78ª desde a invasão e a maior em número de soldados de uma só vez, diz o Quartel-General de Coordenação. Quem segue preso não pode ser esquecido.",
       "status": "rascunho"
+    },
+    {
+      "id": "b40b01e006e783ee",
+      "data": "2026-12-16T11:41:47+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "kyiv-misseis-balisticos-7-mortos-troca-prisioneiros-15dez26",
+      "titulo": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+      "fonte_url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+      "cves": [],
+      "texto": "Horas depois da fase inicial de uma troca de prisioneiros que deve ser a maior da guerra, mísseis russos mataram ao menos 7 pessoas em Kyiv; 4 crianças estão entre os feridos, segundo autoridades. Negociar com uma mão e atacar civis com a outra é o método do Kremlin.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-15T23:53:19+00:00"
+  "ultima_execucao": "2026-12-16T11:41:47+00:00"
 }
