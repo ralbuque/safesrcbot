@@ -1345,7 +1345,19 @@
       "texto": "Ataque ao repo bex-co/bex: commits maliciosos alteraram 4 scripts de CI e o redator de logs para despejar credenciais e Kubernetes Secrets nos logs públicos do Actions. Restrinja segredos de produção a environments protegidos.\n\nhttps://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
       "status": "publicado",
       "post_id": "2132987537794928963"
+    },
+    {
+      "id": "03ade0e1c4da372e",
+      "data": "2026-12-16T11:41:40+00:00",
+      "categoria": "supply-chain",
+      "tema_chave": "zotero-mcp-server-pypi-0-18-1-hijack",
+      "titulo": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "fonte_url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "cves": [],
+      "texto": "zotero-mcp-server 0.18.1 no PyPI foi sequestrado em 10/12 e traz um downloader de malware para Windows e macOS, acionado ao iniciar o servidor MCP. A versão segura é a 0.18.0. Fixe versões em clientes MCP (uvx) e rotacione credenciais se rodou a 0.18.1.\n\nhttps://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "status": "publicado",
+      "post_id": "2133165822000455833"
     }
   ],
-  "ultima_execucao": "2026-12-15T23:53:30+00:00"
+  "ultima_execucao": "2026-12-16T11:41:40+00:00"
 }
