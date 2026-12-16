@@ -1357,7 +1357,21 @@
       "texto": "zotero-mcp-server 0.18.1 no PyPI foi sequestrado em 10/12 e traz um downloader de malware para Windows e macOS, acionado ao iniciar o servidor MCP. A versão segura é a 0.18.0. Fixe versões em clientes MCP (uvx) e rotacione credenciais se rodou a 0.18.1.\n\nhttps://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
       "status": "publicado",
       "post_id": "2133165822000455833"
+    },
+    {
+      "id": "8e7c19d1a8956016",
+      "data": "2026-12-16T20:26:24+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "fastcore-cve-2026-65320-unpatched-poc",
+      "titulo": "Widely used Python library has been vulnerable for nearly five months",
+      "fonte_url": "https://www.techzine.eu/news/devops/146585/widely-used-python-library-has-been-vulnerable-for-nearly-five-months/",
+      "cves": [
+        "CVE-2026-65320"
+      ],
+      "texto": "A CVE-2026-65320, na biblioteca Python fastcore, seguia sem correção em 14/12: reportada em 20/07, com PoC público desde 26/09, mesmo após novas versões. Verifique se seus projetos dependem do fastcore e reduza a exposição até haver patch.\n\nhttps://www.techzine.eu/news/devops/146585/widely-used-python-library-has-been-vulnerable-for-nearly-five-months/",
+      "status": "publicado",
+      "post_id": "2133297824552857881"
     }
   ],
-  "ultima_execucao": "2026-12-16T11:41:40+00:00"
+  "ultima_execucao": "2026-12-16T20:26:24+00:00"
 }
