@@ -1373,7 +1373,18 @@
       "status": "publicado",
       "post_id": "2133167462568849477",
       "issue": 330
+    },
+    {
+      "id": "6f34f3642a00d0da",
+      "data": "2026-12-16T20:26:16+00:00",
+      "categoria": "eleicoes-partidos",
+      "tema_chave": "fux-derruba-dino-diplomacao-deltan-dallagnol-16dez",
+      "titulo": "Fux derruba decisão de Dino e libera diplomação de Deltan Dallagnol",
+      "fonte_url": "https://metropoles.com/colunas/manoela-alcantara/fux-derruba-decisao-de-dino-e-determina-diplomacao-de-deltan-dallagnol",
+      "cves": [],
+      "texto": "Dino suspendeu a diplomação de Deltan Dallagnol em processo que tratava de um vídeo; horas depois, Fux derrubou a liminar, citando desrespeito às regras de distribuição. Deltan teve 25% dos votos válidos e o TSE ainda não julgou o registro. O STF virou árbitro da urna.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-16T11:41:37+00:00"
+  "ultima_execucao": "2026-12-16T20:26:16+00:00"
 }
