@@ -961,7 +961,7 @@
     },
     {
       "id": "b2a45f945799c3e0",
-      "data": "2026-12-15T23:53:18+00:00",
+      "data": "2026-12-16T11:49:31+00:00",
       "categoria": "republica-velha",
       "tema_chave": "grande-naturalizacao-decreto-58a-1889",
       "titulo": "DECRETO Nº 58-A, DE 14 DE DEZEMBRO DE 1889",
@@ -970,7 +970,9 @@
       "texto": "14/12/1889: o Governo Provisório decreta que todo estrangeiro já morando aqui vira brasileiro, salvo quem recusar na municipalidade em até 6 meses. Foi o primeiro \"ao continuar navegando, você aceita os termos\" do país. O botão de recusar era uma fila.",
       "ano_evento": 1889,
       "charge": "contas/palacioassombra/charges/b2a45f945799c3e0.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2133167634023584130",
+      "issue": 328
     }
   ],
   "ultima_execucao": "2026-12-15T23:53:18+00:00"
