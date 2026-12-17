@@ -1386,7 +1386,25 @@
       "texto": "CISA adicionou 22 falhas ao catálogo KEV, com exploração ativa. Entre elas: Apache Tomcat (CVE-2023-45648) e SAP NetWeaver AS ABAP (CVE-2026-120017). Se você roda apps Java em Tomcat, confira a versão e priorize o patch.\n\nhttps://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "status": "publicado",
       "post_id": "2133375128738382112"
+    },
+    {
+      "id": "89338378b7e6e3c2",
+      "data": "2026-12-17T23:07:32+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "cisco-asa-ftd-cve-2026-131524-kev",
+      "titulo": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
+      "fonte_url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/",
+      "cves": [
+        "CVE-2026-131524",
+        "CVE-2026-131525",
+        "CVE-2026-131526",
+        "CVE-2026-131527",
+        "CVE-2026-131529"
+      ],
+      "texto": "Cisco confirmou exploração ativa da CVE-2026-131524, RCE crítico no servidor web de VPN do ASA e do FTD. Já está no CISA KEV. Outras 4 falhas de SSL VPN (CVE-2026-131525, -131526, -131527, -131529) não são corrigidas por essas versões.\n\nhttps://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/",
+      "status": "publicado",
+      "post_id": "2133700812618481837"
     }
   ],
-  "ultima_execucao": "2026-12-17T15:00:52+00:00"
+  "ultima_execucao": "2026-12-17T23:07:32+00:00"
 }
