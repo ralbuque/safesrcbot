@@ -986,7 +986,20 @@
       "ano_evento": 1962,
       "charge": "contas/palacioassombra/charges/4933abbe9a7b24b1.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "ffe8c674f225aff1",
+      "data": "2026-12-17T15:00:54+00:00",
+      "categoria": "nova-republica",
+      "tema_chave": "primeira-eleicao-direta-1989-22-candidatos",
+      "titulo": "Finalmente, eleições diretas para presidente (Vinte e dois candidatos concorrem à primeira eleição presidencial direta em 29 anos)",
+      "fonte_url": "https://memorialdademocracia.com.br/card/finalmente-eleicoes-diretas-para-presidente",
+      "cves": [],
+      "texto": "17/12/1989: 2º turno da primeira eleição direta para presidente em 29 anos. No 1º turno, eram 22 candidatos. Em 2026, só dois voltaram à disputa: Lula e Caiado. O Brasil esperou 29 anos pelo voto direto. Pela renovação, está no 37º ano de fila.",
+      "ano_evento": 1989,
+      "charge": "contas/palacioassombra/charges/ffe8c674f225aff1.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-17T01:33:11+00:00"
+  "ultima_execucao": "2026-12-17T15:00:54+00:00"
 }
