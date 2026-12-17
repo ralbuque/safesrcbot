@@ -973,7 +973,20 @@
       "status": "publicado",
       "post_id": "2133167634023584130",
       "issue": 328
+    },
+    {
+      "id": "4933abbe9a7b24b1",
+      "data": "2026-12-17T01:33:11+00:00",
+      "categoria": "populismo-1946-1964",
+      "tema_chave": "13-salario-jango-1962-parcelamento-1965",
+      "titulo": "13º vence previsão negativa e chega aos 50 anos",
+      "fonte_url": "https://www12.senado.leg.br/noticias/especiais/especial-cidadania/13o-vence-previsao-negativa-e-chega-aos-50-anos",
+      "cves": [],
+      "texto": "1962, O Globo: o 13º salário seria “desastroso para o País”. 1964: derrubam o Jango. 1965: o regime militar mexe no 13º e a medida mais radical que encontra é parcelar em duas vezes. Nem a ditadura teve coragem de acabar com o desastre.",
+      "ano_evento": 1962,
+      "charge": "contas/palacioassombra/charges/4933abbe9a7b24b1.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-15T23:53:18+00:00"
+  "ultima_execucao": "2026-12-17T01:33:11+00:00"
 }
