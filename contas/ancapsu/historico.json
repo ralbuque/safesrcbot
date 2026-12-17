@@ -1384,7 +1384,18 @@
       "cves": [],
       "texto": "Dino suspendeu a diplomação de Deltan Dallagnol em processo que tratava de um vídeo; horas depois, Fux derrubou a liminar, citando desrespeito às regras de distribuição. Deltan teve 25% dos votos válidos e o TSE ainda não julgou o registro. O STF virou árbitro da urna.",
       "status": "rascunho"
+    },
+    {
+      "id": "5b090e171daf8b31",
+      "data": "2026-12-17T01:33:05+00:00",
+      "categoria": "stf-judiciario",
+      "tema_chave": "stf-valida-dosimetria-8x2-conclusao-moraes-sem-reducao-automatica",
+      "titulo": "STF valida Lei da Dosimetria e pode reduzir pena de Bolsonaro",
+      "fonte_url": "https://atarde.com.br/politica/stf-valida-lei-da-dosimetria-e-pode-reduzir-pena-de-bolsonaro-1412832",
+      "cves": [],
+      "texto": "STF valida a Lei da Dosimetria por 8 a 2, seguindo Moraes, mas com trava: a regra só vale quando os crimes decorrem de uma única ação, e não há redução automática da pena de Bolsonaro. O Congresso legisla, o STF define até onde a lei vale. Já conhecemos o roteiro.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-16T20:26:16+00:00"
+  "ultima_execucao": "2026-12-17T01:33:05+00:00"
 }
