@@ -1309,7 +1309,18 @@
       "cves": [],
       "texto": "Segundo o Estado-Maior ucraniano, drones atingiram a refinaria de Ryazan na madrugada de 17/12: duas unidades de destilação primária (AVT-1 e AVT-4) foram danificadas, com incêndio. Enquanto a Rússia castiga a rede elétrica ucraniana, Kiev mira o combustível da guerra.",
       "status": "rascunho"
+    },
+    {
+      "id": "ea168ff8e0c22d0e",
+      "data": "2026-12-17T23:07:31+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "ataque-energia-152-drones-12-mortos-17dez26",
+      "titulo": "Russian attacks kill 12, injure 73, across Ukraine over past day, as Moscow continues targeting energy sector",
+      "fonte_url": "https://kyivindependent.com/russian-attacks-kill-12-injure-73-across-ukraine-over-past-day-as-moscow-continues-targeting-energy-sector/",
+      "cves": [],
+      "texto": "A Força Aérea ucraniana diz que a Rússia lançou 152 drones na madrugada de quinta, 90 deles a jato; 105 foram abatidos ou neutralizados. Em um dia, ataques russos deixaram 12 mortos e 73 feridos, segundo o Kyiv Independent. Mirar a rede elétrica no inverno é pressão sobre civis.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-17T19:41:22+00:00"
+  "ultima_execucao": "2026-12-17T23:07:31+00:00"
 }
