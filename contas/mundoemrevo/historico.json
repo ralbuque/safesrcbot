@@ -1298,7 +1298,18 @@
       "cves": [],
       "texto": "Em Bruxelas, Zelensky disse querer a paz em 2027, chamou de absurdo a alegação de Trump de que Kyiv não quer acordo e o acusou de ficar do lado da Rússia. Quem invadiu em 2022 e segue bombardeando cidades ucranianas é Moscou; a Europa reafirma o apoio.",
       "status": "rascunho"
+    },
+    {
+      "id": "cd7e7b85d99ffc5a",
+      "data": "2026-12-17T19:41:22+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "ryazan-refinaria-avt1-avt4-17dez26",
+      "titulo": "Ukraine strikes major oil refinery in Russia's Ryazan Oblast, damaging 2 processing units, General Staff confirms",
+      "fonte_url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/",
+      "cves": [],
+      "texto": "Segundo o Estado-Maior ucraniano, drones atingiram a refinaria de Ryazan na madrugada de 17/12: duas unidades de destilação primária (AVT-1 e AVT-4) foram danificadas, com incêndio. Enquanto a Rússia castiga a rede elétrica ucraniana, Kiev mira o combustível da guerra.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-17T15:00:56+00:00"
+  "ultima_execucao": "2026-12-17T19:41:22+00:00"
 }
