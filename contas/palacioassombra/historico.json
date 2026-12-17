@@ -999,7 +999,20 @@
       "ano_evento": 1989,
       "charge": "contas/palacioassombra/charges/ffe8c674f225aff1.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "f5081c76814e4c44",
+      "data": "2026-12-17T23:07:36+00:00",
+      "categoria": "regime-militar",
+      "tema_chave": "pacote-de-abril-senador-bionico-1977",
+      "titulo": "A Redemocratização em Dez Atos — Senado Notícias",
+      "fonte_url": "https://www12.senado.leg.br/noticias/infomaterias/2025/03/a-redemocratizacao-em-dez-atos",
+      "cves": [],
+      "texto": "Notas da atualização, abril de 1977: Congresso fechado por duas semanas para manutenção. Novidade: 1/3 do Senado agora vem de fábrica, eleito sem eleitor. O povo chamou de \"biônico\", por causa do seriado.\n\nMotivo do update: o MDB tinha ganhado em 1974.",
+      "ano_evento": 1977,
+      "charge": "contas/palacioassombra/charges/f5081c76814e4c44.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-17T15:00:54+00:00"
+  "ultima_execucao": "2026-12-17T23:07:36+00:00"
 }
