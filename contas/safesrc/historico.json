@@ -1371,7 +1371,22 @@
       "texto": "A CVE-2026-65320, na biblioteca Python fastcore, seguia sem correção em 14/12: reportada em 20/07, com PoC público desde 26/09, mesmo após novas versões. Verifique se seus projetos dependem do fastcore e reduza a exposição até haver patch.\n\nhttps://www.techzine.eu/news/devops/146585/widely-used-python-library-has-been-vulnerable-for-nearly-five-months/",
       "status": "publicado",
       "post_id": "2133297824552857881"
+    },
+    {
+      "id": "2e365672e53bc681",
+      "data": "2026-12-17T01:33:19+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "cisa-kev-22-tomcat-cve-2023-45648-sap-netweaver",
+      "titulo": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "fonte_url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "cves": [
+        "CVE-2023-45648",
+        "CVE-2026-120017"
+      ],
+      "texto": "CISA adicionou 22 falhas ao catálogo KEV, com exploração ativa. Entre elas: Apache Tomcat (CVE-2023-45648) e SAP NetWeaver AS ABAP (CVE-2026-120017). Se você roda apps Java em Tomcat, confira a versão e priorize o patch.\n\nhttps://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "status": "publicado",
+      "post_id": "2133375128738382112"
     }
   ],
-  "ultima_execucao": "2026-12-16T20:26:24+00:00"
+  "ultima_execucao": "2026-12-17T01:33:19+00:00"
 }
