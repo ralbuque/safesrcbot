@@ -1031,7 +1031,20 @@
       "status": "publicado",
       "post_id": "2133966588189855764",
       "issue": 345
+    },
+    {
+      "id": "cee1fd639a5fc26a",
+      "data": "2026-12-18T23:36:45+00:00",
+      "categoria": "republica-velha",
+      "tema_chave": "faixa-presidencial-hermes-1910",
+      "titulo": "Conheça a história da cobiçada faixa presidencial",
+      "fonte_url": "https://diarionline.com.br/?id=24131&s=noticia",
+      "cves": [],
+      "texto": "1910: cinco semanas depois de tomar posse, Hermes da Fonseca decreta a faixa presidencial. Seda, ouro, 15 cm de largura. Com os anos ela encolheu para 12,5 cm. Único item do Estado brasileiro que diminuiu e continua com fila de gente querendo.",
+      "ano_evento": 1910,
+      "charge": "contas/palacioassombra/charges/cee1fd639a5fc26a.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-18T15:23:24+00:00"
+  "ultima_execucao": "2026-12-18T23:36:45+00:00"
 }
