@@ -1339,7 +1339,18 @@
       "status": "publicado",
       "post_id": "2133967115363225675",
       "issue": 344
+    },
+    {
+      "id": "c6a69abccfc281e0",
+      "data": "2026-12-18T19:56:23+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "russia-gasto-militar-54-acima-orcado-belousov-17dez26",
+      "titulo": "Russia spends 54% more than planned on military in 2026",
+      "fonte_url": "https://uk.news.yahoo.com/russia-spends-54-more-planned-171129285.html",
+      "cves": [],
+      "texto": "Pelas contas da Reuters, com base em dados do ministro da Defesa russo, a Rússia gastará 18,6 trilhões de rublos (US$ 223 bi) com defesa em 2026: 54% acima do orçado e cerca de 8% do PIB. Um Kremlin que gasta assim não tem pressa de paz.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-18T15:23:30+00:00"
+  "ultima_execucao": "2026-12-18T19:56:23+00:00"
 }
