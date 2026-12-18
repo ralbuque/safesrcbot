@@ -1404,7 +1404,22 @@
       "texto": "Cisco confirmou exploração ativa da CVE-2026-131524, RCE crítico no servidor web de VPN do ASA e do FTD. Já está no CISA KEV. Outras 4 falhas de SSL VPN (CVE-2026-131525, -131526, -131527, -131529) não são corrigidas por essas versões.\n\nhttps://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/",
       "status": "publicado",
       "post_id": "2133700812618481837"
+    },
+    {
+      "id": "59b54b90f110e589",
+      "data": "2026-12-18T15:23:25+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "cisa-kev-vcenter-cve-2026-123903-onlyoffice-cve-2026-142119",
+      "titulo": "CISA adds VMware and ONLYOFFICE vulnerabilities to exploited catalog",
+      "fonte_url": "https://www.scworld.com/brief/cisa-adds-vmware-and-onlyoffice-vulnerabilities-to-exploited-catalog",
+      "cves": [
+        "CVE-2026-123903",
+        "CVE-2026-142119"
+      ],
+      "texto": "CISA incluiu no KEV o CVE-2026-123903 (bypass de autenticação no VMware vCenter, CVSS 9.8) e o CVE-2026-142119 (RCE no ONLYOFFICE Workspace 12.8 e anteriores, Linux). Há PoCs públicos. Aplique os patches e tire esses painéis da internet.\n\nhttps://www.scworld.com/brief/cisa-adds-vmware-and-onlyoffice-vulnerabilities-to-exploited-catalog",
+      "status": "publicado",
+      "post_id": "2133946427009089698"
     }
   ],
-  "ultima_execucao": "2026-12-18T02:16:02+00:00"
+  "ultima_execucao": "2026-12-18T15:23:25+00:00"
 }
