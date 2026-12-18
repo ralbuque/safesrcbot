@@ -1420,14 +1420,16 @@
     },
     {
       "id": "f99782835678b186",
-      "data": "2026-12-17T23:07:29+00:00",
+      "data": "2026-12-18T00:04:33+00:00",
       "categoria": "seguranca-publica",
       "tema_chave": "maioridade-penal-16-anos-adiada-2027-motta-lideres",
       "titulo": "Motta atende ao governo e deixa votação da maioridade penal para 2027",
       "fonte_url": "https://www.gazetadopovo.com.br/republica/motta-atende-governo-deixa-votacao-maioridade-penal-para-2027/",
       "cves": [],
       "texto": "PEC da maioridade penal aos 16 anos passou na comissão especial por 22 a 7, mas Motta disse que a maioria dos líderes não quis votar antes do recesso. Fica para 2027. Segundo a imprensa, o Centrão cedeu à pressão do governo. Segurança pública de novo empurrada com a barriga.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2133715002293137643",
+      "issue": 340
     }
   ],
   "ultima_execucao": "2026-12-17T23:07:29+00:00"
