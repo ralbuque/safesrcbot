@@ -1419,7 +1419,21 @@
       "texto": "CISA incluiu no KEV o CVE-2026-123903 (bypass de autenticação no VMware vCenter, CVSS 9.8) e o CVE-2026-142119 (RCE no ONLYOFFICE Workspace 12.8 e anteriores, Linux). Há PoCs públicos. Aplique os patches e tire esses painéis da internet.\n\nhttps://www.scworld.com/brief/cisa-adds-vmware-and-onlyoffice-vulnerabilities-to-exploited-catalog",
       "status": "publicado",
       "post_id": "2133946427009089698"
+    },
+    {
+      "id": "86aca5093114eb81",
+      "data": "2026-12-18T23:36:40+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "php-8-5-14-15-vulns-5-criticas-cve-2026-150691",
+      "titulo": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "fonte_url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "cves": [
+        "CVE-2026-150691"
+      ],
+      "texto": "PHP lançou 8.2.37, 8.3.38, 8.4.29, 8.5.14 e 8.6.1 com correções para 15 falhas, 5 delas críticas, com possível execução de código. Uma é o CVE-2026-150691 (JIT, CVSS 9,2). Atualize a versão do PHP; o 8.2 perde suporte de segurança em 31/12.\n\nhttps://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "status": "publicado",
+      "post_id": "2134070491576954949"
     }
   ],
-  "ultima_execucao": "2026-12-18T15:23:25+00:00"
+  "ultima_execucao": "2026-12-18T23:36:40+00:00"
 }
