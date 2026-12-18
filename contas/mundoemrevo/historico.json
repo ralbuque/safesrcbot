@@ -1301,14 +1301,16 @@
     },
     {
       "id": "cd7e7b85d99ffc5a",
-      "data": "2026-12-17T19:41:22+00:00",
+      "data": "2026-12-18T00:04:47+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "ryazan-refinaria-avt1-avt4-17dez26",
       "titulo": "Ukraine strikes major oil refinery in Russia's Ryazan Oblast, damaging 2 processing units, General Staff confirms",
       "fonte_url": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/",
       "cves": [],
       "texto": "Segundo o Estado-Maior ucraniano, drones atingiram a refinaria de Ryazan na madrugada de 17/12: duas unidades de destilação primária (AVT-1 e AVT-4) foram danificadas, com incêndio. Enquanto a Rússia castiga a rede elétrica ucraniana, Kiev mira o combustível da guerra.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2133715058395935162",
+      "issue": 339
     },
     {
       "id": "ea168ff8e0c22d0e",
