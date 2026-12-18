@@ -1290,14 +1290,16 @@
     },
     {
       "id": "da7d4bfbe1010204",
-      "data": "2026-12-17T15:00:56+00:00",
+      "data": "2026-12-18T00:08:29+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "zelensky-trump-lado-da-russia-bruxelas-17dez26",
       "titulo": "Zelenskyy says Trump's claim Ukraine doesn't want peace is \"nonsense,\" calls for \"fair compromise\"",
       "fonte_url": "https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/",
       "cves": [],
       "texto": "Em Bruxelas, Zelensky disse querer a paz em 2027, chamou de absurdo a alegação de Trump de que Kyiv não quer acordo e o acusou de ficar do lado da Rússia. Quem invadiu em 2022 e segue bombardeando cidades ucranianas é Moscou; a Europa reafirma o apoio.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2133715989376213402",
+      "issue": 335
     },
     {
       "id": "cd7e7b85d99ffc5a",
