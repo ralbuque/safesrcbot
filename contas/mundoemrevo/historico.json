@@ -1350,7 +1350,18 @@
       "cves": [],
       "texto": "Pelas contas da Reuters, com base em dados do ministro da Defesa russo, a Rússia gastará 18,6 trilhões de rublos (US$ 223 bi) com defesa em 2026: 54% acima do orçado e cerca de 8% do PIB. Um Kremlin que gasta assim não tem pressa de paz.",
       "status": "rascunho"
+    },
+    {
+      "id": "c6968812dc2439df",
+      "data": "2026-12-18T23:36:41+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "putin-amplia-efetivo-quinta-vez-2026-18dez26",
+      "titulo": "Another 2,200 personnel: Putin increases size of Russian armed forces for fifth time this year",
+      "fonte_url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068343/",
+      "cves": [],
+      "texto": "Putin ampliou pela 5ª vez em 2026 o efetivo autorizado das Forças Armadas russas: +2.200, para 2.443.830, segundo decreto citado pela TASS. Nos quatro primeiros anos da guerra total foram só três aumentos, diz a Meduza. Ele culpa a Otan, mas quem escolheu a guerra foi o Kremlin.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-18T19:56:23+00:00"
+  "ultima_execucao": "2026-12-18T23:36:41+00:00"
 }
