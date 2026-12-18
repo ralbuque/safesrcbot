@@ -1016,7 +1016,20 @@
       "status": "publicado",
       "post_id": "2133714859934023911",
       "issue": 342
+    },
+    {
+      "id": "b6d75bdddf00de6e",
+      "data": "2026-12-18T15:23:24+00:00",
+      "categoria": "nova-republica",
+      "tema_chave": "anoes-do-orcamento-joao-alves-loteria-1993",
+      "titulo": "Especial das CPIs - CPI do Orçamento - Rádio Câmara",
+      "fonte_url": "https://www.camara.leg.br/radio/programas/258256-especial-das-cpis-cpi-do-orcamento-07-09/",
+      "cves": [],
+      "texto": "1993, CPI do Orçamento: o deputado João Alves explica a fortuna dizendo que ganhou dezenas de vezes na loteria. Deus ajudou, segundo ele. A CPI descobriu que a ajuda divina era comprar o bilhete já premiado. Primeiro milagre com intermediário.",
+      "ano_evento": 1993,
+      "charge": "contas/palacioassombra/charges/b6d75bdddf00de6e.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-17T23:07:36+00:00"
+  "ultima_execucao": "2026-12-18T15:23:24+00:00"
 }
