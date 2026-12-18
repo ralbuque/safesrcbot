@@ -1326,7 +1326,18 @@
       "cves": [],
       "texto": "A Força Aérea ucraniana diz que a Rússia lançou 152 drones na madrugada de quinta, 90 deles a jato; 105 foram abatidos ou neutralizados. Em um dia, ataques russos deixaram 12 mortos e 73 feridos, segundo o Kyiv Independent. Mirar a rede elétrica no inverno é pressão sobre civis.",
       "status": "rascunho"
+    },
+    {
+      "id": "f87d205fd775a513",
+      "data": "2026-12-18T15:23:30+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "ponte-crimeia-ataque-trafego-ferroviario-18dez26",
+      "titulo": "Ukraine targets Crimean Bridge, halting railway traffic for several hours",
+      "fonte_url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
+      "cves": [],
+      "texto": "Ponte da Crimeia é alvo de novo ataque ucraniano na madrugada de 18/12, segundo autoridades locais e canais de monitoramento citados pelo Kyiv Independent. O tráfego ferroviário ficou suspenso por horas. Semanas atrás, outro golpe derrubou um trecho. Rota-chave de Moscou.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-17T23:07:31+00:00"
+  "ultima_execucao": "2026-12-18T15:23:30+00:00"
 }
