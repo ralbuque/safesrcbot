@@ -1279,14 +1279,16 @@
     },
     {
       "id": "fa9bb7a225452778",
-      "data": "2026-12-16T20:26:15+00:00",
+      "data": "2026-12-18T00:10:22+00:00",
       "categoria": "ira",
       "tema_chave": "houthis-riad-petroleiros-ormuz-minas-15dez26",
       "titulo": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
       "fonte_url": "https://abcnews.com/International/wireStory/saudi-arabia-intercepts-houthi-missile-headed-riyadh-mideast-138933086",
       "cves": [],
       "texto": "Houthis, aliados do Irã, lançaram um míssil e três drones contra Riad; a Arábia Saudita diz ter interceptado tudo. Na véspera, dois petroleiros foram atingidos em Ormuz (UKMTO); a Guarda Revolucionária cita minas navais. A pressão de Teerã sobre o Golfo segue.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2133716463676747847",
+      "issue": 332
     },
     {
       "id": "da7d4bfbe1010204",
