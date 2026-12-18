@@ -1329,14 +1329,16 @@
     },
     {
       "id": "f87d205fd775a513",
-      "data": "2026-12-18T15:23:30+00:00",
+      "data": "2026-12-18T16:46:22+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "ponte-crimeia-ataque-trafego-ferroviario-18dez26",
       "titulo": "Ukraine targets Crimean Bridge, halting railway traffic for several hours",
       "fonte_url": "https://kyivindependent.com/explosions-heard-near-crimean-bridge-as-ukraine-reportedly-targets-key-crossing-again/",
       "cves": [],
-      "texto": "Ponte da Crimeia é alvo de novo ataque ucraniano na madrugada de 18/12, segundo autoridades locais e canais de monitoramento citados pelo Kyiv Independent. O tráfego ferroviário ficou suspenso por horas. Semanas atrás, outro golpe derrubou um trecho. Rota-chave de Moscou.",
-      "status": "rascunho"
+      "texto": "Ponte da Crimeia é alvo de novo ataque ucraniano na madrugada de 18/12, visando o arco ferroviário que tinha sobrevivido ao último ataque. O transito de trens foi interrompido, mas o arco, embora danificado, não caiu. Da última vez precisaram de mais de um ataque. Expectativa.",
+      "status": "publicado",
+      "post_id": "2133967115363225675",
+      "issue": 344
     }
   ],
   "ultima_execucao": "2026-12-18T15:23:30+00:00"
