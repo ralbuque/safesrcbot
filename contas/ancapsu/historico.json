@@ -1445,7 +1445,18 @@
       "cves": [],
       "texto": "Ajuste fiscal é para os outros: a EC 143 foi promulgada dia 11 e, seis dias depois, Congresso e governo derrubam vetos e liberam reajustes a servidores de Judiciário, MPU, Senado e TCU. Podem custar R$ 2,25 bi em 2027. Veta no discurso, libera no voto.",
       "status": "rascunho"
+    },
+    {
+      "id": "ab1434e680556438",
+      "data": "2026-12-18T19:56:14+00:00",
+      "categoria": "economia",
+      "tema_chave": "orcamento-ldo-2027-emendas-recorde-fundo-partidario-blindado-17dez",
+      "titulo": "Congresso aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas, maior valor desde 2014",
+      "fonte_url": "https://www.otempo.com.br/politica/congresso/2026/12/17/congresso-aprova-orcamento-de-2027-com-r-68-7-bilhoes-em-emendas-maior-valor-desde-2014",
+      "cves": [],
+      "texto": "Congresso aprovou o Orçamento de 2027 com R$ 68,7 bi em emendas, o maior valor desde 2014, e a LDO blindou o fundo partidário de cortes e garantiu emendas a 129 parlamentares não reeleitos. Ajuste fiscal é para o contribuinte; a classe política se protege primeiro.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-18T15:23:31+00:00"
+  "ultima_execucao": "2026-12-18T19:56:14+00:00"
 }
