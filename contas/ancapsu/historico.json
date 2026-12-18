@@ -1387,14 +1387,16 @@
     },
     {
       "id": "5b090e171daf8b31",
-      "data": "2026-12-17T01:33:05+00:00",
+      "data": "2026-12-18T00:09:47+00:00",
       "categoria": "stf-judiciario",
       "tema_chave": "stf-valida-dosimetria-8x2-conclusao-moraes-sem-reducao-automatica",
       "titulo": "STF valida Lei da Dosimetria e pode reduzir pena de Bolsonaro",
       "fonte_url": "https://atarde.com.br/politica/stf-valida-lei-da-dosimetria-e-pode-reduzir-pena-de-bolsonaro-1412832",
       "cves": [],
-      "texto": "STF valida a Lei da Dosimetria por 8 a 2, seguindo Moraes, mas com trava: a regra só vale quando os crimes decorrem de uma única ação, e não há redução automática da pena de Bolsonaro. O Congresso legisla, o STF define até onde a lei vale. Já conhecemos o roteiro.",
-      "status": "rascunho"
+      "texto": "STF valida a Lei da Dosimetria por 8 a 2, seguindo Moraes, mas com trava: a regra só vale quando os crimes decorrem de uma única ação. Certamente Moraes vai bloquear ela para Bolsonaro e os demais condenados na ação do \"golpe\" do Alexandre de Moraes.",
+      "status": "publicado",
+      "post_id": "2133716318750974096",
+      "issue": 333
     },
     {
       "id": "dd7670586d3ca5f1",
