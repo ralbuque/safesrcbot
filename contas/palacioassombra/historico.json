@@ -1044,7 +1044,20 @@
       "ano_evento": 1910,
       "charge": "contas/palacioassombra/charges/cee1fd639a5fc26a.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "a18a6ad3f5dd9df6",
+      "data": "2026-12-19T14:43:03+00:00",
+      "categoria": "nova-republica",
+      "tema_chave": "renuncia-collor-extemporanea-1992",
+      "titulo": "Collor é afastado da Presidência — Presidente tenta renunciar, mas Senado o condena à perda do mandato",
+      "fonte_url": "https://memorialdademocracia.com.br/card/collor-e-afastado-da-presidencia",
+      "cves": [],
+      "texto": "29/12/1992: Collor entrega a carta de renúncia com a reunião de demissão já em andamento. O Senado achou o pedido \"extemporâneo\" e demitiu por justa causa mesmo assim. Oito anos sem poder trabalhar no setor público.",
+      "ano_evento": 1992,
+      "charge": "contas/palacioassombra/charges/a18a6ad3f5dd9df6.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-18T23:36:45+00:00"
+  "ultima_execucao": "2026-12-19T14:43:03+00:00"
 }
