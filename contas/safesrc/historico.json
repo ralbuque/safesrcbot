@@ -1447,7 +1447,19 @@
       "texto": "Drupal alerta que a CVE-2026-154269, falha no módulo JSON:API do core, está sendo explorada: um atacante sem autenticação lê dados restritos. Há correções para Drupal 11 e 12. O Steward não cobre todos os vetores: atualize ou desinstale o JSON:API.\n\nhttps://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
       "status": "publicado",
       "post_id": "2134117522114810335"
+    },
+    {
+      "id": "25fccf9df3fabbff",
+      "data": "2026-12-19T14:43:03+00:00",
+      "categoria": "supply-chain",
+      "tema_chave": "redis-github-accounts-hijacked-apt-signing-key",
+      "titulo": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "fonte_url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "cves": [],
+      "texto": "Duas contas de engenheiros da Redis no GitHub foram usadas para subir workflows que despejam secrets em nove repositórios. Um deles rodava em environment com a chave de assinatura APT. Lição: proteja environments com aprovação/branch e rotacione tokens.\n\nhttps://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "status": "publicado",
+      "post_id": "2134298584090554519"
     }
   ],
-  "ultima_execucao": "2026-12-19T02:43:26+00:00"
+  "ultima_execucao": "2026-12-19T14:43:03+00:00"
 }
