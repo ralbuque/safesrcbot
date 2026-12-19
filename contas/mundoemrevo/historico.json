@@ -1372,7 +1372,18 @@
       "cves": [],
       "texto": "Kiev propôs estender as tréguas de fim de ano para evitar que a guerra recomece. Moscou rejeita há tempos um cessar-fogo pleno e exige que a Ucrânia entregue áreas de Donetsk e Luhansk que suas tropas não conseguiram tomar. Quem não quer a paz, afinal?",
       "status": "rascunho"
+    },
+    {
+      "id": "49ab764e3635dcb7",
+      "data": "2026-12-19T18:54:07+00:00",
+      "categoria": "israel-oriente-medio",
+      "tema_chave": "eisenkot-coalizao-ira-sem-troca-regime-10dez26",
+      "titulo": "Eisenkot's incoming government vows major break from Netanyahu's policies",
+      "fonte_url": "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts",
+      "cves": [],
+      "texto": "O governo de Gadi Eisenkot deixou a troca de regime no Irã fora das diretrizes oficiais, segundo o acordo de coalizão. Ficam dois alvos: impedir capacidade nuclear iraniana e eliminar ameaças do regime e de seus aliados. Muda o discurso; a ameaça de Teerã segue a mesma.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-19T14:43:14+00:00"
+  "ultima_execucao": "2026-12-19T18:54:07+00:00"
 }
