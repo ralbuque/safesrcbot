@@ -1459,7 +1459,19 @@
       "texto": "Duas contas de engenheiros da Redis no GitHub foram usadas para subir workflows que despejam secrets em nove repositórios. Um deles rodava em environment com a chave de assinatura APT. Lição: proteja environments com aprovação/branch e rotacione tokens.\n\nhttps://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "status": "publicado",
       "post_id": "2134298584090554519"
+    },
+    {
+      "id": "63680ff5e096b169",
+      "data": "2026-12-19T22:01:26+00:00",
+      "categoria": "ia-llm",
+      "tema_chave": "skill-rotsquatting-bloom-ai-agent-skills",
+      "titulo": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "fonte_url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "cves": [],
+      "texto": "Skill rotsquatting: skills de agentes de IA citam pacotes sem dono. A Bloom Security registrou esses nomes com placeholders inofensivos e teve 200 mil+ downloads em 48h, até de agentes em Fortune 500. Audite as skills, fixe versão e indique o registry.\n\nhttps://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "status": "publicado",
+      "post_id": "2134409333353979976"
     }
   ],
-  "ultima_execucao": "2026-12-19T18:54:04+00:00"
+  "ultima_execucao": "2026-12-19T22:01:26+00:00"
 }
