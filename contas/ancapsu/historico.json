@@ -1437,14 +1437,16 @@
     },
     {
       "id": "226909ee87472648",
-      "data": "2026-12-18T15:23:31+00:00",
+      "data": "2026-12-20T00:51:51+00:00",
       "categoria": "congresso",
       "tema_chave": "congresso-derruba-vetos-reajustes-servidores-17dez-acordo-governo",
       "titulo": "Congresso derruba vetos de Lula a reajustes salariais de servidores",
       "fonte_url": "https://www.infomoney.com.br/politica/congresso-derruba-vetos-de-lula-a-reajustes-salariais-de-servidores/",
       "cves": [],
       "texto": "Ajuste fiscal é para os outros: a EC 143 foi promulgada dia 11 e, seis dias depois, Congresso e governo derrubam vetos e liberam reajustes a servidores de Judiciário, MPU, Senado e TCU. Podem custar R$ 2,25 bi em 2027. Veta no discurso, libera no voto.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2134451681706524896",
+      "issue": 343
     },
     {
       "id": "ab1434e680556438",
