@@ -1525,7 +1525,18 @@
       "status": "publicado",
       "post_id": "2134746026464461218",
       "issue": 359
+    },
+    {
+      "id": "040cebab4097b439",
+      "data": "2026-12-20T20:46:51+00:00",
+      "categoria": "stf-judiciario",
+      "tema_chave": "moraes-reduz-107-penas-8-janeiro-dosimetria-17a19dez",
+      "titulo": "Ministro do STF reduziu pena de 107 condenados por atos golpistas",
+      "fonte_url": "https://amazonasatual.com.br/ministro-do-stf-reduziu-pena-de-107-condenados-por-atos-golpistas/",
+      "cves": [],
+      "texto": "Moraes já revisou para baixo as penas de 107 condenados do 8 de Janeiro pela Lei da Dosimetria: 37 na quinta, 30 na sexta, 40 no sábado. Curioso que foi preciso o Congresso aprovar lei para o STF rever penas que ele mesmo calculou. Anistia, o STF diz que a Constituição proíbe.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-20T17:30:40+00:00"
+  "ultima_execucao": "2026-12-20T20:46:51+00:00"
 }
