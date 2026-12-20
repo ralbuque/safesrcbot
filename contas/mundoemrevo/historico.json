@@ -1398,7 +1398,18 @@
       "cves": [],
       "texto": "Segundo o Estado-Maior ucraniano, até as 22h (Kiev) deste sábado foram 85 combates, 138 bombas guiadas e 5.391 drones kamikaze russos. O ISW diz que Moscou exagera avanços para empurrar Kiev à rendição. A guerra de desgaste segue, e a Ucrânia segue de pé.",
       "status": "rascunho"
+    },
+    {
+      "id": "179df4ee6bd7e6ef",
+      "data": "2026-12-20T12:43:40+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "primorsko-akhtarsk-droneport-ilsky-refinaria-19dez26",
+      "titulo": "Russian Offensive Campaign Assessment, December 19, 2026",
+      "fonte_url": "https://mezha.net/eng/news/mezha-98322bf6f170e37bbf5a6806_russian_offensive_campaign",
+      "cves": [],
+      "texto": "Segundo o Estado-Maior ucraniano, a Ucrânia atingiu na noite de 18 para 19/12 uma base de drones russa em Primorsko-Akhtarsk e a refinaria Ilsky, em Krasnodar (relato do ISW). Danos sem confirmação independente. Mirar a logística dos ataques a cidades ucranianas é defesa.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-19T22:01:27+00:00"
+  "ultima_execucao": "2026-12-20T12:43:40+00:00"
 }
