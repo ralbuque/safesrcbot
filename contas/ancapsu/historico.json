@@ -1502,14 +1502,16 @@
     },
     {
       "id": "e5d40830b132689a",
-      "data": "2026-12-20T00:51:00+00:00",
+      "data": "2026-12-20T00:53:06+00:00",
       "categoria": "governo-federal",
       "tema_chave": "senado-cdh-relatorio-yanomami-fome-sanuma-r18bi-16dez",
       "titulo": "Relatório do Senado aponta volta da fome em território Yanomami e questiona gasto bilionário",
       "fonte_url": "https://www.gazetadopovo.com.br/republica/relatorio-do-senado-aponta-volta-da-fome-em-territorio-yanomami-e-questiona-gastos-de-r-18-bilhao/",
       "cves": [],
       "texto": "Relatório aprovado na CDH do Senado, de subcomissão presidida por Damares, cita relatos de volta da fome entre os Yanomami e diz que falta prestação de contas dos R$ 1,8 bi extras. Muito holofote em 2023; quatro anos depois, falta dizer onde o dinheiro foi parar.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2134451994471334281",
+      "issue": 357
     }
   ],
   "ultima_execucao": "2026-12-20T00:51:00+00:00"
