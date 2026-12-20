@@ -1401,14 +1401,16 @@
     },
     {
       "id": "179df4ee6bd7e6ef",
-      "data": "2026-12-20T12:43:40+00:00",
+      "data": "2026-12-20T20:22:06+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "primorsko-akhtarsk-droneport-ilsky-refinaria-19dez26",
       "titulo": "Russian Offensive Campaign Assessment, December 19, 2026",
       "fonte_url": "https://mezha.net/eng/news/mezha-98322bf6f170e37bbf5a6806_russian_offensive_campaign",
       "cves": [],
       "texto": "Segundo o Estado-Maior ucraniano, a Ucrânia atingiu na noite de 18 para 19/12 uma base de drones russa em Primorsko-Akhtarsk e a refinaria Ilsky, em Krasnodar (relato do ISW). Danos sem confirmação independente. Mirar a logística dos ataques a cidades ucranianas é defesa.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2134746184229036105",
+      "issue": 358
     },
     {
       "id": "91e769d1c7ff62cd",
