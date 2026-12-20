@@ -1450,14 +1450,16 @@
     },
     {
       "id": "ab1434e680556438",
-      "data": "2026-12-18T19:56:14+00:00",
+      "data": "2026-12-20T00:52:15+00:00",
       "categoria": "economia",
       "tema_chave": "orcamento-ldo-2027-emendas-recorde-fundo-partidario-blindado-17dez",
       "titulo": "Congresso aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas, maior valor desde 2014",
       "fonte_url": "https://www.otempo.com.br/politica/congresso/2026/12/17/congresso-aprova-orcamento-de-2027-com-r-68-7-bilhoes-em-emendas-maior-valor-desde-2014",
       "cves": [],
       "texto": "Congresso aprovou o Orçamento de 2027 com R$ 68,7 bi em emendas, o maior valor desde 2014, e a LDO blindou o fundo partidário de cortes e garantiu emendas a 129 parlamentares não reeleitos. Ajuste fiscal é para o contribuinte; a classe política se protege primeiro.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2134451781740663154",
+      "issue": 346
     },
     {
       "id": "75e5a51f404b6cca",
