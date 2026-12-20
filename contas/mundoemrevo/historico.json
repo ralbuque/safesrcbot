@@ -1424,7 +1424,18 @@
       "status": "publicado",
       "post_id": "2134745910412185974",
       "issue": 360
+    },
+    {
+      "id": "93d41b205ecaf1e7",
+      "data": "2026-12-20T23:58:02+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "ponte-crimeia-segundo-ataque-flamingo-20dez26",
+      "titulo": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
+      "fonte_url": "https://www.byteseu.com/2602334/",
+      "cves": [],
+      "texto": "Segundo o Estado-Maior da Ucrânia, a ferrovia da Ponte da Crimeia foi atingida mais de 20 vezes na madrugada de domingo, incluindo por mísseis FP-5 Flamingo. Moscou suspendeu os trens. Segundo ataque em 3 dias: a logística que abastece a guerra do Kremlin é alvo legítimo.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-20T17:30:45+00:00"
+  "ultima_execucao": "2026-12-20T23:58:02+00:00"
 }
