@@ -1481,14 +1481,16 @@
     },
     {
       "id": "bd71efbd97a14c1e",
-      "data": "2026-12-19T22:01:32+00:00",
+      "data": "2026-12-20T00:47:08+00:00",
       "categoria": "economia",
       "tema_chave": "reforma-tributaria-governo-propoe-stf-adiar-cbs-ibs-marco-19dez",
       "titulo": "Governo propõe adiar início da reforma tributária para março de 2027",
       "fonte_url": "https://www.gazetadopovo.com.br/economia/governo-propoe-adiar-reforma-tributaria-marco-2027/",
       "cves": [],
       "texto": "Um dia após o STF rejeitar por 7 a 3 o adiamento pedido por empresas, Fazenda e AGU propõem ao STF adiar CBS e IBS para 1º de março. O governo vinha se opondo. Empresário a 12 dias do prazo sem saber a regra: segurança jurídica à brasileira.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2134450493636137211",
+      "issue": 355
     }
   ],
   "ultima_execucao": "2026-12-19T22:01:32+00:00"
