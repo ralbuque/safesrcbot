@@ -1409,7 +1409,18 @@
       "cves": [],
       "texto": "Segundo o Estado-Maior ucraniano, a Ucrânia atingiu na noite de 18 para 19/12 uma base de drones russa em Primorsko-Akhtarsk e a refinaria Ilsky, em Krasnodar (relato do ISW). Danos sem confirmação independente. Mirar a logística dos ataques a cidades ucranianas é defesa.",
       "status": "rascunho"
+    },
+    {
+      "id": "91e769d1c7ff62cd",
+      "data": "2026-12-20T17:30:45+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "navios-mercantes-romenia-drones-18dez26",
+      "titulo": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "fonte_url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+      "cves": [],
+      "texto": "Segundo o ISW, drones russos atingiram três navios mercantes dentro e perto das águas territoriais da Romênia na noite de 18/12. Segundo a Al Jazeera, mais de uma dúzia já foram atingidos na costa romena e búlgara em out-nov. A guerra de Putin transborda para a OTAN.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-20T12:43:40+00:00"
+  "ultima_execucao": "2026-12-20T17:30:45+00:00"
 }
