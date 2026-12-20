@@ -1515,14 +1515,16 @@
     },
     {
       "id": "9db6ecf83dc2a81c",
-      "data": "2026-12-20T17:30:40+00:00",
+      "data": "2026-12-20T20:21:29+00:00",
       "categoria": "governo-federal",
       "tema_chave": "mp-bets-reedicao-fevereiro-2027-proibicao-ate-junho",
       "titulo": "Governo pode republicar MP que proibiu bets e estender veto até 1º de junho",
       "fonte_url": "https://www.jornaldocomercio.com/economia/2026/12/1274395-governo-pode-republicar-mp-que-proibiu-bets-e-estender-veto-ate-1-de-junho.html",
       "cves": [],
       "texto": "Segundo a Folha, governistas cogitam republicar em fevereiro a MP das bets para esticar a proibição até junho de 2027, já que o Congresso não quer votá-la. Se a medida não passa no voto, o plano é vencer pelo calendário. Estado babá e atalho legislativo no mesmo pacote.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2134746026464461218",
+      "issue": 359
     }
   ],
   "ultima_execucao": "2026-12-20T17:30:40+00:00"
