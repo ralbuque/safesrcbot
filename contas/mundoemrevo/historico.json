@@ -1375,14 +1375,16 @@
     },
     {
       "id": "49ab764e3635dcb7",
-      "data": "2026-12-19T18:54:07+00:00",
+      "data": "2026-12-20T00:47:40+00:00",
       "categoria": "israel-oriente-medio",
       "tema_chave": "eisenkot-coalizao-ira-sem-troca-regime-10dez26",
       "titulo": "Eisenkot's incoming government vows major break from Netanyahu's policies",
       "fonte_url": "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts",
       "cves": [],
       "texto": "O governo de Gadi Eisenkot deixou a troca de regime no Irã fora das diretrizes oficiais, segundo o acordo de coalizão. Ficam dois alvos: impedir capacidade nuclear iraniana e eliminar ameaças do regime e de seus aliados. Muda o discurso; a ameaça de Teerã segue a mesma.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2134450628571361447",
+      "issue": 354
     },
     {
       "id": "0e58b28d88383568",
