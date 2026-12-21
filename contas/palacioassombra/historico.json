@@ -1072,7 +1072,20 @@
       "ano_evento": 1889,
       "charge": "contas/palacioassombra/charges/99407b7ab0fe4f24.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "10451d210b3c2c4f",
+      "data": "2026-12-21T13:23:50+00:00",
+      "categoria": "era-vargas",
+      "tema_chave": "vovo-indio-contra-papai-noel-1932",
+      "titulo": "Vovô Índio (Wikipédia)",
+      "fonte_url": "https://pt.wikipedia.org/wiki/Vov%C3%B4_%C3%8Dndio",
+      "cves": [],
+      "texto": "1932: campanha no jornal O Globo quer demitir o Papai Noel por ser \"importado\" e inadequado ao calor brasileiro. Vaga aberta para o Vovô Índio. Quase um século depois, o gringo segue no cargo: de casaco, em dezembro, no Rio.",
+      "ano_evento": 1932,
+      "charge": "contas/palacioassombra/charges/10451d210b3c2c4f.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-20T23:58:00+00:00"
+  "ultima_execucao": "2026-12-21T13:23:50+00:00"
 }
