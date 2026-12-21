@@ -1558,7 +1558,18 @@
       "cves": [],
       "texto": "Segundo coluna de Bela Megale, no O Globo, senadores do PL que prometem voto a Alcolumbre dizem que ele é o \"melhor meio\" de acesso a emendas, e não Marinho, candidato do próprio partido. O eleitor votou em oposição; o mandato virou moeda de emenda.",
       "status": "rascunho"
+    },
+    {
+      "id": "b2348610649a130e",
+      "data": "2026-12-21T21:47:08+00:00",
+      "categoria": "stf-judiciario",
+      "tema_chave": "stf-plenario-virtual-limites-monocraticas-gilmar-fachin-21dez",
+      "titulo": "Começa hoje julgamento sobre decisões monocráticas no STF",
+      "fonte_url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+      "cves": [],
+      "texto": "Em pleno recesso, Fachin convocou sessão virtual do STF, até 8/1, para decidir se um ministro pode desfazer decisão de outro. O estopim foi Fux derrubar Dino no caso Dallagnol. Monocrática virou problema quando atingiu o colega, não quando atingia o cidadão.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-21T13:23:52+00:00"
+  "ultima_execucao": "2026-12-21T21:47:08+00:00"
 }
