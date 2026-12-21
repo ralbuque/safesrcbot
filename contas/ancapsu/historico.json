@@ -1547,7 +1547,18 @@
       "cves": [],
       "texto": "Segundo o Estadão, Dino quer levar ao plenário do STF a constitucionalidade das emendas impositivas; congressistas veem ação coordenada com o Planalto. Emenda sem transparência é problema, mas o Supremo virar árbitro do Orçamento, em hora boa pro Lula, é outro.",
       "status": "rascunho"
+    },
+    {
+      "id": "5e158a1327a956b0",
+      "data": "2026-12-21T13:23:52+00:00",
+      "categoria": "eleicoes-partidos",
+      "tema_chave": "pl-senadores-alcolumbre-emendas-marinho-bela-megale",
+      "titulo": "Senadores do PL apoiam reeleição de Alcolumbre por acesso facilitado a emendas, diz coluna",
+      "fonte_url": "https://www.bnews.com.br/noticias/politica/senadores-do-pl-apoiam-reeleicao-de-alcolumbre-por-acesso-facilitado-a-emendas-diz-coluna.html",
+      "cves": [],
+      "texto": "Segundo coluna de Bela Megale, no O Globo, senadores do PL que prometem voto a Alcolumbre dizem que ele é o \"melhor meio\" de acesso a emendas, e não Marinho, candidato do próprio partido. O eleitor votou em oposição; o mandato virou moeda de emenda.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-20T23:58:07+00:00"
+  "ultima_execucao": "2026-12-21T13:23:52+00:00"
 }
