@@ -1608,7 +1608,18 @@
       "status": "publicado",
       "post_id": "2135467562137710713",
       "issue": 374
+    },
+    {
+      "id": "e087bd3931ccdab0",
+      "data": "2026-12-22T22:29:55+00:00",
+      "categoria": "eleicoes-partidos",
+      "tema_chave": "tse-admite-acao-flavio-cassacao-lula-alckmin-abuso-poder-22dez",
+      "titulo": "TSE admite ação de Flávio Bolsonaro que pede cassação de Lula e Alckmin por suposto abuso de poder",
+      "fonte_url": "https://www.jornalopcao.com.br/ultimas-noticias/tse-admite-acao-de-flavio-bolsonaro-que-pede-cassacao-de-lula-e-alckmin-por-suposto-abuso-de-poder-907306/",
+      "cves": [],
+      "texto": "O corregedor do TSE, Villas Bôas Cueva, admitiu a ação de Flávio Bolsonaro que pede a cassação de Lula e Alckmin por suposto abuso de poder em 2026 e deu cinco dias para a defesa. Admitir não é condenar, mas benefícios sociais em ano eleitoral agora terão de ser explicados.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-22T17:30:30+00:00"
+  "ultima_execucao": "2026-12-22T22:29:55+00:00"
 }
