@@ -1539,14 +1539,16 @@
     },
     {
       "id": "8628c135ca67531c",
-      "data": "2026-12-20T23:58:07+00:00",
+      "data": "2026-12-22T20:10:30+00:00",
       "categoria": "stf-judiciario",
       "tema_chave": "dino-emendas-impositivas-plenario-stf-estadao-20dez",
       "titulo": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
       "fonte_url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732107-stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento.html",
       "cves": [],
       "texto": "Segundo o Estadão, Dino quer levar ao plenário do STF a constitucionalidade das emendas impositivas; congressistas veem ação coordenada com o Planalto. Emenda sem transparência é problema, mas o Supremo virar árbitro do Orçamento, em hora boa pro Lula, é outro.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2135468040812741062",
+      "issue": 362
     },
     {
       "id": "5e158a1327a956b0",
