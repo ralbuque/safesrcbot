@@ -1471,14 +1471,16 @@
     },
     {
       "id": "7b4379756238a0cd",
-      "data": "2026-12-22T17:30:33+00:00",
+      "data": "2026-12-22T20:08:50+00:00",
       "categoria": "ira",
       "tema_chave": "irc-kuwait-patriot-ali-al-salem-21dez26",
       "titulo": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
       "fonte_url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
       "cves": [],
       "texto": "A Guarda Revolucionária do Irã diz ter lançado mísseis contra uma bateria Patriot dos EUA na base de Ali Al Salem, no Kuwait. Kuwait fala em ataques hostis e condena; dano não confirmado. É o 4º ataque ao país desde novembro. Teerã exporta a guerra para vizinhos do Golfo.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2135467618886701419",
+      "issue": 373
     }
   ],
   "ultima_execucao": "2026-12-22T17:30:33+00:00"
