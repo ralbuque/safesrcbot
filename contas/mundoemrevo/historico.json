@@ -1468,7 +1468,18 @@
       "cves": [],
       "texto": "O chanceler alemão Merz disse em podcast que o inverno na Ucrânia será “brutal”, pois a Rússia mira deliberadamente a infraestrutura civil, mas vê chance de paz na primavera. Ela só virá se o Kremlin concluir que atacar a rede elétrica não rende. Defesa aérea já.",
       "status": "rascunho"
+    },
+    {
+      "id": "7b4379756238a0cd",
+      "data": "2026-12-22T17:30:33+00:00",
+      "categoria": "ira",
+      "tema_chave": "irc-kuwait-patriot-ali-al-salem-21dez26",
+      "titulo": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+      "fonte_url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+      "cves": [],
+      "texto": "A Guarda Revolucionária do Irã diz ter lançado mísseis contra uma bateria Patriot dos EUA na base de Ali Al Salem, no Kuwait. Kuwait fala em ataques hostis e condena; dano não confirmado. É o 4º ataque ao país desde novembro. Teerã exporta a guerra para vizinhos do Golfo.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-22T10:01:52+00:00"
+  "ultima_execucao": "2026-12-22T17:30:33+00:00"
 }
