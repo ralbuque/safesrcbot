@@ -1591,7 +1591,18 @@
       "cves": [],
       "texto": "Na sexta, o STF manteve por 7 a 3 o início da reforma tributária em 1º de janeiro. No sábado chegou proposta de adiar para março: Toffoli homologou, Fux acompanhou e Dino pediu destaque. Lei votada no Congresso virou acordo de balcão no Supremo, a 10 dias do prazo.",
       "status": "rascunho"
+    },
+    {
+      "id": "8050d8825b064255",
+      "data": "2026-12-22T17:30:30+00:00",
+      "categoria": "liberdades",
+      "tema_chave": "moraes-autoriza-bolsonaro-familiares-natal-24dez",
+      "titulo": "Moraes autoriza Bolsonaro a receber familiares em casa na véspera de Natal",
+      "fonte_url": "https://cnnbrasil.com.br/politica/moraes-autoriza-bolsonaro-a-receber-familiares-em-casa-na-vespera-de-natal",
+      "cves": [],
+      "texto": "Moraes autorizou, a pedido da defesa e em caráter excepcional, que Bolsonaro receba familiares em casa na noite de 24 de dezembro. Um ex-presidente em prisão domiciliar depende de despacho de um único ministro para ter a família no Natal. Esse é o poder que se normalizou no STF.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-22T10:01:48+00:00"
+  "ultima_execucao": "2026-12-22T17:30:30+00:00"
 }
