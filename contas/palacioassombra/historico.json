@@ -1062,7 +1062,7 @@
     },
     {
       "id": "99407b7ab0fe4f24",
-      "data": "2026-12-20T23:58:00+00:00",
+      "data": "2026-12-22T20:09:58+00:00",
       "categoria": "republica-velha",
       "tema_chave": "comissao-militar-decreto-85a-1889",
       "titulo": "DECRETO Nº 85-A, DE 23 DE DEZEMBRO DE 1889 (Portal da Câmara dos Deputados)",
@@ -1071,7 +1071,9 @@
       "texto": "23/12/1889: a República tem 38 dias de vida, nenhuma Constituição e já cria uma comissão militar para julgar quem conspirar contra ela. Em março, o decreto 295 manda para lá quem espalhar \"boatos alarmantes\". Lei de fake news, versão 1890, com checagem do Exército.",
       "ano_evento": 1889,
       "charge": "contas/palacioassombra/charges/99407b7ab0fe4f24.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2135467904590373251",
+      "issue": 364
     },
     {
       "id": "10451d210b3c2c4f",
