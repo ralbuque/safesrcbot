@@ -1471,7 +1471,19 @@
       "texto": "Skill rotsquatting: skills de agentes de IA citam pacotes sem dono. A Bloom Security registrou esses nomes com placeholders inofensivos e teve 200 mil+ downloads em 48h, até de agentes em Fortune 500. Audite as skills, fixe versão e indique o registry.\n\nhttps://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
       "status": "publicado",
       "post_id": "2134409333353979976"
+    },
+    {
+      "id": "cff8b466aade372b",
+      "data": "2026-12-22T22:29:59+00:00",
+      "categoria": "supply-chain",
+      "tema_chave": "pymilvus-3-0-6-trusted-publishing-stealer",
+      "titulo": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "fonte_url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "cves": [],
+      "texto": "pymilvus 3.0.6 no PyPI, SDK oficial do Milvus, trazia um stealer que roda no import e mira credenciais de cloud, tokens Git e de ferramentas de IA. Um bug impediu a exfiltração. Fixe em 3.0.5, reconstrua ambientes e rotacione segredos.\n\nhttps://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "status": "publicado",
+      "post_id": "2135503233527300096"
     }
   ],
-  "ultima_execucao": "2026-12-22T17:30:32+00:00"
+  "ultima_execucao": "2026-12-22T22:29:59+00:00"
 }
