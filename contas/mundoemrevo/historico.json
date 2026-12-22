@@ -1485,7 +1485,18 @@
       "status": "publicado",
       "post_id": "2135467618886701419",
       "issue": 373
+    },
+    {
+      "id": "5a9cdb8dcb8cbede",
+      "data": "2026-12-22T22:30:00+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "fp-7-missil-balistico-alvo-kherson-22dez26",
+      "titulo": "Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says",
+      "fonte_url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/",
+      "cves": [],
+      "texto": "Zelensky disse que o míssil balístico ucraniano FP-7 foi usado com sucesso contra um alvo militar russo. A Fire Point afirma que foram um posto de comando e um ponto de drones na Kherson ocupada; sem confirmação independente. Produção própria reduz a dependência do Ocidente.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-22T17:30:33+00:00"
+  "ultima_execucao": "2026-12-22T22:30:00+00:00"
 }
