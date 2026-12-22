@@ -1460,14 +1460,16 @@
     },
     {
       "id": "2ce99b99bf1ecd62",
-      "data": "2026-12-22T10:01:52+00:00",
+      "data": "2026-12-22T20:09:11+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "merz-inverno-brutal-paz-primavera-22dez26",
       "titulo": "Germany's Merz sees chance for peace in Ukraine in spring",
       "fonte_url": "https://kyivindependent.com/germanys-merz-sees-chance-for-peace-in-ukraine-in-spring/",
       "cves": [],
       "texto": "O chanceler alemão Merz disse em podcast que o inverno na Ucrânia será “brutal”, pois a Rússia mira deliberadamente a infraestrutura civil, mas vê chance de paz na primavera. Ela só virá se o Kremlin concluir que atacar a rede elétrica não rende. Defesa aérea já.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2135467709508772107",
+      "issue": 372
     },
     {
       "id": "7b4379756238a0cd",
