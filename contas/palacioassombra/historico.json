@@ -1104,7 +1104,20 @@
       "status": "publicado",
       "post_id": "2135553221863075931",
       "issue": 377
+    },
+    {
+      "id": "976f044ef8680b1f",
+      "data": "2026-12-23T22:01:26+00:00",
+      "categoria": "economia-historica",
+      "tema_chave": "inflacao-dezembro-1989-ceia",
+      "titulo": "A SUPERINFLAÇÃO BRASILEIRA EM 1989: NOTAS E COMENTÁRIOS (Gentil Corazza)",
+      "fonte_url": "https://revistas.planejamento.rs.gov.br/index.php/indicadores/article/download/186/334",
+      "cves": [],
+      "texto": "Cardápio da ceia de Natal, 1989: peru, farofa, rabanada. Rodapé: \"preços sujeitos a alteração durante o jantar\". A inflação de dezembro foi de 53,55%, segundo o IBGE.",
+      "ano_evento": 1989,
+      "charge": "contas/palacioassombra/charges/976f044ef8680b1f.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-22T22:29:58+00:00"
+  "ultima_execucao": "2026-12-23T22:01:26+00:00"
 }
