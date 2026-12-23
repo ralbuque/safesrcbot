@@ -1552,14 +1552,16 @@
     },
     {
       "id": "5e158a1327a956b0",
-      "data": "2026-12-21T13:23:52+00:00",
+      "data": "2026-12-23T01:52:05+00:00",
       "categoria": "eleicoes-partidos",
       "tema_chave": "pl-senadores-alcolumbre-emendas-marinho-bela-megale",
       "titulo": "Senadores do PL apoiam reeleição de Alcolumbre por acesso facilitado a emendas, diz coluna",
       "fonte_url": "https://www.bnews.com.br/noticias/politica/senadores-do-pl-apoiam-reeleicao-de-alcolumbre-por-acesso-facilitado-a-emendas-diz-coluna.html",
       "cves": [],
-      "texto": "Segundo coluna de Bela Megale, no O Globo, senadores do PL que prometem voto a Alcolumbre dizem que ele é o \"melhor meio\" de acesso a emendas, e não Marinho, candidato do próprio partido. O eleitor votou em oposição; o mandato virou moeda de emenda.",
-      "status": "rascunho"
+      "texto": "Segundo coluna de Bela Megale, senadores do PL prometem voto a Alcolumbre e dizem que ele é o \"melhor meio\" para ganhar emendas. Verdade é que Marinho na presidência aumenta poder do centrão e valor das emendas. Bela Megale só quer ajudar Alcolumbre.",
+      "status": "publicado",
+      "post_id": "2135554002133655962",
+      "issue": 367
     },
     {
       "id": "b2348610649a130e",
