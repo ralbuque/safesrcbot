@@ -1507,7 +1507,18 @@
       "cves": [],
       "texto": "Ucrânia diz ter atingido a ponte ferroviária de Syvash e posto fora de serviço a ponte rodoviária de Henichesk, rotas que ligam a Crimeia ao continente. O chefe local nomeado por Moscou admite 10 drones na de Henichesk. Kyiv aperta a logística russa na península.",
       "status": "rascunho"
+    },
+    {
+      "id": "84e7a13dffea9620",
+      "data": "2026-12-23T17:12:06+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "ataque-massivo-vespera-tregua-natal-30-balisticos-23dez26",
+      "titulo": "Russia pounds Ukraine's Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "fonte_url": "https://aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+      "cves": [],
+      "texto": "Horas antes da primeira trégua de Natal, a Rússia lançou cerca de 30 mísseis balísticos na noite contra a Ucrânia, segundo Zelensky; Kiev fala em ao menos 14 mortos. Quem anuncia trégua e bombardeia na véspera mostra quanto vale a palavra do Kremlin.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-23T09:50:00+00:00"
+  "ultima_execucao": "2026-12-23T17:12:06+00:00"
 }
