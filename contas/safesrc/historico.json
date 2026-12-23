@@ -1498,7 +1498,21 @@
       "texto": "CISA incluiu no KEV, por exploração ativa, o CVE-2026-138442 (unsafe reflection na ServiceNow AI Platform) e o CVE-2026-145459 (SQL injection no iOS/iPadOS). Quem desenvolve sobre ServiceNow: aplique os patches e revise scripts customizados.\n\nhttps://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "status": "publicado",
       "post_id": "2135570633350131781"
+    },
+    {
+      "id": "b219f72e503e03ba",
+      "data": "2026-12-23T22:01:30+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "keycloak-identity-brokering-cve-2026-127227",
+      "titulo": "Keycloak SSO system has a flaw that enables account takeovers",
+      "fonte_url": "https://heise.de/en/news/Keycloak-SSO-system-has-a-flaw-that-enables-account-takeovers-11568268.html",
+      "cves": [
+        "CVE-2026-127227"
+      ],
+      "texto": "Keycloak: a CVE-2026-127227 (CVSS 9.6) permite assumir qualquer conta local, até admin, sem senha e sem MFA, via identity brokering. Corrigido na 26.8.3; a 26.8.4 traz mais correções. Quem usa Keycloak como SSO deve atualizar e revisar logs.\n\nhttps://heise.de/en/news/Keycloak-SSO-system-has-a-flaw-that-enables-account-takeovers-11568268.html",
+      "status": "publicado",
+      "post_id": "2135858498541862992"
     }
   ],
-  "ultima_execucao": "2026-12-23T17:12:08+00:00"
+  "ultima_execucao": "2026-12-23T22:01:30+00:00"
 }
