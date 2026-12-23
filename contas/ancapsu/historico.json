@@ -1626,14 +1626,16 @@
     },
     {
       "id": "57aa6ec6e4f3888a",
-      "data": "2026-12-23T02:57:45+00:00",
+      "data": "2026-12-23T19:49:17+00:00",
       "categoria": "governo-federal",
       "tema_chave": "lula-live-janones-critica-empresarios-stf-6x1-20dez",
       "titulo": "Lula critica ação no STF contra escala 5x2: 'Lamento que tenham tentado atrapalhar'",
       "fonte_url": "https://jovempan.com.br/politica/lula-critica-acao-no-stf-contra-escala-5x2-lamento-que-tenham-tentado-atrapalhar/",
       "cves": [],
       "texto": "Lula lamentou em live que empresários tenham usado o STF para \"atrapalhar\" o fim da 6x1. Um dia antes, o próprio governo foi ao STF pedir o adiamento da reforma tributária. Recorrer ao Supremo é legítimo quando é o governo; quando é quem emprega, vira sabotagem.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2135825089535115469",
+      "issue": 378
     },
     {
       "id": "3e302e95f5f469e6",
