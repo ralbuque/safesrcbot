@@ -1092,7 +1092,7 @@
     },
     {
       "id": "a82534ee2c9471d6",
-      "data": "2026-12-22T22:29:58+00:00",
+      "data": "2026-12-23T01:48:59+00:00",
       "categoria": "regime-militar",
       "tema_chave": "lei-do-divorcio-1977",
       "titulo": "O Novo Divórcio no Brasil",
@@ -1101,7 +1101,9 @@
       "texto": "1977: depois de 26 anos de luta de Nelson Carneiro, Geisel sanciona o divórcio. Com carência de três anos de separação e direito a usar uma única vez na vida. A liberdade chegou com fidelidade de operadora de celular.",
       "ano_evento": 1977,
       "charge": "contas/palacioassombra/charges/a82534ee2c9471d6.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2135553221863075931",
+      "issue": 377
     }
   ],
   "ultima_execucao": "2026-12-22T22:29:58+00:00"
