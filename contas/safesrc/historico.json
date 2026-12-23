@@ -1483,7 +1483,22 @@
       "texto": "pymilvus 3.0.6 no PyPI, SDK oficial do Milvus, trazia um stealer que roda no import e mira credenciais de cloud, tokens Git e de ferramentas de IA. Um bug impediu a exfiltração. Fixe em 3.0.5, reconstrua ambientes e rotacione segredos.\n\nhttps://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "status": "publicado",
       "post_id": "2135503233527300096"
+    },
+    {
+      "id": "bfc3d5b70b021077",
+      "data": "2026-12-23T02:57:37+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "cisa-kev-servicenow-cve-2026-138442-ios-cve-2026-145459",
+      "titulo": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "fonte_url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "cves": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "texto": "CISA incluiu no KEV, por exploração ativa, o CVE-2026-138442 (unsafe reflection na ServiceNow AI Platform) e o CVE-2026-145459 (SQL injection no iOS/iPadOS). Quem desenvolve sobre ServiceNow: aplique os patches e revise scripts customizados.\n\nhttps://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "status": "publicado",
+      "post_id": "2135570633350131781"
     }
   ],
-  "ultima_execucao": "2026-12-22T22:29:59+00:00"
+  "ultima_execucao": "2026-12-23T02:57:37+00:00"
 }
