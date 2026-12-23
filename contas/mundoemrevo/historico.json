@@ -1496,7 +1496,18 @@
       "cves": [],
       "texto": "Zelensky disse que o míssil balístico ucraniano FP-7 foi usado com sucesso contra um alvo militar russo. A Fire Point afirma que foram um posto de comando e um ponto de drones na Kherson ocupada; sem confirmação independente. Produção própria reduz a dependência do Ocidente.",
       "status": "rascunho"
+    },
+    {
+      "id": "2bb5a0197a358fd7",
+      "data": "2026-12-23T09:50:00+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "pontes-syvash-henichesk-crimeia-logistica-22dez26",
+      "titulo": "Ukraine strikes 2 bridges linking Crimea to Russian-occupied part of Kherson Oblast, military confirms",
+      "fonte_url": "https://kyivindependent.com/ukraine-reportedly-strikes-bridge-linking-crimea-to-russian-occupied-part-of-kherson-oblast/",
+      "cves": [],
+      "texto": "Ucrânia diz ter atingido a ponte ferroviária de Syvash e posto fora de serviço a ponte rodoviária de Henichesk, rotas que ligam a Crimeia ao continente. O chefe local nomeado por Moscou admite 10 drones na de Henichesk. Kyiv aperta a logística russa na península.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-22T22:30:00+00:00"
+  "ultima_execucao": "2026-12-23T09:50:00+00:00"
 }
