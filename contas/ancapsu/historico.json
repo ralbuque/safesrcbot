@@ -1652,14 +1652,16 @@
     },
     {
       "id": "d26825676e54a94d",
-      "data": "2026-12-23T22:01:29+00:00",
+      "data": "2026-12-24T22:22:56+00:00",
       "categoria": "governo-federal",
       "tema_chave": "lula-anuncia-camilo-casa-civil-gleisi-boulos-reginaldo-secom-23dez",
       "titulo": "Lula confirma Camilo Santana na Casa Civil e anuncia outros ministros; veja nomes",
       "fonte_url": "https://www.tnh1.com.br/noticia/nid/lula-confirma-camilo-santana-na-casa-civil-e-anuncia-outros-ministros-veja-nomes/",
       "cves": [],
       "texto": "Lula anunciou mais dez ministros: Camilo na Casa Civil, Gleisi no Desenvolvimento Social, Boulos na Secretaria-Geral e Reginaldo Lopes na Secom. O quarto mandato vem sem novidade: é o PT de sempre, com a mesma turma, e a conta chega ao pagador de imposto.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2136226142038446339",
+      "issue": 383
     },
     {
       "id": "5aec1793e616dbbb",
