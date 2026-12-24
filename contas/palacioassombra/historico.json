@@ -1117,7 +1117,20 @@
       "ano_evento": 1989,
       "charge": "contas/palacioassombra/charges/976f044ef8680b1f.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "28a15190e263f310",
+      "data": "2026-12-24T16:52:50+00:00",
+      "categoria": "nova-republica",
+      "tema_chave": "indulto-natal-itamar-outubro-1992",
+      "titulo": "DECRETO Nº 668, DE 16 DE OUTUBRO DE 1992 (Portal da Câmara dos Deputados)",
+      "fonte_url": "https://www2.camara.leg.br/legin/fed/decret/1992/decreto-668-16-outubro-1992-449001-norma-pe.html",
+      "cves": [],
+      "texto": "16 de outubro de 1992: Itamar assina um indulto \"considerando o advento do Natal\". Faltavam 70 dias. Nem o shopping tinha montado a árvore, e o Diário Oficial já estava de pisca-pisca.",
+      "ano_evento": 1992,
+      "charge": "contas/palacioassombra/charges/28a15190e263f310.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-23T22:01:26+00:00"
+  "ultima_execucao": "2026-12-24T16:52:50+00:00"
 }
