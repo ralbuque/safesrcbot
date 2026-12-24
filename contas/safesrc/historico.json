@@ -1512,7 +1512,19 @@
       "texto": "Keycloak: a CVE-2026-127227 (CVSS 9.6) permite assumir qualquer conta local, até admin, sem senha e sem MFA, via identity brokering. Corrigido na 26.8.3; a 26.8.4 traz mais correções. Quem usa Keycloak como SSO deve atualizar e revisar logs.\n\nhttps://heise.de/en/news/Keycloak-SSO-system-has-a-flaw-that-enables-account-takeovers-11568268.html",
       "status": "publicado",
       "post_id": "2135858498541862992"
+    },
+    {
+      "id": "3baec152da2bfe1e",
+      "data": "2026-12-24T21:57:14+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "papercut-ng-mf-ai-assisted-zero-day-26-0-8",
+      "titulo": "PaperCut Warns of Active AI Attacks on NG and MF Servers",
+      "fonte_url": "https://hol.org/blog/papercut-ng-mf-targeted-exploitation-zero-day",
+      "cves": [],
+      "texto": "PaperCut avisa que servidores NG e MF expostos à internet estão sob ataque com cadeias de exploits em várias etapas geradas por IA. Correções (26.0.8 e 25.0.15) só em 29/12. Até lá, bloqueie no firewall todo acesso externo ao servidor de aplicação.\n\nhttps://hol.org/blog/papercut-ng-mf-targeted-exploitation-zero-day",
+      "status": "publicado",
+      "post_id": "2136219809230495771"
     }
   ],
-  "ultima_execucao": "2026-12-24T16:52:48+00:00"
+  "ultima_execucao": "2026-12-24T21:57:14+00:00"
 }
