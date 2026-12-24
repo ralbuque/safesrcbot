@@ -1685,14 +1685,16 @@
     },
     {
       "id": "1b9df24c732b66a8",
-      "data": "2026-12-24T21:57:16+00:00",
+      "data": "2026-12-24T22:04:24+00:00",
       "categoria": "stf-judiciario",
       "tema_chave": "festa-gilmar-mendes-cupula-tres-poderes-gonet-19dez",
       "titulo": "O teste de prestígio de Gilmar Mendes",
       "fonte_url": "https://revistaoeste.com/no-ponto/o-teste-de-prestigio-no-aniversario-de-gilmar-mendes/",
       "cves": [],
       "texto": "Gilmar Mendes antecipou os 71 anos com festa no sábado (19): Alckmin, Alcolumbre, Motta, Nunes Marques e o PGR Gonet, segundo a Oeste. Não é crime, mas é o retrato: quem julga, quem acusa e quem legisla na mesma mesa. Separação de Poderes, só no papel.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2136221480199311564",
+      "issue": 390
     }
   ],
   "ultima_execucao": "2026-12-24T21:57:16+00:00"
