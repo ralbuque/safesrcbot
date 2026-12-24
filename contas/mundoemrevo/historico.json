@@ -1554,14 +1554,16 @@
     },
     {
       "id": "a16473f79675862d",
-      "data": "2026-12-24T21:57:15+00:00",
+      "data": "2026-12-24T22:04:11+00:00",
       "categoria": "israel-oriente-medio",
       "tema_chave": "beirute-arvore-natal-protestos-hezbollah-23dez26",
       "titulo": "Beirut demonstrations intensify, Israeli strikes kill three in Gaza",
       "fonte_url": "https://theshillongtimes.com/2026/12/24/beirut-demonstrations-intensify-israeli-strikes-kill-three-in-gaza/",
       "cves": [],
       "texto": "Em Beirute, uma árvore de Natal foi incendiada durante bloqueios de apoiadores do Hezbollah, segundo a AP; o comitê do grupo nega. Os protestos reagem à decisão de levar à corte de segurança um carregamento de explosivos do Hezbollah. Grupo armado a pressionar o Estado nas ruas.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2136221423408701733",
+      "issue": 391
     }
   ],
   "ultima_execucao": "2026-12-24T21:57:15+00:00"
