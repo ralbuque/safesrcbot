@@ -1682,7 +1682,18 @@
       "cves": [],
       "texto": "Relatório aprovado na Comissão de Segurança Pública da Câmara diz que governo Lula e STF foram alertados em 2023 sobre maus-tratos a presos do 8/1. É um texto de parlamentar do PL, mas as datas e reuniões citadas pedem resposta. Investigar quem sabia e o que fez é o mínimo.",
       "status": "rascunho"
+    },
+    {
+      "id": "1b9df24c732b66a8",
+      "data": "2026-12-24T21:57:16+00:00",
+      "categoria": "stf-judiciario",
+      "tema_chave": "festa-gilmar-mendes-cupula-tres-poderes-gonet-19dez",
+      "titulo": "O teste de prestígio de Gilmar Mendes",
+      "fonte_url": "https://revistaoeste.com/no-ponto/o-teste-de-prestigio-no-aniversario-de-gilmar-mendes/",
+      "cves": [],
+      "texto": "Gilmar Mendes antecipou os 71 anos com festa no sábado (19): Alckmin, Alcolumbre, Motta, Nunes Marques e o PGR Gonet, segundo a Oeste. Não é crime, mas é o retrato: quem julga, quem acusa e quem legisla na mesma mesa. Separação de Poderes, só no papel.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-24T16:52:51+00:00"
+  "ultima_execucao": "2026-12-24T21:57:16+00:00"
 }
