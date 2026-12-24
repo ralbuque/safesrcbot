@@ -1543,14 +1543,16 @@
     },
     {
       "id": "6fa81aa6f919a61d",
-      "data": "2026-12-24T16:52:50+00:00",
+      "data": "2026-12-24T22:05:04+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "tregua-natal-violacoes-primeiro-dia-337-drones-24dez26",
       "titulo": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
       "fonte_url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
       "cves": [],
       "texto": "Primeiro dia da trégua de Natal e já há acusações de violação. Zelensky diz que ataques russos na linha de frente deixaram mortos e feridos; Moscou alega ter abatido 337 drones ucranianos. Quem bombardeou Kyiv horas antes da trégua não merece o benefício da dúvida.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2136221648508334431",
+      "issue": 388
     },
     {
       "id": "a16473f79675862d",
