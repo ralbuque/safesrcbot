@@ -1532,14 +1532,16 @@
     },
     {
       "id": "5690f529aa4b238e",
-      "data": "2026-12-24T09:27:40+00:00",
+      "data": "2026-12-24T22:05:52+00:00",
       "categoria": "ucrania-russia",
       "tema_chave": "tregua-natal-inicio-monitoramento-eua-24dez26",
       "titulo": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
       "fonte_url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
       "cves": [],
       "texto": "Trégua de Natal em vigor após ataques russos que mataram ao menos 20 na Ucrânia, segundo a Al Jazeera. Na trégua da Páscoa, Kyiv relatou mais de 10 mil violações russas. Agora os EUA monitoram, com HUR e GRU. Kyiv diz que cumprirá; o teste é se Moscou fará o mesmo.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2136221846466961916",
+      "issue": 386
     },
     {
       "id": "6fa81aa6f919a61d",
