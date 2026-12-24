@@ -1674,14 +1674,16 @@
     },
     {
       "id": "ab61c4940aa7d534",
-      "data": "2026-12-24T16:52:51+00:00",
+      "data": "2026-12-24T22:05:31+00:00",
       "categoria": "liberdades",
       "tema_chave": "comissao-camara-relatorio-presos-8-janeiro-alertas-governo-stf-15dez",
       "titulo": "Governo e STF sabiam de maus-tratos a presos do 8/1 ainda em 2023, diz comissão",
       "fonte_url": "https://revistaoeste.com/no-ponto/comissao-acusa-governo-e-stf-de-omissao-sobre-maus-tratos-a-presos-do-8-de-janeiro/",
       "cves": [],
       "texto": "Relatório aprovado na Comissão de Segurança Pública da Câmara diz que governo Lula e STF foram alertados em 2023 sobre maus-tratos a presos do 8/1. É um texto de parlamentar do PL, mas as datas e reuniões citadas pedem resposta. Investigar quem sabia e o que fez é o mínimo.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2136221761859428560",
+      "issue": 387
     },
     {
       "id": "1b9df24c732b66a8",
