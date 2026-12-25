@@ -1521,14 +1521,16 @@
     },
     {
       "id": "09eb3d6b111a8187",
-      "data": "2026-12-23T22:01:32+00:00",
+      "data": "2026-12-25T00:07:30+00:00",
       "categoria": "israel-oriente-medio",
       "tema_chave": "trump-eisenkot-mar-a-lago-sem-plano-ira-gaza-22dez26",
       "titulo": "Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
       "fonte_url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
       "cves": [],
       "texto": "Em Mar-a-Lago, Trump disse que não há plano imediato de nova ação contra o Irã após reunião com Eisenkot. O Board of Peace diz que retirada israelense e reconstrução de Gaza dependem de desmilitarização verificada. Sem desarmar o Hamas, não há Gaza nova.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2136252456808149317",
+      "issue": 382
     },
     {
       "id": "5690f529aa4b238e",
