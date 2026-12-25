@@ -1539,7 +1539,21 @@
       "texto": "Movable Type (Six Apart) sob exploração ativa: CVE-2026-144980 e CVE-2026-139968 (CVSS v4 9,3), injeção de código no Listing Framework que executa Perl arbitrário. Parte dos patches ainda virá: restrinja a exposição e acompanhe o aviso do fornecedor.\n\nhttps://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
       "status": "publicado",
       "post_id": "2136505708128706597"
+    },
+    {
+      "id": "7232731c0b12217c",
+      "data": "2026-12-25T21:55:24+00:00",
+      "categoria": "supply-chain",
+      "tema_chave": "anacron-backdoor-debian-cve-2026-159651",
+      "titulo": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "fonte_url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "cves": [
+        "CVE-2026-159651"
+      ],
+      "texto": "Google achou um backdoor no anacron do Debian (CVE-2026-159651), versões 2.3-46 a 2.3-53, plantado há um ano. Permite escalar privilégios a root. A 2.3-53.1 o reverte; o Debian 13 (2.3-43) não é afetado. Confira hosts e imagens em testing/unstable.\n\nhttps://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "status": "publicado",
+      "post_id": "2136581710359769213"
     }
   ],
-  "ultima_execucao": "2026-12-25T16:53:06+00:00"
+  "ultima_execucao": "2026-12-25T21:55:24+00:00"
 }
