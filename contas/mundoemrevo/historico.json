@@ -1570,7 +1570,18 @@
       "status": "publicado",
       "post_id": "2136221423408701733",
       "issue": 391
+    },
+    {
+      "id": "802c4c643e797cc2",
+      "data": "2026-12-25T09:33:15+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "trump-patriot-via-otan-sem-prazo-24dez26",
+      "titulo": "Trump Says US to Send Patriot Missiles to Ukraine via NATO",
+      "fonte_url": "https://www.kyivpost.com/post/93904",
+      "cves": [],
+      "texto": "Trump disse na quinta (24) que os EUA vão ajudar a Ucrânia a obter mísseis Patriot via OTAN, que pagará a conta. Sem número nem prazo. Depois de meses de ataques balísticos e atrasos nas entregas, interceptador é o que falta. Promessa só vale se chegar rápido.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-24T21:57:15+00:00"
+  "ultima_execucao": "2026-12-25T09:33:15+00:00"
 }
