@@ -1594,7 +1594,18 @@
       "cves": [],
       "texto": "Durante a trégua de Natal, Putin reiterou, segundo o ISW, que a Ucrânia deve deixar áreas de Zaporizhzhia e Kherson que ainda controla, além do resto de Donetsk e Luhansk. Pausa de dois dias é bem-vinda, mas o que Moscou pede é capitulação territorial, não paz.",
       "status": "rascunho"
+    },
+    {
+      "id": "e28551645790e4bc",
+      "data": "2026-12-25T21:55:20+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "tregua-natal-termina-sem-prorrogacao-25dez26",
+      "titulo": "Russia-Ukraine Christmas truce ends despite requests for an extension",
+      "fonte_url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+      "cves": [],
+      "texto": "A trégua de Natal acabou nesta sexta sem prorrogação, apesar do pedido da Ucrânia e de aliados europeus por uma pausa até 8 de janeiro. O Kremlin diz que nem discutiu estender. Kyiv pede mais tempo sem bombas; Moscou segue sem querer abrir mão da guerra.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-25T16:53:01+00:00"
+  "ultima_execucao": "2026-12-25T21:55:20+00:00"
 }
