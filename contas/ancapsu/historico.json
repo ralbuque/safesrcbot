@@ -1725,7 +1725,18 @@
       "cves": [],
       "texto": "Lula empurrou para 2027 a vaga de Barroso no STF, aberta há mais de um ano, depois de o Senado barrar Messias em abril. Sem garantia dos 41 votos, preferiu esperar. Só que em fevereiro o Senado terá mais oposição. Indicar ao Supremo agora exige convencer, não só mandar.",
       "status": "rascunho"
+    },
+    {
+      "id": "01370ce12076947e",
+      "data": "2026-12-25T21:55:21+00:00",
+      "categoria": "stf-judiciario",
+      "tema_chave": "pgr-gonet-caso-master-excluir-4-ministros-sorteio-fachin-24dez",
+      "titulo": "PGR propõe excluir quatro ministros de eventual sorteio para novo relator do caso Master",
+      "fonte_url": "https://www.cnnbrasil.com.br/politica/pgr-propoe-excluir-quatro-ministros-de-eventual-sorteio-para-novo-relator-do-caso-master/",
+      "cves": [],
+      "texto": "Gonet pediu que Fachin reassuma o caso Master e que Moraes, Toffoli, Nunes Marques e Mendonça fiquem fora de eventual sorteio, por serem citados em relatórios da PF. Citado não é acusado, mas quatro ministros sob essa sombra desgastam o Supremo. Transparência já.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-25T16:53:04+00:00"
+  "ultima_execucao": "2026-12-25T21:55:21+00:00"
 }
