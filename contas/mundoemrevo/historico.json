@@ -1581,7 +1581,18 @@
       "cves": [],
       "texto": "Trump disse na quinta (24) que os EUA vão ajudar a Ucrânia a obter mísseis Patriot via OTAN, que pagará a conta. Sem número nem prazo. Depois de meses de ataques balísticos e atrasos nas entregas, interceptador é o que falta. Promessa só vale se chegar rápido.",
       "status": "rascunho"
+    },
+    {
+      "id": "55268259225fe07b",
+      "data": "2026-12-25T16:53:01+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "putin-reitera-exigencias-territoriais-durante-tregua-24dez26",
+      "titulo": "ISW Russian Offensive Campaign Assessment, December 24, 2026",
+      "fonte_url": "https://www.kyivpost.com/post/93901",
+      "cves": [],
+      "texto": "Durante a trégua de Natal, Putin reiterou, segundo o ISW, que a Ucrânia deve deixar áreas de Zaporizhzhia e Kherson que ainda controla, além do resto de Donetsk e Luhansk. Pausa de dois dias é bem-vinda, mas o que Moscou pede é capitulação territorial, não paz.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-25T09:33:15+00:00"
+  "ultima_execucao": "2026-12-25T16:53:01+00:00"
 }
