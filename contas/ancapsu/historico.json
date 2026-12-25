@@ -1704,14 +1704,16 @@
     },
     {
       "id": "3d0eedee8a30b3cc",
-      "data": "2026-12-25T02:27:55+00:00",
+      "data": "2026-12-25T20:12:21+00:00",
       "categoria": "governo-federal",
       "tema_chave": "lula-pronunciamento-natal-custo-de-vida-tarifa-zero-24dez",
       "titulo": "Em pronunciamento de Natal, Lula promete tarifa zero e celebra fim da 6×1, mas admite custo de vida alto",
       "fonte_url": "https://jovempan.com.br/politica/em-pronunciamento-de-natal-lula-promete-tarifa-zero-e-celebra-fim-da-6x1-mas-admite-custo-de-vida-alto/",
       "cves": [],
       "texto": "Em pronunciamento de Natal, Lula admitiu que o custo de vida está alto e prometeu tarifa zero no transporte aos fins de semana a partir de 2027. Diagnóstico às vésperas do quarto mandato. A receita é a de sempre: mais programa, mais gasto, e a conta vai pro contribuinte.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2136555669721632771",
+      "issue": 392
     },
     {
       "id": "970f63b969e68fb4",
