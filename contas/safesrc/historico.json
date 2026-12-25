@@ -1524,7 +1524,22 @@
       "texto": "PaperCut avisa que servidores NG e MF expostos à internet estão sob ataque com cadeias de exploits em várias etapas geradas por IA. Correções (26.0.8 e 25.0.15) só em 29/12. Até lá, bloqueie no firewall todo acesso externo ao servidor de aplicação.\n\nhttps://hol.org/blog/papercut-ng-mf-targeted-exploitation-zero-day",
       "status": "publicado",
       "post_id": "2136219809230495771"
+    },
+    {
+      "id": "345cdcb168dd43d0",
+      "data": "2026-12-25T16:53:06+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "movable-type-cve-2026-139968-listing-framework-exploited",
+      "titulo": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "fonte_url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "cves": [
+        "CVE-2026-144980",
+        "CVE-2026-139968"
+      ],
+      "texto": "Movable Type (Six Apart) sob exploração ativa: CVE-2026-144980 e CVE-2026-139968 (CVSS v4 9,3), injeção de código no Listing Framework que executa Perl arbitrário. Parte dos patches ainda virá: restrinja a exposição e acompanhe o aviso do fornecedor.\n\nhttps://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "status": "publicado",
+      "post_id": "2136505708128706597"
     }
   ],
-  "ultima_execucao": "2026-12-25T02:27:54+00:00"
+  "ultima_execucao": "2026-12-25T16:53:06+00:00"
 }
