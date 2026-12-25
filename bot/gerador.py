@@ -23,7 +23,7 @@ def _ferramenta_registro(conta: Conta) -> dict:
         "data_publicacao": {"type": "string", "description": "Data da fonte (AAAA-MM-DD)"},
         "tema_chave": {
             "type": "string",
-            "description": "Identificador curto e estável do assunto, ex.: 'impeachment-collor' ou 'ataque-drones-kiev'",
+            "description": "Identificador curto e estável do assunto, ex.: 'impeachment-collor' ou 'ataque-drones-kyiv'",
         },
         "categoria": {"type": "string", "enum": conta.categorias} if conta.categorias else {"type": "string"},
         "cves": {"type": "array", "items": {"type": "string"}},
