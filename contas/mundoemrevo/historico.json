@@ -1627,7 +1627,18 @@
       "cves": [],
       "texto": "Apoiadores do Hezbollah voltaram a atrapalhar o acesso ao aeroporto de Beirute, e Lufthansa, Swiss e Qatar Airways cancelaram voos. O motivo: o governo levou à corte de segurança nacional um caso de explosivos do grupo. Milícia pressiona o Estado que tenta responsabilizá-la.",
       "status": "rascunho"
+    },
+    {
+      "id": "0227e2c21c8446f7",
+      "data": "2026-12-26T23:06:39+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "zelensky-alerta-ataque-massivo-antes-ano-novo-26dez26",
+      "titulo": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year's'",
+      "fonte_url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+      "cves": [],
+      "texto": "Zelensky diz que a inteligência ucraniana indica novo ataque russo em massa dias antes do Ano Novo e acusa Moscou de calibrar golpes em torno das tréguas. Em Kyiv, mísseis caíram cerca de 1h após o fim da trégua de Natal. Para o Kremlin, trégua parece ser só tática.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-26T19:44:58+00:00"
+  "ultima_execucao": "2026-12-26T23:06:39+00:00"
 }
