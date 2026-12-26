@@ -1143,7 +1143,20 @@
       "ano_evento": 2004,
       "charge": "contas/palacioassombra/charges/cf10566ea4c9ad84.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "4692eeba6f89b6fb",
+      "data": "2026-12-26T15:39:05+00:00",
+      "categoria": "nova-republica",
+      "tema_chave": "poco-cachimbo-collor-pa-de-cal-1990",
+      "titulo": "Militares querem a bomba atômica (Memorial da Democracia)",
+      "fonte_url": "https://www.memorialdademocracia.com.br/card/militares-querem-a-bomba-atomica",
+      "cves": [],
+      "texto": "1990: Collor leva as câmeras à Serra do Cachimbo para tapar com pá de cal um poço secreto de 320 metros que custou mais de US$ 5 milhões. Primeira obra pública da história com cerimônia de inauguração só para ser desinaugurada.",
+      "ano_evento": 1990,
+      "charge": "contas/palacioassombra/charges/4692eeba6f89b6fb.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-25T16:53:01+00:00"
+  "ultima_execucao": "2026-12-26T15:39:05+00:00"
 }
