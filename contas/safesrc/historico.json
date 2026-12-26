@@ -1553,7 +1553,19 @@
       "texto": "Google achou um backdoor no anacron do Debian (CVE-2026-159651), versões 2.3-46 a 2.3-53, plantado há um ano. Permite escalar privilégios a root. A 2.3-53.1 o reverte; o Debian 13 (2.3-43) não é afetado. Confira hosts e imagens em testing/unstable.\n\nhttps://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "status": "publicado",
       "post_id": "2136581710359769213"
+    },
+    {
+      "id": "6db379bbc81eb79d",
+      "data": "2026-12-26T15:39:07+00:00",
+      "categoria": "vulnerabilidade",
+      "tema_chave": "adminer-6-3-4-pre-auth-rce-ghsa-ppcf-545x-q33p",
+      "titulo": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "fonte_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "cves": [],
+      "texto": "Adminer 6.3.4 corrige RCE pré-autenticação (GHSA-ppcf-545x-q33p, CVSS 9.8): byte NUL no driver PDO PostgreSQL. Afeta até a 6.3.3, e a imagem Docker oficial \"latest\" ainda traz a 6.3.2. Atualize, confira a versão em execução e evite expor o Adminer.\n\nhttps://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "status": "publicado",
+      "post_id": "2136849407710498890"
     }
   ],
-  "ultima_execucao": "2026-12-26T02:14:55+00:00"
+  "ultima_execucao": "2026-12-26T15:39:07+00:00"
 }
