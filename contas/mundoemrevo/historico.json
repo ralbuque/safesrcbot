@@ -1605,7 +1605,18 @@
       "cves": [],
       "texto": "A trégua de Natal acabou nesta sexta sem prorrogação, apesar do pedido da Ucrânia e de aliados europeus por uma pausa até 8 de janeiro. O Kremlin diz que nem discutiu estender. Kyiv pede mais tempo sem bombas; Moscou segue sem querer abrir mão da guerra.",
       "status": "rascunho"
+    },
+    {
+      "id": "75aac1f61af280b1",
+      "data": "2026-12-26T15:39:03+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "ataque-kyiv-apos-fim-tregua-natal-26dez26",
+      "titulo": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+      "fonte_url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "cves": [],
+      "texto": "A trégua de Natal acabou às 21h01 GMT de sexta e, pouco mais de uma hora depois, Kyiv foi atacada com mísseis e drones: 1 morto, 13 feridos e energia cortada, segundo autoridades ucranianas. Moscou havia rejeitado prorrogar a pausa. Paz, para o Kremlin, tem hora para acabar.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-25T21:55:20+00:00"
+  "ultima_execucao": "2026-12-26T15:39:03+00:00"
 }
