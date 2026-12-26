@@ -1769,7 +1769,18 @@
       "cves": [],
       "texto": "Lula confirmou Kassab nas Cidades, três meses após ele integrar chapa de oposição, e disse que ministro que não votar com o governo pode ser dispensado. Com 41 ministérios previstos, não é gestão: é aluguel de voto no Congresso, pago pelo contribuinte.",
       "status": "rascunho"
+    },
+    {
+      "id": "64db06bea35cc34f",
+      "data": "2026-12-26T23:06:38+00:00",
+      "categoria": "governo-federal",
+      "tema_chave": "itamaraty-nota-repudia-eua-cuba-23dez",
+      "titulo": "Governo Lula sai em defesa da ditadura cubana e condena pressão dos EUA",
+      "fonte_url": "https://revistaoeste.com/politica/governo-lula-sai-em-defesa-da-ditadura-cubana-e-condena-pressao-dos-eua/",
+      "cves": [],
+      "texto": "O Itamaraty repudiou na quarta (23) as falas de autoridades dos EUA sobre uso da força contra Cuba e alertou para tragédia humanitária. A ilha tem falta de remédio, água e luz após quase 7 décadas de regime comunista, mas a nota mira Washington. Prioridade bem escolhida.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-26T19:44:48+00:00"
+  "ultima_execucao": "2026-12-26T23:06:38+00:00"
 }
