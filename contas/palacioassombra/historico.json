@@ -1169,7 +1169,20 @@
       "ano_evento": 1961,
       "charge": "contas/palacioassombra/charges/1f42eb4dcc9d5c02.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "0bea1fabbd2430eb",
+      "data": "2026-12-27T16:40:04+00:00",
+      "categoria": "era-vargas",
+      "tema_chave": "criacao-dip-1939",
+      "titulo": "Fatos Históricos Incríveis Em 27 De Dezembro",
+      "fonte_url": "https://historiaemdia.com.br/fatos-historicos-incriveis-em-27-12/",
+      "cves": [],
+      "texto": "27 de dezembro de 1939: Vargas cria o DIP, órgão de propaganda e censura do Estado Novo. Avaliação do governo: 5 estrelas, 100% de aprovação. As avaliações negativas aguardam moderação desde 1939.",
+      "ano_evento": 1939,
+      "charge": "contas/palacioassombra/charges/0bea1fabbd2430eb.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-26T23:06:41+00:00"
+  "ultima_execucao": "2026-12-27T16:40:04+00:00"
 }
