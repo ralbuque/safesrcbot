@@ -1649,7 +1649,18 @@
       "cves": [],
       "texto": "Israel matou Bilal Abu Issa, chefe do Estado-Maior do Hezbollah, em ataque aéreo ao sul de Beirute no sábado. IDF e Hezbollah confirmaram. Segundo o Jerusalem Post, é o terceiro chefe militar do grupo morto desde 7/10. Quem comanda a guerra contra Israel vira alvo.",
       "status": "rascunho"
+    },
+    {
+      "id": "a80c208ff1c57504",
+      "data": "2026-12-27T16:40:07+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "balanco-semanal-87-misseis-1750-drones-27dez26",
+      "titulo": "Russian Strikes Kill Civilians, Cut Power Across Ukraine",
+      "fonte_url": "https://www.kyivpost.com/post/94048",
+      "cves": [],
+      "texto": "Segundo Zelensky, a Rússia lançou em uma semana 87 mísseis (cerca de metade balísticos), mais de 1.750 drones de ataque e quase 1.000 bombas guiadas contra a Ucrânia, mesmo com a trégua de Natal de 48 horas. Moscou usa pausas para recarregar; só pressão real muda isso.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-27T09:29:50+00:00"
+  "ultima_execucao": "2026-12-27T16:40:07+00:00"
 }
