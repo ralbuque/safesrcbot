@@ -1638,7 +1638,18 @@
       "cves": [],
       "texto": "Zelensky diz que a inteligência ucraniana indica novo ataque russo em massa dias antes do Ano Novo e acusa Moscou de calibrar golpes em torno das tréguas. Em Kyiv, mísseis caíram cerca de 1h após o fim da trégua de Natal. Para o Kremlin, trégua parece ser só tática.",
       "status": "rascunho"
+    },
+    {
+      "id": "5e1897c6918b2954",
+      "data": "2026-12-27T09:29:50+00:00",
+      "categoria": "israel-oriente-medio",
+      "tema_chave": "idf-mata-chefe-estado-maior-hezbollah-abu-issa-26dez26",
+      "titulo": "IDF kills Hezbollah's latest military chief in first Beirut-area strike since June",
+      "fonte_url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
+      "cves": [],
+      "texto": "Israel matou Bilal Abu Issa, chefe do Estado-Maior do Hezbollah, em ataque aéreo ao sul de Beirute no sábado. IDF e Hezbollah confirmaram. Segundo o Jerusalem Post, é o terceiro chefe militar do grupo morto desde 7/10. Quem comanda a guerra contra Israel vira alvo.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-26T23:06:39+00:00"
+  "ultima_execucao": "2026-12-27T09:29:50+00:00"
 }
