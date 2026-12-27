@@ -1660,7 +1660,18 @@
       "cves": [],
       "texto": "Segundo Zelensky, a Rússia lançou em uma semana 87 mísseis (cerca de metade balísticos), mais de 1.750 drones de ataque e quase 1.000 bombas guiadas contra a Ucrânia, mesmo com a trégua de Natal de 48 horas. Moscou usa pausas para recarregar; só pressão real muda isso.",
       "status": "rascunho"
+    },
+    {
+      "id": "4a375f89a977bb9c",
+      "data": "2026-12-27T21:05:46+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "fabrica-eletronicos-bryansk-misseis-ucranianos-27dez26",
+      "titulo": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "fonte_url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-first-time-163437283.html",
+      "cves": [],
+      "texto": "Zelensky afirmou que a Ucrânia atingiu uma fábrica de eletrônicos na região russa de Bryansk usando só mísseis de produção nacional, o que seria inédito, segundo o Kyiv Independent. Quanto mais produz, menos Kyiv depende de terceiros para responder aos ataques russos.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-27T16:40:07+00:00"
+  "ultima_execucao": "2026-12-27T21:05:46+00:00"
 }
