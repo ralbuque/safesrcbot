@@ -1805,14 +1805,16 @@
     },
     {
       "id": "6ab0996499a26d02",
-      "data": "2026-12-28T00:59:13+00:00",
+      "data": "2026-12-28T18:15:47+00:00",
       "categoria": "stf-judiciario",
       "tema_chave": "fachin-entrevista-globo-sem-acordao-master-ministros-marco-27dez",
       "titulo": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
       "fonte_url": "https://jornaldebrasilia.com.br/noticias/politica-e-poder/fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco/",
       "cves": [],
-      "texto": "Fachin disse ao O Globo que não haverá \"acordão\" com o Congresso e que o STF decide até março se investiga ministros citados no caso Master. Ou seja: o tribunal vai julgar a si mesmo, com data marcada para depois do recesso. Transparência exige mais que promessa.",
-      "status": "rascunho"
+      "texto": "Fachin disse ao O Globo que não haverá \"acordão\" com o Congresso e que o STF decide até março se investiga ministros citados no caso Master. Mínimo que se espera. Mas ele lembrou de combinar isso com os ministros investigados? Ainda acho que só o Impeachment resolve.",
+      "status": "publicado",
+      "post_id": "2137613496984728036",
+      "issue": 414
     }
   ],
   "ultima_execucao": "2026-12-28T00:59:13+00:00"
