@@ -1671,7 +1671,18 @@
       "cves": [],
       "texto": "Zelensky afirmou que a Ucrânia atingiu uma fábrica de eletrônicos na região russa de Bryansk usando só mísseis de produção nacional, o que seria inédito, segundo o Kyiv Independent. Quanto mais produz, menos Kyiv depende de terceiros para responder aos ataques russos.",
       "status": "rascunho"
+    },
+    {
+      "id": "d6f28b16eee41633",
+      "data": "2026-12-28T18:54:56+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "alerta-70-misseis-infraestrutura-segunda-tregua-28dez26",
+      "titulo": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+      "fonte_url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+      "cves": [],
+      "texto": "Zelensky diz, citando a inteligência militar (HUR), que a Rússia prepara nova salva de cerca de 70 mísseis contra energia, água e transporte nesta semana. Kyiv já tem luz só parte do dia. Foi o roteiro da trégua de Natal: ataque massivo antes e outro logo depois.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-27T21:05:46+00:00"
+  "ultima_execucao": "2026-12-28T18:54:56+00:00"
 }
