@@ -1133,7 +1133,7 @@
     },
     {
       "id": "cf10566ea4c9ad84",
-      "data": "2026-12-25T16:53:01+00:00",
+      "data": "2026-12-28T21:31:26+00:00",
       "categoria": "nova-republica",
       "tema_chave": "rohter-visto-cassado-2004",
       "titulo": "BRAZIL TO EXPEL NEW YORK TIMES CORRESPONDENT",
@@ -1142,7 +1142,9 @@
       "texto": "Maio de 2004: o NYT publica matéria sobre o hábito de beber de Lula. O governo cassa o visto do repórter com o Estatuto do Estrangeiro, lei de 1980, da ditadura. Seis dias depois, recuou. Foi o entulho autoritário mais rápido da história: durou uma rodada.",
       "ano_evento": 2004,
       "charge": "contas/palacioassombra/charges/cf10566ea4c9ad84.jpg",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2137662734791491766",
+      "issue": 396
     },
     {
       "id": "4692eeba6f89b6fb",
