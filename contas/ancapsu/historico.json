@@ -1739,14 +1739,16 @@
     },
     {
       "id": "daaf3ec9c3f6c075",
-      "data": "2026-12-26T02:14:47+00:00",
+      "data": "2026-12-28T21:34:10+00:00",
       "categoria": "liberdades",
       "tema_chave": "cidh-oea-notifica-governo-moraes-tagliaferro-16dez",
       "titulo": "Exclusivo: OEA cobra explicações do Brasil sobre atuação de Moraes no caso Tagliaferro",
       "fonte_url": "https://revistaoeste.com/no-ponto/oea-cobra-explicacoes-do-brasil-sobre-atuacao-de-moraes-no-caso-eduardo-tagliaferro/",
       "cves": [],
       "texto": "A OEA deu três meses ao governo Lula para explicar a atuação de Moraes no caso Tagliaferro, após denúncia dos advogados afastados da defesa, segundo a Oeste. Não é condenação, mas o Brasil terá de justificar lá fora o que o STF não admite debater aqui.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2137663421348819176",
+      "issue": 399
     },
     {
       "id": "e20562abb99be5ba",
