@@ -1182,7 +1182,20 @@
       "ano_evento": 1939,
       "charge": "contas/palacioassombra/charges/0bea1fabbd2430eb.jpg",
       "status": "rascunho"
+    },
+    {
+      "id": "bc7ef51d2eded6e4",
+      "data": "2026-12-28T00:59:15+00:00",
+      "categoria": "imperio",
+      "tema_chave": "dia-do-fico-1822",
+      "titulo": "Dia do Fico: 9 de janeiro de 1822",
+      "fonte_url": "https://www.todamateria.com.br/dia-do-fico/",
+      "cves": [],
+      "texto": "Janeiro de 1822: as Cortes mandam Dom Pedro voltar a Lisboa, oficialmente para completar os estudos. Ele recebe um abaixo-assinado com mais de 8 mil nomes e fica. Oito meses depois, o Brasil era independente.\n\nPrimeira recusa de volta ao presencial que acabou em rescisão do país.",
+      "ano_evento": 1822,
+      "charge": "contas/palacioassombra/charges/bc7ef51d2eded6e4.jpg",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-27T16:40:04+00:00"
+  "ultima_execucao": "2026-12-28T00:59:15+00:00"
 }
