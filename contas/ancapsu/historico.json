@@ -1783,14 +1783,16 @@
     },
     {
       "id": "f4eadd0aee031333",
-      "data": "2026-12-27T16:40:05+00:00",
+      "data": "2026-12-28T21:28:48+00:00",
       "categoria": "stf-judiciario",
       "tema_chave": "fachin-recesso-sem-revezamento-moraes-guerra-liminares-20dez",
       "titulo": "STF entra em recesso em meio a \"guerra de liminares\" e sem revezamento na Presidência",
       "fonte_url": "https://www.cnnbrasil.com.br/politica/stf-entra-em-recesso-em-meio-a-guerra-de-liminares-e-sem-revezamento-na-presidencia/",
       "cves": [],
       "texto": "Fachin vai comandar o STF sozinho até 31 de janeiro, sem o revezamento de praxe com Moraes, em meio à guerra de liminares entre ministros, segundo a CNN. O tribunal que se vende como árbitro da República não consegue arbitrar a própria briga.",
-      "status": "rascunho"
+      "status": "publicado",
+      "post_id": "2137662070048887066",
+      "issue": 409
     },
     {
       "id": "0293e216e662319d",
