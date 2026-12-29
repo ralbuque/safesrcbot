@@ -1686,7 +1686,18 @@
       "cves": [],
       "texto": "Zelensky diz, citando a inteligência militar (HUR), que a Rússia prepara nova salva de cerca de 70 mísseis contra energia, água e transporte nesta semana. Kyiv já tem luz só parte do dia. Foi o roteiro da trégua de Natal: ataque massivo antes e outro logo depois.",
       "status": "rascunho"
+    },
+    {
+      "id": "529cb5d8208e9caf",
+      "data": "2026-12-29T09:49:27+00:00",
+      "categoria": "ucrania-russia",
+      "tema_chave": "putin-admite-missil-kh101-finlandia-stubb-28dez26",
+      "titulo": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+      "fonte_url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/",
+      "cves": [],
+      "texto": "Putin admitiu ao presidente finlandês Stubb, em ligação em 28/12, que um míssil russo entrou no espaço aéreo da Finlândia por \"falha técnica\". Era um Kh-101, abatido em 23/12. Helsinque exige explicações completas. A guerra de Moscou já transborda para a OTAN.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-28T18:54:56+00:00"
+  "ultima_execucao": "2026-12-29T09:49:27+00:00"
 }
