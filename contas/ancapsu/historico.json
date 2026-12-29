@@ -1821,7 +1821,18 @@
       "status": "publicado",
       "post_id": "2137613496984728036",
       "issue": 414
+    },
+    {
+      "id": "3981728ad5130346",
+      "data": "2026-12-29T02:19:53+00:00",
+      "categoria": "governo-federal",
+      "tema_chave": "lula-live-magnoli-miliciano-comunicacao-exercito-janones-26dez",
+      "titulo": "Lula volta a atacar jornalista que questionou \"Exército\" de Janones",
+      "fonte_url": "https://gazetadopovo.com.br/republica/lula-ataca-jornalista-questionou-exercito-janones",
+      "cves": [],
+      "texto": "Em live no sábado (26), Lula chamou Demétrio Magnoli de \"imbecil\" e \"miliciano da comunicação\" por criticar o \"Exército do Lula\". Janones já sugeriu processar jornalistas que usem \"milícia digital\". Quem não aguenta crítica manda a claque atrás da imprensa.",
+      "status": "rascunho"
     }
   ],
-  "ultima_execucao": "2026-12-28T00:59:13+00:00"
+  "ultima_execucao": "2026-12-29T02:19:53+00:00"
 }
