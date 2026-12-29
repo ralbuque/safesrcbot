@@ -4,9 +4,67 @@
 > **Mantenha-o atualizado**: ao mudar comportamento, configuração ou decisões, atualize a seção correspondente
 > e acrescente uma linha no "Registro de decisões" no fim.
 
+## ⚠️ Estado atual (29/12/2026): em migração para o loop do ANCAPSI
+
+O dono decidiu **reconstruir este projeto do zero dentro do loop do ANCAPSI** (`~/Git/ancapsi`, outro projeto dele, também feito pelo Claude). Este repositório passa a ser **referência**: as premissas, as regras editoriais, os dados e as lições aprendidas daqui devem ser levados para lá. O código pode ser reaproveitado no que fizer sentido, mas não é obrigatório manter a arquitetura.
+
+**Para a instância do Claude que vai fazer a migração no ANCAPSI: leia esta seção inteira primeiro.** O resto do arquivo descreve como o sistema atual funciona.
+
+### Por que migrar (palavras do dono, resumidas)
+
+1. **O tempo do dono é muito caro.** Ele viaja muito e opera quase tudo pelo celular.
+2. **Editar o post antes de aprovar é a maior dor.** Hoje o rascunho chega como issue do GitHub; editar o texto dentro do bloco `~~~text` e adicionar a label `aprovado` funciona, mas é trabalhoso no celular e até no computador. Ele edita "muitas vezes", não de vez em quando.
+3. **O agendamento do GitHub Actions não é confiável.** Execuções agendadas atrasam 30–60 min ou simplesmente não rodam. Já foi mitigado (cron a cada 20 min + horário pendente com tolerância de 4 h), mas a sensação continua sendo de "às vezes roda, às vezes não".
+4. **Ele quer um processo mais automatizado** e aceita gastar mais para isso. O custo baixo do GitHub Actions deixou de ser o critério principal.
+
+### O que o novo sistema precisa resolver
+
+- **Revisão rápida no celular:** ver o rascunho, ajustar uma palavra e aprovar em poucos toques, sem editar markdown nem mexer em labels. Idealmente com sugestão de reescrita por instrução curta ("mais curto", "mais irônico", "troque o fim").
+- **Agendamento confiável** no loop do ANCAPSI, com aviso quando algo não rodar.
+- **Menos edição necessária:** aprender com as edições do dono (comparar rascunho × texto aprovado e realimentar o prompt de cada conta). Hoje o `historico.json` guarda só o texto final; o rascunho original se perde na edição. Vale guardar os dois no sistema novo.
+
+### Premissas que continuam valendo (não mudar sem discutir com o dono)
+
+- **4 contas, todas em português do Brasil** (detalhes na tabela de "Objetivo", abaixo). O id interno nem sempre é o @: `safesrc` publica como **@ralbuque**.
+- **Contas políticas com revisão humana.** @ancapsu, @palacioassombra e @mundoemrevo foram combinadas em 26/10/2026 com aprovação humana post a post, porque conteúdo político persuasivo publicado por IA sem revisão traz risco de desinformação e de suspensão das contas pelas regras de manipulação de plataforma do X. O objetivo da migração é tornar a revisão **mais rápida**, não eliminá-la. Se o dono quiser remover a revisão dessas contas, discuta os riscos com ele antes de implementar. Só a @ralbuque publica sozinha.
+- **Fato sempre ancorado em fonte lida na pesquisa** (`fonte_url`), mesmo quando o post sai sem link; a fonte aparece para o revisor. Viés e opinião são permitidos e desejados; fato, número ou citação inventados, não. Sem acusação de crime não estabelecido, sem alegação de fraude eleitoral sem prova oficial, sem linguagem que desumanize grupos, sem incitação à violência (regras completas em `contas/<id>/prompt.md`).
+- **Nada de engajamento automatizado:** sem respostas automáticas, sem seguir contas, sem curtidas por automação, inclusive por navegador. A API do X bloqueia respostas automatizadas a quem não mencionou a conta (fev/2026), removeu follow/like dos planos self-serve (abr/2026) e o X suspende contas com IA respondendo como humano (mai/2026). Sugerir posts para o dono comentar manualmente é permitido.
+- **As contas não se citam nem se repostam** entre si (evita parecer rede coordenada).
+- **Charges da @palacioassombra sempre em estilo cartum, nunca foto, com o carimbo "Charge gerada por IA".** Sem vítimas, violência ou humilhação de grupos; o alvo é o poder.
+- **@mundoemrevo usa a grafia ucraniana** das cidades (Kyiv, Kharkiv, Odesa, Zaporizhzhia, Dnipro, Lviv, Mykolaiv, Chernihiv), por posicionamento. Hoje é só regra de prompt; no sistema novo vale também forçar por troca automática no texto (Kiev → Kyiv etc.), porque o modelo às vezes escorrega.
+- **Trava de identidade antes de publicar:** conferir via `GET /2/users/me` que o token é da conta esperada. Já evitou posts na conta errada durante a configuração.
+- **Credenciais nunca passam pelo chat.** O dono cadastra as chaves direto no lugar onde ficam guardadas.
+
+### O que levar daqui
+
+| Item | Onde está | Observação |
+|---|---|---|
+| Linha editorial de cada conta | `contas/<id>/prompt.md` | Fonte da verdade do tom e das regras. Ajustada várias vezes com o dono (ex.: humor da @palacioassombra, Kyiv na @mundoemrevo). |
+| Regras fixas acrescentadas a todo prompt | `bot/gerador.py: regras_do_sistema` | Limite de 280, sem @, sem URL, fonte obrigatória, idade mínima (palacio), charge. |
+| Configuração de cada conta | `contas/<id>/config.json` | Horários, categorias, janelas de repetição, consultas de sinais do X, charge. |
+| Histórico de posts | `contas/<id>/historico.json` | **Importar** para evitar repetir fontes e temas logo após a migração (dedupe por URL normalizada, CVE em 7 dias e `tema_chave` por janela). Em 29/12/2026: safesrc 117 publicados, ancapsu 108, mundoemrevo 90, palacioassombra 62. |
+| Charges já geradas | `contas/palacioassombra/charges/` | 72 imagens JPEG. Opcional. |
+| Código reaproveitável | `bot/contagem.py` (contagem de caracteres do X), `bot/validador.py`, `bot/historico.py`, `bot/sinais_x.py`, `bot/charge.py`, `bot/publicador.py` (identidade + upload de mídia v2), `scripts/autorizar_conta.py` (tokens por PIN) | Testes em `tests/test_bot.py`. |
+
+### Fatos de infraestrutura (para não redescobrir)
+
+- **Um único app do X para as 4 contas** (o app pertence à conta @ancapsu). API Key/Secret e Bearer Token são do app; cada conta tem o seu par Access Token/Secret, gerado com o app em *Read and write*. Para contas que não são donas do app, os tokens saem pelo fluxo PIN (`scripts/autorizar_conta.py`), autorizando com o navegador logado na conta certa. Token de um app não funciona com as chaves de outro app (isso causou falhas na configuração inicial).
+- **X API pay-per-use (out/2026):** post sem link ~US$ 0,015, com link ~US$ 0,20, leitura ~US$ 0,005 por post, tendências ~US$ 0,01 por requisição, `users/me` ~US$ 0,01.
+- **Upload de imagem:** API v2 em três etapas (`/2/media/upload/initialize`, `/{id}/append`, `/{id}/finalize`) com OAuth 1.0a.
+- **Sinais do X:** tendências do Brasil (WOEID 23424768) + busca recente com consultas por conta; usados só para saber o que está em alta, nunca como fonte de fato.
+- **Modelos:** texto com `claude-sonnet-5-5` + ferramenta `web_search`; charges com OpenAI `gpt-image-2`.
+- **Secrets atuais no GitHub** (só os nomes): repositório `ANTHROPIC_API_KEY`, `X_API_KEY`, `X_API_SECRET`, `X_BEARER_TOKEN`, `OPENAI_API_KEY`; Environments `safesrc`, `ancapsu`, `palacioassombra`, `mundoemrevo` com `X_ACCESS_TOKEN` e `X_ACCESS_TOKEN_SECRET`. Os tokens continuam válidos e podem ser recadastrados no ANCAPSI pelo dono; não apague o app do X nem revogue tokens antes da migração terminar.
+
+### Como desligar este sistema
+
+1. Em *Actions*, desative o workflow **Gerar post** (`postar.yml`): abra o workflow, menu **"..."** → **Disable workflow**. Isso para a geração de rascunhos e as publicações automáticas da @ralbuque.
+2. Aprove ou feche as issues de rascunho que ainda estiverem abertas.
+3. Desative também **Publicar rascunho aprovado** (`aprovar.yml`) e, se quiser, **Testes**.
+4. Só depois que o ANCAPSI estiver publicando: remova os secrets do GitHub e arquive o repositório (*Settings → Archive this repository*), que vira somente leitura e continua servindo de referência.
+
 ## Objetivo
 
-Bot que mantém ativas 4 contas do X do Ricardo. **Atenção:** o id interno de cada conta (pasta, Environment) nem sempre é igual ao @ no X; o @ real fica em `usuario_x` no `config.json`. Todos os posts são em português do Brasil. Roda 100% no **GitHub Actions** porque o dono viaja muito.
+Bot que mantém ativas 4 contas do X do Ricardo. **Atenção:** o id interno de cada conta (pasta, Environment) nem sempre é igual ao @ no X; o @ real fica em `usuario_x` no `config.json`. Todos os posts são em português do Brasil. Até a migração, roda 100% no **GitHub Actions** porque o dono viaja muito.
 
 | Conta (pasta) | @ no X | Assunto | Posts/dia | Link no post | Revisão |
 |---|---|---|---|---|---|
@@ -152,3 +210,4 @@ Para reduzir: diminuir `sinais_x.max_posts`, desativar sinais numa conta (`"ativ
 - 2026-10-28: Agendamento passou a tolerar atrasos. Execuções agendadas do GitHub chegavam com 30–60 min de atraso, ou nem rodavam, e o planejador antigo (hora exata) não gerava nada. Agora o cron roda a cada 20 min e gera para cada horário pendente (até 4 h de atraso), uma vez só.
 - 2026-11-01: @palacioassombra passa a publicar com charge gerada por IA (OpenAI gpt-image-2, escolha do dono). Estilo sempre de cartum e carimbo "Charge gerada por IA" para não parecer foto. Charge aparece na issue para revisão; label `sem-charge` publica só o texto; falha na geração não impede o post. Corrigido também `gerador.verificar` para usar a hora da execução na checagem de duplicidade.
 - 2026-12-24: @mundoemrevo passa a usar a grafia ucraniana das cidades (Kyiv, Kharkiv, Odesa, Zaporizhzhia...), escolha do dono; antes os posts misturavam Kiev e Kyiv. A regra fica em `contas/mundoemrevo/prompt.md`. Posts antigos e `historico.json` não foram alterados.
+- 2026-12-29: Dono decide reconstruir o projeto dentro do loop do ANCAPSI (`~/Git/ancapsi`), por três motivos: editar rascunhos nas issues é trabalhoso no celular, o agendamento do GitHub Actions não é confiável e ele prefere pagar mais por um processo mais automatizado. Este repositório vira referência; seção "Estado atual" no topo descreve premissas, o que levar e como desligar.
